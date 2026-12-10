@@ -1,0 +1,70 @@
+name: Build Typst documents
+
+on:
+  push:
+    paths:
+      - '**.typ'
+      - '**.png'
+      - '**.jpg'
+      - '**.jpeg'
+      - '**.svg'
+      - '.github/workflows/typst-build.yml'
+  pull_request:
+    paths:
+      - '**.typ'
+      - '**.png'
+      - '**.jpg'
+      - '**.jpeg'
+      - '**.svg'
+      - '.github/workflows/typst-build.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v4
+
+      - name: Install PDF preview tools
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Compile Typst sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p build/pdf build/preview
+          count=0
+          while IFS= read -r -d '' source; do
+            count=$((count + 1))
+            relative="${source#./}"
+            output="build/pdf/${relative%.typ}.pdf"
+            mkdir -p "$(dirname "$output")"
+            echo "Compiling: $source"
+            typst compile "$source" "$output"
+            preview_dir="build/preview/${relative%.typ}"
+            mkdir -p "$preview_dir"
+            pdftoppm -png -r 120 "$output" "$preview_dir/page"
+          done < <(find . -type f -name '*.typ' -not -path './.git/*' -print0)
+          if [ "$count" -eq 0 ]; then
+            echo "No .typ files found; add Typst sources to enable document builds."
+          else
+            echo "Compiled $count Typst source file(s)."
+          fi
+
+      - name: Upload PDFs and page previews
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: typst-build-${{ github.run_number }}
+          path: |
+            build/pdf/
+            build/preview/
+          if-no-files-found: warn
+          retention-days: 30
