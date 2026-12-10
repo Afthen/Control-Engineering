@@ -1,25 +1,18 @@
-name: Build Typst documents
+name: Build Typst activity sheets
 
 on:
   push:
     paths:
-      - '**.typ'
-      - '**.png'
-      - '**.jpg'
-      - '**.jpeg'
-      - '**.svg'
-      - '**.txt'
-      - '**.ttf'
+      - 'activities/**/*.typ'
+      - 'activities/**/assets/**'
+      - 'assets/fonts/**'
       - '.github/workflows/typst-build.yml'
       - '!build/**'
   pull_request:
     paths:
-      - '**.typ'
-      - '**.png'
-      - '**.jpg'
-      - '**.jpeg'
-      - '**.svg'
-      - '**.ttf'
+      - 'activities/**/*.typ'
+      - 'activities/**/assets/**'
+      - 'assets/fonts/**'
       - '.github/workflows/typst-build.yml'
       - '!build/**'
   workflow_dispatch:
@@ -31,62 +24,57 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out latest main
         uses: actions/checkout@v4
         with:
           ref: main
-
       - name: Install Typst
         uses: typst-community/setup-typst@v4
-
       - name: Install PDF preview tools
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
-
-      - name: Compile Typst sources
+      - name: Compile activity sheets
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p build/pdf build/preview
+          mkdir -p build/pdf build/previews
           count=0
           while IFS= read -r -d '' source; do
             count=$((count + 1))
-            relative="${source#./}"
-            output="build/pdf/${relative%.typ}.pdf"
-            mkdir -p "$(dirname "$output")"
-            echo "Compiling: $source"
-            typst compile --font-path "fonts/Arial Narrow" "$source" "$output"
-            preview_dir="build/preview/${relative%.typ}"
+            activity_dir="$(basename "$(dirname "$(dirname "$source")")")"
+            activity="${activity_dir#activity-}"
+            output="build/pdf/activity-${activity}.pdf"
+            preview_dir="build/previews/activity-${activity}"
             mkdir -p "$preview_dir"
+            echo "Compiling: $source"
+            typst compile --font-path assets/fonts/arial-narrow "$source" "$output"
             pdftoppm -png -r 120 "$output" "$preview_dir/page"
-          done < <(find . -type f -name '*.typ' -not -path './.git/*' -not -path './build/*' ! -name 'embedded-assets.typ' ! -name 'main.typ' -print0)
+          done < <(find activities -type f -path '*/source/*.typ' -print0 | sort -z)
           if [ "$count" -eq 0 ]; then
-            echo "No .typ files found; add Typst sources to enable document builds."
-          else
-            echo "Compiled $count Typst source file(s)."
+            echo "No activity Typst sources found."
+            exit 1
           fi
-
-      - name: Publish PDFs and previews to repository
+          echo "Compiled $count activity sheet(s)."
+      - name: Publish PDFs and previews
         if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add build/pdf build/preview
+          git add build/pdf build/previews
           if git diff --cached --quiet; then
             echo "Generated documents are already up to date."
           else
-            git commit -m "Build PDFs and page previews"
+            git commit -m "Build activity sheet PDFs and previews"
             git push
           fi
-
-      - name: Upload PDFs and page previews
+      - name: Upload build artifacts
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: typst-build-${{ github.run_number }}
+          name: activity-sheets-${{ github.run_number }}
           path: |
             build/pdf/
-            build/preview/
-          if-no-files-found: warn
+            build/previews/
+          if-no-files-found: error
           retention-days: 30
