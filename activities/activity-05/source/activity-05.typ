@@ -38,23 +38,23 @@
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
 
 #block(above: 0.75em, below: 0.5em)[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
-\
+
 a. Control (manipulating) variable
-\
+
 b. Disturbances or loads or environmental variables (these are alternative names)
-\
+
 Make your own assumptions.
-\
+
 *The processes are as follows:*
-\
+
 a. Robot arm or manipulator is driven by an electric motor (arm position)
-\
+
 #ans[Manipulated: motor voltage/current or torque. Disturbance: payload, friction and external force.]
-\
+
 b. Steam-heated heat exchanger with some process fluid to be heated (temperature of the fluid outlet)
-\
+
 #ans[Manipulated: steam flow / valve position. Disturbance: inlet-fluid temperature and flow.]
-\
+
 c. Ship positioned with thrusters (denoted a dynamic positioning system) (ship position)
-\
+
 #ans[Manipulated: thruster thrust/direction. Disturbance: wind, waves, current and vessel load.]
