@@ -16,20 +16,19 @@
 #let ruled(n) = {
   for i in range(n) {
     line(length: 100%, stroke: 0.05em + black)
-    block(below: 0.4em)[ ]
   }
 }
 
 #align(left)[*Activity number*]
-#block(above: 0.55em)[ ]
+
 #header("1")
-#block(above: 1.09em)[ ]
+
 *I. Identification: Identity the following PID in the picture below.*
-#block(above: 0.45em)[ ]
+
 #align(center)[#image("../assets/pid.svg.txt", format: "svg", width: 88%)]
-#block(above: 0.27em)[ ]
+
 #align(center)[*P&ID — numbered process and instrument layout (black and white)*]
-#block(above: 0.73em)[ ]
+
 *II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*
 
 #pagebreak()
@@ -37,7 +36,7 @@
   #image("../assets/img9.jpg", width: 40%)
 ]
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
-#block(above: 0.73em)[ ]
+
 *III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*
 \
 a. Control (manipulating) variable
