@@ -60,7 +60,6 @@ Write your answers here.
 3. #ans[Pneumatic pressure (3–15 psi)]
 4. #ans[Binary / on–off]
 
-#
 5. #ans[Current (4–20 mA)]
 6. #ans[Pulse / frequency]
 7. #ans[Continuous signal representation]
