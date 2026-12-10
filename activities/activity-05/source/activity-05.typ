@@ -24,7 +24,7 @@
 #v(12pt)
 *I. Identification: Identity the following PID in the picture below.*
 #v(5pt)
-#align(center)[#image("pid-black.txt", format: "svg", width: 88%)]
+#align(center)[#image("../assets/pid.svg.txt", format: "svg", width: 88%)]
 #v(3pt)
 #align(center)[*P&ID — numbered process and instrument layout (black and white)*]
 #v(8pt)
@@ -32,7 +32,7 @@
 
 #pagebreak()
 #align(center)[
-  #image("img9.jpg", width: 40%)
+  #image("../assets/img9.jpg", width: 40%)
 ]
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
 #v(8pt)
