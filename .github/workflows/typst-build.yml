@@ -3,16 +3,16 @@ name: Build Typst documents
 on:
   push:
     paths:
-      - '**.typ'
+      - '**/*.typ'
       - '**.png'
       - '**.jpg'
       - '**.jpeg'
       - '**.svg'
-      - '**.txt'
+      - '**/*.txt'
       - '.github/workflows/typst-build.yml'
   pull_request:
     paths:
-      - '**.typ'
+      - '**/*.typ'
       - '**.png'
       - '**.jpg'
       - '**.jpeg'
