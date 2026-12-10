@@ -1,15 +1,15 @@
 #import "../../template.typ": *
 #show: worksheet
 
-#align(left)[#block(above: 0.5em, below: 0.75em)[*Activity number*]]
+#align(left)[#block(above: 0.5em, below: 0.75em)[*Activity #*]]
 
-#block(above: 0.5em, below: 1em)[#header("1")]
+#align(center)[#image("../assets/img5.jpg", width: 100%)]
 
 #block(above: 1.5em, below: 0.75em)[*I. Identification: Identity the following PID in the picture below.*]
 
-#align(center)[#image("../assets/pid.svg.txt", format: "svg", width: 88%)]
+#align(center)[#image("../assets/img6.jpg", width: 88%)]
 
-#block(above: 0.5em, below: 0.75em)[#align(center)[*P&ID — numbered process and instrument layout (black and white)*]]
+#block(above: 0.5em, below: 0.75em)[#align(center)[*P&ID — numbered process and instrument layout*]]
 
 #block(above: 1.5em, below: 0.75em)[*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*]
 
