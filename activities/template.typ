@@ -12,14 +12,14 @@
 
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 
-// Editable four-field student information table; no rasterized text.
+// Editable four-field student information table; all fields remain writable.
 #let header() = [
   #table(
-    columns: (1fr, 2.5fr, 1fr, 2.5fr),
+    columns: (1fr, 1fr),
     stroke: 0.6pt + black,
-    inset: (x: 5pt, y: 5pt),
-    [*Name*], [#line(length: 100%)], [*Year*], [#line(length: 100%)],
-    [*School*], [Eulogio "Amang" Rodriguez Institute of Science and Technology], [*Subject*], [#line(length: 100%)],
+    inset: (x: 6pt, y: 5pt),
+    [Name: #line(length: 75%)], [Year: #line(length: 75%)],
+    [School: #line(length: 75%)], [Subject: #line(length: 75%)],
   )
 ]
 
