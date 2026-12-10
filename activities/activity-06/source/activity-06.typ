@@ -28,7 +28,7 @@
 #table(
   columns: (1fr, 1fr),
   stroke: none,
-  inset: 0.09em,
+  inset: 0.35em,
   table.cell(colspan: 2)[1. An example of discrete (digital) control is:],
   [a. Varying the volume of a music system], [#ans[b. Turning a lamp ON or OFF]],
   [c. Varying the brightness of a lamp], [d. Controlling the speed of a fan],
@@ -62,7 +62,6 @@ Write T if the statement is True or F if False.
 #ans[F] 5. PLC stands for programmable logo controller.
 
 
-#pagebreak()
 #block(above: 1.5em, below: 0.75em)[*IV. Complete the flow.*]
 
 Complete the following diagram that shows the elements of a control system.
