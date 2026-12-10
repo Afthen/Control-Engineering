@@ -33,6 +33,7 @@ Browse all generated pages in [build/previews](build/previews/).
 ```text
 .
 ├── activities/
+│   ├── template.typ                 # shared page, typography, spacing and worksheet helpers
 │   ├── activity-04/
 │   │   ├── assets/
 │   │   ├── originals/
@@ -55,7 +56,8 @@ Browse all generated pages in [build/previews](build/previews/).
 └── README.md
 ```
 
-- `activities/activity-XX/source/`: editable Typst source.
+- `activities/template.typ`: shared worksheet layout and reusable helpers (`ans`, `header`, and `ruled`).
+- `activities/activity-XX/source/`: activity-specific content; imports the shared template so layout changes apply consistently.
 - `activities/activity-XX/originals/`: supplied DOCX, PDF, and page scans, retained as references.
 - `activities/activity-XX/assets/`: images and diagrams used by that activity.
 - `assets/fonts/`: shared fonts used by Typst builds.
