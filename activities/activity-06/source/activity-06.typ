@@ -27,7 +27,7 @@
 
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
 
-#block(above: 0.75em, below: 0.5em)[*I. IDENTIFICATION*]
+#block(above: 1.5em, below: 0.75em)[*I. IDENTIFICATION*]
 
 1. #ans[Transmission medium / communication channel] something that can mediate the propagation of signals for the purposes of telecommunication. Signals are typically imposed on a wave of some kind suitable for the chosen medium.
 
@@ -65,7 +65,7 @@
 )
 
 
-#block(above: 0.75em, below: 0.5em)[*III. True or False:*]
+#block(above: 1.5em, below: 0.75em)[*III. True or False:*]
 
 Write T if the statement is True or F if False.
 
@@ -81,7 +81,7 @@ Write T if the statement is True or F if False.
 
 
 #pagebreak()
-#block(above: 0.75em, below: 0.5em)[*IV. Complete the flow.*]
+#block(above: 1.5em, below: 0.75em)[*IV. Complete the flow.*]
 
 Complete the following diagram that shows the elements of a control system.
 #align(center)[
@@ -95,7 +95,7 @@ Complete the following diagram that shows the elements of a control system.
 
 #ans[Control-system sequence: set point/input → controller → output/final-control element → process/plant → sensor/measuring element → feedback to controller.]
 
-#block(above: 0.75em, below: 0.5em)[*V. Comprehension.*]
+#block(above: 1.5em, below: 0.75em)[*V. Comprehension.*]
 
 1. What is the importance of data transmission?
 
