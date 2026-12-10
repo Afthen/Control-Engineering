@@ -23,13 +23,13 @@
 
 #block(above: 0.5em, below: 1em)[#header("1")]
 
-#block(above: 0.75em, below: 0.5em)[*I. Identification: Identity the following PID in the picture below.*]
+#block(above: 1.5em, below: 0.75em)[*I. Identification: Identity the following PID in the picture below.*]
 
 #align(center)[#image("../assets/pid.svg.txt", format: "svg", width: 88%)]
 
 #block(above: 0.5em, below: 0.75em)[#align(center)[*P&ID — numbered process and instrument layout (black and white)*]]
 
-#block(above: 0.75em, below: 0.5em)[*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*]
+#block(above: 1.5em, below: 0.75em)[*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*]
 
 #pagebreak()
 #align(center)[
@@ -37,7 +37,7 @@
 ]
 #block(above: 0.5em, below: 1em)[#align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]]
 
-#block(above: 0.75em, below: 0.5em)[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
+#block(above: 1.5em, below: 0.75em)[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
 
 a. Control (manipulating) variable
 
@@ -45,7 +45,7 @@ b. Disturbances or loads or environmental variables (these are alternative names
 
 Make your own assumptions.
 
-#block(above: 0.75em, below: 0.5em)[*The processes are as follows:*]
+#block(above: 1.5em, below: 0.75em)[*The processes are as follows:*]
 
 a. Robot arm or manipulator is driven by an electric motor (arm position)
 
