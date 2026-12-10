@@ -1,13 +1,11 @@
 #import "../../template.typ": *
 #show: worksheet
-#header()
+#header(3)
 
 #align(center)[*Activity #3 – ICE Lec*]
 
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
-
-#align(center)[#image("../assets/img5.jpg", width: 100%)]
 
 #align(center)[*TRANSMISSION TECHNIQUES*]
 
