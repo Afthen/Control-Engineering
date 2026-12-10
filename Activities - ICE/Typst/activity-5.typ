@@ -1,0 +1,61 @@
+#set page(paper: "a4", margin: 20mm)
+#set text(font: "Libertinus Serif", size: 12pt, fill: black)
+#set par(leading: 0.28em, spacing: 0.12em)
+#set heading(numbering: none)
+#set table(inset: 2pt, stroke: 0.7pt + black)
+#let ans(x) = text(fill: black, weight: "regular")[#x]
+#let header(act) = [
+  #table(
+    columns: (1fr, 2.1fr, 1fr),
+    [Name: #line(length: 90%)], [Eulogio "Amang" Rodriguez Institute of Science and Technology], [ACTIVITY #act \ Date: #line(length: 90%)],
+    [Yr/Sec: #line(length: 90%)], [Subject: #line(length: 90%)], [],
+  )
+]
+#let ruled(n) = {
+  for i in range(n) {
+    line(length: 100%, stroke: 0.6pt + black)
+    v(5pt)
+  }
+}
+
+#align(left)[*Activity number*]
+#v(6pt)
+#header("1")
+#v(12pt)
+*I. Identification: Identity the following PID in the picture below.*
+#v(5pt)
+#align(center)[#image("pid-black.txt", format: "svg", width: 88%)]
+#v(3pt)
+#align(center)[*P&ID — numbered process and instrument layout (black and white)*]
+#v(8pt)
+*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*
+
+#pagebreak()
+#align(center)[
+  #image("img9.jpg", width: 40%)
+]
+#align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
+#v(8pt)
+*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*
+\
+a. Control (manipulating) variable
+\
+b. Disturbances or loads or environmental variables (these are alternative names)
+\
+Make your own assumptions.
+\
+*The processes are as follows:*
+\
+a. Robot arm or manipulator is driven by an electric motor (arm position)
+\
+#ans[Manipulated: motor voltage/current or torque. Disturbance: payload, friction and external force.]
+\
+b. Steam-heated heat exchanger with some process fluid to be heated (temperature of the fluid outlet)
+\
+#ans[Manipulated: steam flow / valve position. Disturbance: inlet-fluid temperature and flow.]
+\
+c. Ship positioned with thrusters (denoted a dynamic positioning system) (ship position)
+\
+#ans[Manipulated: thruster thrust/direction. Disturbance: wind, waves, current and vessel load.]
+
+#pagebreak()
