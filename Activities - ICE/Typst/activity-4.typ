@@ -78,7 +78,3 @@ III. True or False. Write T if the statement is true and F if it is false.
 #ans[F] 4. A minimum of 200 Ω must be present in the loop for HART communication to work.
 \
 #ans[F] 5. FOUNDATION Fieldbus (FF) is a one-way, digital-only communication protocol.
-
-
-
-#pagebreak()
