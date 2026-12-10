@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="700" viewBox="0 0 720 700">
+<g stroke="black" fill="none" stroke-width="5">
+<path d="M180 650 V170 H90"/><path d="M180 170 H560 V130 H350 V210 H180"/>
+<path d="M180 320 H365 V440"/><path d="M365 440 V320 H470"/><path d="M470 320 H580 V170 H650"/>
+<path d="M580 170 V110"/><path d="M470 320 V245"/><path d="M365 320 V245"/>
+<path d="M180 550 V650"/><path d="M180 590 H580"/>
+<path d="M180 290 l-30 30 30 30 30 -30 z M180 350 l-30 30 30 30 30 -30 z"/>
+<path d="M180 540 l-30 30 30 30 30 -30 z M180 600 l-30 30 30 30 30 -30 z"/>
+<path d="M270 320 H335 M395 320 H435"/>
+</g>
+<g fill="white" stroke="black" stroke-width="4">
+<circle cx="365" cy="440" r="32"/><circle cx="365" cy="320" r="32"/><circle cx="470" cy="320" r="32"/><circle cx="470" cy="170" r="32"/><circle cx="650" cy="170" r="32"/>
+<rect x="235" y="295" width="55" height="50"/><path d="M545 560 l32 32 -32 32 -32 -32 z"/>
+</g>
+<g font-family="Arial" fill="black" text-anchor="middle" font-size="24">
+<text x="365" y="448">FT</text><text x="365" y="328">FC</text><text x="470" y="328">TC</text><text x="470" y="178">TT</text><text x="650" y="178">TC</text><text x="262" y="328">I/P</text><text x="545" y="600" font-size="18">ASD</text>
+<text x="80" y="155">Feed</text><text x="600" y="105">Product</text><text x="205" y="245">Fuel</text>
+</g>
+<g fill="white" stroke="black" stroke-width="2"><circle cx="130" cy="490" r="18"/><circle cx="240" cy="410" r="18"/><circle cx="520" cy="150" r="18"/><circle cx="520" cy="370" r="18"/><circle cx="365" cy="260" r="18"/><circle cx="310" cy="320" r="18"/><circle cx="130" cy="320" r="18"/><circle cx="420" cy="390" r="18"/><circle cx="310" cy="380" r="18"/><circle cx="690" cy="150" r="18"/><circle cx="600" cy="590" r="18"/></g>
+<g font-family="Arial" font-size="20" fill="black" text-anchor="middle"><text x="130" y="497">1</text><text x="240" y="417">2</text><text x="520" y="157">3</text><text x="520" y="377">4</text><text x="365" y="267">5</text><text x="310" y="327">6</text><text x="130" y="327">7</text><text x="420" y="397">8</text><text x="310" y="387">9</text><text x="690" y="157">10</text><text x="600" y="597">11</text><text x="240" y="625">12</text></g>
+</svg>
