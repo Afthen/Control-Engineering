@@ -23,6 +23,7 @@
 
 
 #pagebreak()
+#set par(spacing: 0.5em)
 #block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]
 
 #table(
@@ -77,7 +78,6 @@ Complete the following diagram that shows the elements of a control system.
 #ans[Control-system sequence: set point/input → controller → output/final-control element → process/plant → sensor/measuring element → feedback to controller.]
 
 #block(above: 1.5em, below: 0.75em)[*V. Comprehension.*]
-#set par(spacing: 0.5em)
 
 1. What is the importance of data transmission?
 
