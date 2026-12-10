@@ -57,5 +57,3 @@ b. Steam-heated heat exchanger with some process fluid to be heated (temperature
 c. Ship positioned with thrusters (denoted a dynamic positioning system) (ship position)
 \
 #ans[Manipulated: thruster thrust/direction. Disturbance: wind, waves, current and vessel load.]
-
-#pagebreak()
