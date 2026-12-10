@@ -22,7 +22,6 @@
 5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible. The process of interpreting the message is known as decoding.
 
 
-#pagebreak()
 #set par(spacing: 0.5em)
 #block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]
 
@@ -63,7 +62,6 @@ Write T if the statement is True or F if False.
 #ans[F] 5. PLC stands for programmable logo controller.
 
 
-#pagebreak()
 #set par(spacing: 1em)
 #block(above: 1.5em, below: 0.75em)[*IV. Complete the flow.*]
 
