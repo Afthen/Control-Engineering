@@ -97,7 +97,7 @@ III. True or False. Write T if the statement is true and F if it is false.
 
 #pagebreak()
 #align(center)[
-  #image("../Activity--5-ICE-Lab/img9.jpg", width: 40%)
+  #image("img9.jpg", width: 40%)
 ]
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
 #v(8pt)
