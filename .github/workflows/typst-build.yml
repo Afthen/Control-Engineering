@@ -49,6 +49,8 @@ jobs:
             activity="${activity_dir#activity-}"
             output="build/pdf/activity-${activity}.pdf"
             preview_dir="build/previews/activity-${activity}"
+            rm -f "$output"
+            rm -rf "$preview_dir"
             mkdir -p "$preview_dir"
             echo "Compiling: $source"
             typst compile --root . --font-path assets/fonts/arial-narrow "$source" "$output"
