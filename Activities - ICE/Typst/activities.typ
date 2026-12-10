@@ -1,5 +1,5 @@
 
-#import "embedded-assets.typ": bartender_figure
+#import "embedded-assets.typ": pid_figure as bartender_figure
 
 #set page(paper: "a4", margin: 20mm)
 #set text(font: "Libertinus Serif", size: 12pt, fill: black)
