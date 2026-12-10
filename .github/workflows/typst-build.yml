@@ -38,6 +38,7 @@ jobs:
           set -euo pipefail
           mkdir -p build/pdf build/previews
           count=0
+          typst fonts --font-path assets/fonts/arial-narrow | grep -i arial || true
           while IFS= read -r -d '' source; do
             count=$((count + 1))
             activity_dir="$(basename "$(dirname "$(dirname "$source")")")"
@@ -46,7 +47,7 @@ jobs:
             preview_dir="build/previews/activity-${activity}"
             mkdir -p "$preview_dir"
             echo "Compiling: $source"
-            typst compile --font-path assets/fonts/arial-narrow "$source" "$output"
+            typst compile --root . --font-path assets/fonts/arial-narrow "$source" "$output"
             pdftoppm -png -r 120 "$output" "$preview_dir/page"
           done < <(find activities -type f -path '*/source/*.typ' -print0 | sort -z)
           if [ "$count" -eq 0 ]; then
