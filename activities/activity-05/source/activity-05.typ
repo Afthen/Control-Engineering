@@ -13,6 +13,7 @@
 
 #block(above: 1.5em, below: 0.75em)[*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*]
 
+#pagebreak()
 #align(center)[
   #image("../assets/img9.jpg", width: 34%)
 ]
