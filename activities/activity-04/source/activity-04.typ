@@ -6,7 +6,7 @@
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
 
-#block(above: 0.5em, below: 1em)[#header("1")]
+#align(center)[#image("../assets/img5.jpg", width: 100%)]
 
 #align(center)[*TRANSMISSION TECHNIQUES*]
 
@@ -41,7 +41,6 @@ Write your answers here.
 2. #ans[Current (4–20 mA)]
 3. #ans[Pneumatic pressure (3–15 psi)]
 4. #ans[Binary / on–off]
-
 5. #ans[Current (4–20 mA)]
 6. #ans[Pulse / frequency]
 7. #ans[Continuous signal representation]
