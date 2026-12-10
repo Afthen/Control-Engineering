@@ -1,5 +1,6 @@
 #import "../../template.typ": *
 #show: worksheet
+#header()
 
 #align(center)[*Activity #3 – ICE Lec*]
 
@@ -25,10 +26,9 @@ I.  Identification
 Write your answers here.
 1. #ans[Transducer]
 2. #ans[Fault / diagnostic current]
-3. #ans[Pneumatic signals remove the need for electrical power in the signal path]
+3. #ans[Electrical wiring and associated electrical power in the hazardous area]
 4. #ans[Standard instrument signals]
-5. #ans[230 Ω]
-
+5. #ans[230 Ω (commonly specified HART loop minimum)]
 
 II.  Enumeration
 - Types of Analog Signals (1-3)
@@ -37,16 +37,16 @@ II.  Enumeration
 - Advantages of Using Digital Signals (9-10)
 
 Write your answers here.
-1. #ans[Voltage (0–10 V)]
-2. #ans[Current (4–20 mA)]
-3. #ans[Pneumatic pressure (3–15 psi)]
+1. #ans[Voltage (e.g., 0–10 V)]
+2. #ans[Current (e.g., 4–20 mA)]
+3. #ans[Pneumatic pressure (e.g., 3–15 psi)]
 4. #ans[Binary / on–off]
 5. #ans[Pulse train]
-6. #ans[Binary encoded data / bit stream]
-7. #ans[Continuous signal representation]
-8. #ans[Simple implementation]
-9. #ans[Noise immunity]
-10. #ans[Diagnostic capability]
+6. #ans[Binary encoded data / digital bus communication]
+7. #ans[Continuous representation of the measured variable]
+8. #ans[Simple, direct implementation]
+9. #ans[Greater noise immunity and signal integrity]
+10. #ans[Supports diagnostics and device identification]
 
 III. True or False. Write T if the statement is true and F if it is false.
 
