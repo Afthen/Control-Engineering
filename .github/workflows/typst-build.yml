@@ -8,6 +8,7 @@ on:
       - '**.jpg'
       - '**.jpeg'
       - '**.svg'
+      - '**.txt'
       - '.github/workflows/typst-build.yml'
   pull_request:
     paths:
@@ -51,7 +52,7 @@ jobs:
             preview_dir="build/preview/${relative%.typ}"
             mkdir -p "$preview_dir"
             pdftoppm -png -r 120 "$output" "$preview_dir/page"
-          done < <(find . -type f -name '*.typ' -not -path './.git/*' -print0)
+          done < <(find . -type f -name '*.typ' -not -path './.git/*' ! -name 'embedded-assets.typ' ! -name 'main.typ' -print0)
           if [ "$count" -eq 0 ]; then
             echo "No .typ files found; add Typst sources to enable document builds."
           else
