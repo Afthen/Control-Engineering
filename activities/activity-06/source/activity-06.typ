@@ -5,7 +5,7 @@
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
 
-#block(above: 0.5em, below: 1em)[#header("1")]
+#align(center)[#image("../assets/img5.jpg", width: 100%)]
 
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
 
@@ -68,16 +68,9 @@ Write T if the statement is True or F if False.
 #block(above: 1.5em, below: 0.75em)[*IV. Complete the flow.*]
 
 Complete the following diagram that shows the elements of a control system.
-#align(center)[
-  #table(
-    columns: (1fr, 0.3fr, 1fr, 0.3fr, 1fr),
-    stroke: 0.07em + black,
-    inset: 1.09em,
-    [#ans[Input / Set point]], [→], [#ans[Controller (PLC)]], [→], [#ans[Output / Actuator]],
-  )
-]
+#align(center)[#image("../assets/img11.jpg", width: 100%)]
 
-#ans[Control-system sequence: set point/input → controller → output/final-control element → process/plant → sensor/measuring element → feedback to controller.]
+#ans[Input / Set point → Controller (PLC) → Output / Actuator]
 
 #block(above: 1.5em, below: 0.75em)[*V. Comprehension.*]
 
