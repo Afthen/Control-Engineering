@@ -1,10 +1,10 @@
 #set page(paper: "a4", margin: 20mm)
-#set text(font: "Arial", size: 1.09em, fill: black)
-#set par(leading: 1.28em, spacing: 0.55em)
-#set block(spacing: 0.55em)
-#show heading: set block(above: 0.9em, below: 0.45em)
+#set text(font: "Arial", size: 12pt, fill: black)
+#set par(leading: 1em, spacing: 1em)
+#set block(spacing: 1em)
+#show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
-#set table(inset: 0.18em, stroke: 0.06em + black)
+#set table(inset: 0.5em, stroke: 0.075em)
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 #let header(act) = [
   #table(
@@ -19,17 +19,17 @@
   }
 }
 
-#align(left)[*Activity number*]
+#align(left)[#block(above: 0.5em, below: 0.75em)[*Activity number*]]
 
-#header("1")
+#block(above: 0.5em, below: 1em)[#header("1")]
 
-*I. Identification: Identity the following PID in the picture below.*
+#block(above: 0.75em, below: 0.5em)[*I. Identification: Identity the following PID in the picture below.*]
 
 #align(center)[#image("../assets/pid.svg.txt", format: "svg", width: 88%)]
 
-#align(center)[*P&ID — numbered process and instrument layout (black and white)*]
+#block(above: 0.5em, below: 0.75em)[#align(center)[*P&ID — numbered process and instrument layout (black and white)*]]
 
-*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*
+#block(above: 0.75em, below: 0.5em)[*II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*]
 
 #pagebreak()
 #align(center)[
@@ -37,7 +37,7 @@
 ]
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
 
-*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*
+#block(above: 0.75em, below: 0.5em)[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
 \
 a. Control (manipulating) variable
 \
