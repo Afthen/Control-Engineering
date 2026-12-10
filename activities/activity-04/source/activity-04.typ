@@ -1,6 +1,6 @@
 #set page(paper: "a4", margin: 20mm)
 #set text(font: "Arial", size: 12pt, fill: black)
-#set par(leading: 1.25em, spacing: 0.5em)
+#set par(leading: 1.5em, spacing: 1em)
 #set block(spacing: 1em)
 #show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
