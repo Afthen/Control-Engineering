@@ -1,8 +1,10 @@
 #set page(paper: "a4", margin: 20mm)
-#set text(font: "Arial", size: 12pt, fill: black)
-#set par(leading: 0.28em, spacing: 0.12em)
+#set text(font: "Arial", size: 1.09em, fill: black)
+#set par(leading: 1.28em, spacing: 0.55em)
+#set block(spacing: 0.55em)
+#show heading: set block(above: 0.9em, below: 0.45em)
 #set heading(numbering: none)
-#set table(inset: 2pt, stroke: 0.7pt + black)
+#set table(inset: 0.18em, stroke: 0.06em + black)
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 #let header(act) = [
   #table(
@@ -13,19 +15,19 @@
 ]
 #let ruled(n) = {
   for i in range(n) {
-    line(length: 100%, stroke: 0.6pt + black)
-    v(5pt)
+    line(length: 100%, stroke: 0.05em + black)
+    block(below: 0.4em)[ ]
   }
 }
 
 #align(center)[*Activity #4 – ICE Lecture*]
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
-#v(6pt)
+#block(above: 0.55em)[ ]
 #header("1")
-#v(8pt)
+#block(above: 0.73em)[ ]
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
-#v(8pt)
+#block(above: 0.73em)[ ]
 *I. IDENTIFICATION*
 \
 1. #ans[Transmission medium / communication channel] something that can mediate the propagation of signals for the purposes of telecommunication. Signals are typically imposed on a wave of some kind suitable for the chosen medium.
@@ -38,13 +40,13 @@
 \
 5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible. The process of interpreting the message is known as decoding.
 
-#v(8pt)
+#block(above: 0.73em)[ ]
 *II. Multiple Choice. Encircle the correct answer.*
 \
 #table(
   columns: (1fr, 1fr),
   stroke: none,
-  inset: 1pt,
+  inset: 0.09em,
   table.cell(colspan: 2)[1. An example of discrete (digital) control is:],
   [a. Varying the volume of a music system], [#ans[b. Turning a lamp ON or OFF]],
   [c. Varying the brightness of a lamp], [d. Controlling the speed of a fan],
@@ -62,7 +64,7 @@
   [c. General Electric], [d. Audi],
 )
 
-#v(8pt)
+#block(above: 0.73em)[ ]
 *III. True or False:*
 \
 Write T if the statement is True or F if False.
@@ -77,7 +79,7 @@ Write T if the statement is True or F if False.
 \
 #ans[F] 5. PLC stands for programmable logo controller.
 
-#v(8pt)
+#block(above: 0.73em)[ ]
 *IV. Complete the flow.*
 \
 Complete the following diagram that shows the elements of a control system.
@@ -85,8 +87,8 @@ Complete the following diagram that shows the elements of a control system.
 #align(center)[
   #table(
     columns: (1fr, 0.3fr, 1fr, 0.3fr, 1fr),
-    stroke: 0.8pt + black,
-    inset: 12pt,
+    stroke: 0.07em + black,
+    inset: 1.09em,
     [#ans[Input / Set point]], [→], [#ans[Controller (PLC)]], [→], [#ans[Output / Actuator]],
   )
 ]
