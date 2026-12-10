@@ -1,7 +1,7 @@
 #import "../../template.typ": *
 #show: worksheet
 
-#align(left)[#block(above: 0.5em, below: 0.75em)[*Activity #*]]
+#align(left)[#block(above: 0.5em, below: 0.75em)[*Activity \#*]]
 
 #align(center)[#image("../assets/img5.jpg", width: 100%)]
 
