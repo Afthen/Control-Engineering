@@ -1,6 +1,6 @@
 #let worksheet(body) = {
   set page(paper: "a4", margin: 20mm)
-  // Fixed text metrics keep bold runs on the same baseline and leading as regular text.
+  // Fixed font metrics keep bold and regular runs on the same baseline.
   set text(font: "Arial", size: 12pt, fill: black, top-edge: "ascender", bottom-edge: "descender")
   set par(leading: 1em, spacing: 0.8em)
   set block(spacing: 0.8em)
@@ -12,14 +12,17 @@
 
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 
-// Editable four-field student information table; all fields remain writable.
-#let header() = [
+// One editable reproduction of the original three-column, two-row header.
+#let header(act) = [
   #table(
-    columns: (1fr, 1fr),
+    columns: (1fr, 2.1fr, 1fr),
     stroke: 0.6pt + black,
-    inset: (x: 6pt, y: 5pt),
-    [Name: #line(length: 75%)], [Year: #line(length: 75%)],
-    [School: #line(length: 75%)], [Subject: #line(length: 75%)],
+    inset: (x: 5pt, y: 4pt),
+    [*Name:* #line(length: 65%)],
+    [*Eulogio "Amang" Rodriguez Institute of Science and Technology*],
+    table.cell(rowspan: 2)[*ACTIVITY #act* \\ *Date:* #line(length: 60%)],
+    [*Yr/Sec:* #line(length: 60%)],
+    [*Subject:* #line(length: 70%)],
   )
 ]
 
