@@ -1,10 +1,10 @@
 #set page(paper: "a4", margin: 20mm)
-#set text(font: "Arial", size: 1.09em, fill: black)
-#set par(leading: 1.28em, spacing: 0.55em)
-#set block(spacing: 0.55em)
-#show heading: set block(above: 0.9em, below: 0.45em)
+#set text(font: "Arial", size: 12pt, fill: black)
+#set par(leading: 1em, spacing: 1em)
+#set block(spacing: 1em)
+#show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
-#set table(inset: 0.18em, stroke: 0.06em + black)
+#set table(inset: 0.5em, stroke: 0.075em)
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 #let header(act) = [
   #table(
@@ -23,11 +23,11 @@
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
 
-#header("1")
+#block(above: 0.5em, below: 1em)[#header("1")]
 
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
 
-*I. IDENTIFICATION*
+#block(above: 0.75em, below: 0.5em)[*I. IDENTIFICATION*]
 \
 1. #ans[Transmission medium / communication channel] something that can mediate the propagation of signals for the purposes of telecommunication. Signals are typically imposed on a wave of some kind suitable for the chosen medium.
 \
@@ -40,7 +40,8 @@
 5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible. The process of interpreting the message is known as decoding.
 
 
-*II. Multiple Choice. Encircle the correct answer.*
+#block(above: 0.75em, below: 0.5em)[#pagebreak()
+#block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]]
 \
 #table(
   columns: (1fr, 1fr),
@@ -64,7 +65,7 @@
 )
 
 
-*III. True or False:*
+#block(above: 0.75em, below: 0.5em)[*III. True or False:*]
 \
 Write T if the statement is True or F if False.
 \
@@ -79,10 +80,9 @@ Write T if the statement is True or F if False.
 #ans[F] 5. PLC stands for programmable logo controller.
 
 
-*IV. Complete the flow.*
+#block(above: 0.75em, below: 0.5em)[#block(above: 0.75em, below: 0.5em)[*IV. Complete the flow.*]]
 \
 Complete the following diagram that shows the elements of a control system.
-#pagebreak()
 #align(center)[
   #table(
     columns: (1fr, 0.3fr, 1fr, 0.3fr, 1fr),
@@ -94,7 +94,7 @@ Complete the following diagram that shows the elements of a control system.
 \
 #ans[Control-system sequence: set point/input → controller → output/final-control element → process/plant → sensor/measuring element → feedback to controller.]
 \
-*V. Comprehension.*
+#block(above: 0.75em, below: 0.5em)[*V. Comprehension.*]
 \
 1. What is the importance of data transmission?
 \
