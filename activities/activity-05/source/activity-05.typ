@@ -1,8 +1,10 @@
 #set page(paper: "a4", margin: 20mm)
-#set text(font: "Arial", size: 12pt, fill: black)
-#set par(leading: 0.28em, spacing: 0.12em)
+#set text(font: "Arial", size: 1.09em, fill: black)
+#set par(leading: 1.28em, spacing: 0.55em)
+#set block(spacing: 0.55em)
+#show heading: set block(above: 0.9em, below: 0.45em)
 #set heading(numbering: none)
-#set table(inset: 2pt, stroke: 0.7pt + black)
+#set table(inset: 0.18em, stroke: 0.06em + black)
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 #let header(act) = [
   #table(
@@ -13,21 +15,21 @@
 ]
 #let ruled(n) = {
   for i in range(n) {
-    line(length: 100%, stroke: 0.6pt + black)
-    v(5pt)
+    line(length: 100%, stroke: 0.05em + black)
+    block(below: 0.4em)[ ]
   }
 }
 
 #align(left)[*Activity number*]
-#v(6pt)
+#block(above: 0.55em)[ ]
 #header("1")
-#v(12pt)
+#block(above: 1.09em)[ ]
 *I. Identification: Identity the following PID in the picture below.*
-#v(5pt)
+#block(above: 0.45em)[ ]
 #align(center)[#image("../assets/pid.svg.txt", format: "svg", width: 88%)]
-#v(3pt)
+#block(above: 0.27em)[ ]
 #align(center)[*P&ID — numbered process and instrument layout (black and white)*]
-#v(8pt)
+#block(above: 0.73em)[ ]
 *II. Description. Explain how the control system works. The weight control system shown in the Figure below seems to be an automatic bartender.*
 
 #pagebreak()
@@ -35,7 +37,7 @@
   #image("../assets/img9.jpg", width: 40%)
 ]
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
-#v(8pt)
+#block(above: 0.73em)[ ]
 *III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*
 \
 a. Control (manipulating) variable
