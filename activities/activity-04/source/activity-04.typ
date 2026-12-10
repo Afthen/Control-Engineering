@@ -1,10 +1,10 @@
 #set page(paper: "a4", margin: 20mm)
-#set text(font: "Arial", size: 1.09em, fill: black)
-#set par(leading: 1.28em, spacing: 0.55em)
-#set block(spacing: 0.55em)
-#show heading: set block(above: 0.9em, below: 0.45em)
+#set text(font: "Arial", size: 12pt, fill: black)
+#set par(leading: 1em, spacing: 1em)
+#set block(spacing: 1em)
+#show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
-#set table(inset: 0.18em, stroke: 0.06em + black)
+#set table(inset: 0.5em, stroke: 0.075em)
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 #let header(act) = [
   #table(
@@ -24,7 +24,7 @@
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
 
-#header("1")
+#block(above: 0.5em, below: 1em)[#header("1")]
 
 #align(center)[*TRANSMISSION TECHNIQUES*]
 
