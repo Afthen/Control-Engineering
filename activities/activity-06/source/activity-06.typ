@@ -1,5 +1,6 @@
 #import "../../template.typ": *
 #show: worksheet
+#header()
 
 #align(center)[*Activity #4 – ICE Lecture*]
 *Instructions:*
@@ -17,10 +18,9 @@
 
 3. #ans[Simplex communication] it is a communication channel that sends information in one direction only. The International Telecommunication Union definition is a communications channel that operates in one direction at a time.
 
-4. #ans[Transmitter] It performed the function of modulating the audio signal and radiating the same in the form of an electromagnetic wave. It performs signal processing operation and thereby it couples the input message signal to the communication channel.
+4. #ans[Transmitter] It performs signal processing and couples the input message signal to the communication channel.
 
-5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible. The process of interpreting the message is known as decoding.
-
+5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible.
 
 #set par(spacing: 0.5em)
 #block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]
@@ -46,7 +46,6 @@
   [c. General Electric], [d. Audi],
 )
 
-
 #pagebreak()
 #block(above: 1.5em, below: 0.75em)[*III. True or False:*]
 
@@ -62,14 +61,13 @@ Write T if the statement is True or F if False.
 
 #ans[F] 5. PLC stands for programmable logo controller.
 
-
 #set par(spacing: 1em)
 #block(above: 1.5em, below: 0.75em)[*IV. Complete the flow.*]
 
 Complete the following diagram that shows the elements of a control system.
 #align(center)[#image("../assets/img11.jpg", width: 100%)]
 
-#ans[Input / Set point → Controller (PLC) → Output / Actuator]
+#ans[Input / set point → controller (PLC) → output / actuator; the feedback sensor measures the process variable and returns it to the controller.]
 
 #block(above: 1.5em, below: 0.75em)[*V. Comprehension.*]
 
@@ -79,12 +77,12 @@ Complete the following diagram that shows the elements of a control system.
 
 2. What could be the trends of Programmable Logic Controllers (PLC) in the future?
 
-#ans[Future trends include Industrial Ethernet, IIoT/cloud integration, cybersecurity, edge analytics, AI diagnostics and digital twins.]
+#ans[Future trends include Industrial Ethernet, IIoT and cloud integration, stronger cybersecurity, edge analytics, AI-assisted diagnostics, and digital twins.]
 
 3. What are the four major parts of a ladder diagram?
 
-#ans[Two power rails, rungs, input contacts and output coils.]
+#ans[Two power rails, rungs, input contacts, and output coils.]
 
-4. Give five popular programming languages for PLC
+4. Give five popular programming languages for PLC.
 
-#ans[Ladder Diagram (LD), Function Block Diagram (FBD), Structured Text (ST), Sequential Function Chart (SFC) and Instruction List (IL, legacy).]
+#ans[Ladder Diagram (LD), Function Block Diagram (FBD), Structured Text (ST), Sequential Function Chart (SFC), and Instruction List (IL, legacy).]
