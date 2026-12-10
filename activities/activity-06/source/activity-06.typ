@@ -28,21 +28,21 @@
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
 
 #block(above: 0.75em, below: 0.5em)[*I. IDENTIFICATION*]
-\
+
 1. #ans[Transmission medium / communication channel] something that can mediate the propagation of signals for the purposes of telecommunication. Signals are typically imposed on a wave of some kind suitable for the chosen medium.
-\
+
 2. #ans[Point-to-point connection] it is telecommunication, a point-to-point connection refers to a communications connection between two communication endpoints or nodes. An example is a telephone call, in which one telephone is connected with one another and what is said by one caller can only be heard by the other.
-\
+
 3. #ans[Simplex communication] it is a communication channel that sends information in one direction only. The International Telecommunication Union definition is a communications channel that operates in one direction at a time.
-\
+
 4. #ans[Transmitter] It performed the function of modulating the audio signal and radiating the same in the form of an electromagnetic wave. It performs signal processing operation and thereby it couples the input message signal to the communication channel.
-\
+
 5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible. The process of interpreting the message is known as decoding.
 
 
-#block(above: 0.75em, below: 0.5em)[#pagebreak()
-#block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]]
-\
+#pagebreak()
+#block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]
+
 #table(
   columns: (1fr, 1fr),
   stroke: none,
@@ -66,22 +66,22 @@
 
 
 #block(above: 0.75em, below: 0.5em)[*III. True or False:*]
-\
+
 Write T if the statement is True or F if False.
-\
+
 #ans[T] 1. A solenoid is an example of an output device.
-\
+
 #ans[T] 2. To increase the number of inputs and outputs of the PLC, one can use expansion modules.
-\
+
 #ans[T] 3. The part that monitors the inputs and makes decisions in a PLC is the CPU.
-\
+
 #ans[F] 4. In a PLC “I” is used for output and “Q” is used for input.
-\
+
 #ans[F] 5. PLC stands for programmable logo controller.
 
 
 #block(above: 0.75em, below: 0.5em)[#block(above: 0.75em, below: 0.5em)[*IV. Complete the flow.*]]
-\
+
 Complete the following diagram that shows the elements of a control system.
 #align(center)[
   #table(
@@ -91,23 +91,23 @@ Complete the following diagram that shows the elements of a control system.
     [#ans[Input / Set point]], [→], [#ans[Controller (PLC)]], [→], [#ans[Output / Actuator]],
   )
 ]
-\
+
 #ans[Control-system sequence: set point/input → controller → output/final-control element → process/plant → sensor/measuring element → feedback to controller.]
-\
+
 #block(above: 0.75em, below: 0.5em)[*V. Comprehension.*]
-\
+
 1. What is the importance of data transmission?
-\
+
 #ans[Data transmission carries measurements, commands and status between sensors, controllers and actuators, enabling monitoring, coordination, feedback control and remote operation.]
-\
+
 2. What could be the trends of Programmable Logic Controllers (PLC) in the future?
-\
+
 #ans[Future trends include Industrial Ethernet, IIoT/cloud integration, cybersecurity, edge analytics, AI diagnostics and digital twins.]
-\
+
 3. What are the four major parts of a ladder diagram?
-\
+
 #ans[Two power rails, rungs, input contacts and output coils.]
-\
+
 4. Give five popular programming languages for PLC
-\
+
 #ans[Ladder Diagram (LD), Function Block Diagram (FBD), Structured Text (ST), Sequential Function Chart (SFC) and Instruction List (IL, legacy).]
