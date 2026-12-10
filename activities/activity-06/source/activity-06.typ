@@ -1,12 +1,10 @@
 #import "../../template.typ": *
 #show: worksheet
-#header()
+#header(4)
 
 #align(center)[*Activity #4 – ICE Lecture*]
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
-
-#align(center)[#image("../assets/img5.jpg", width: 100%)]
 
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
 
