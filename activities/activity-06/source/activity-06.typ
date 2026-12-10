@@ -16,18 +16,17 @@
 #let ruled(n) = {
   for i in range(n) {
     line(length: 100%, stroke: 0.05em + black)
-    block(below: 0.4em)[ ]
   }
 }
 
 #align(center)[*Activity #4 – ICE Lecture*]
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
-#block(above: 0.55em)[ ]
+
 #header("1")
-#block(above: 0.73em)[ ]
+
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
-#block(above: 0.73em)[ ]
+
 *I. IDENTIFICATION*
 \
 1. #ans[Transmission medium / communication channel] something that can mediate the propagation of signals for the purposes of telecommunication. Signals are typically imposed on a wave of some kind suitable for the chosen medium.
@@ -40,7 +39,7 @@
 \
 5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible. The process of interpreting the message is known as decoding.
 
-#block(above: 0.73em)[ ]
+
 *II. Multiple Choice. Encircle the correct answer.*
 \
 #table(
@@ -64,7 +63,7 @@
   [c. General Electric], [d. Audi],
 )
 
-#block(above: 0.73em)[ ]
+
 *III. True or False:*
 \
 Write T if the statement is True or F if False.
@@ -79,7 +78,7 @@ Write T if the statement is True or F if False.
 \
 #ans[F] 5. PLC stands for programmable logo controller.
 
-#block(above: 0.73em)[ ]
+
 *IV. Complete the flow.*
 \
 Complete the following diagram that shows the elements of a control system.
