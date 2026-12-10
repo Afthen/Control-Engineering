@@ -1,6 +1,4 @@
 
-#import "embedded-assets.typ": pid_figure as bartender_figure
-
 #set page(paper: "a4", margin: 20mm)
 #set text(font: "Libertinus Serif", size: 12pt, fill: black)
 #set par(leading: 0.28em, spacing: 0.12em)
@@ -99,7 +97,7 @@ III. True or False. Write T if the statement is true and F if it is false.
 
 #pagebreak()
 #align(center)[
-  #scale(x: 36%, y: 36%)[#bartender_figure]
+  #image("../Activity--5-ICE-Lab/img9.jpg", width: 40%)
 ]
 #align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
 #v(8pt)
