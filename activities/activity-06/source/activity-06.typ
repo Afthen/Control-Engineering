@@ -1,6 +1,6 @@
 #set page(paper: "a4", margin: 20mm)
 #set text(font: "Arial", size: 12pt, fill: black)
-#set par(leading: 1em, spacing: 1em)
+#set par(leading: 1em, spacing: 0.5em)
 #set block(spacing: 1em)
 #show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
@@ -80,7 +80,8 @@ Write T if the statement is True or F if False.
 #ans[F] 5. PLC stands for programmable logo controller.
 
 
-#block(above: 0.75em, below: 0.5em)[#block(above: 0.75em, below: 0.5em)[*IV. Complete the flow.*]]
+#pagebreak()
+#block(above: 0.75em, below: 0.5em)[*IV. Complete the flow.*]
 
 Complete the following diagram that shows the elements of a control system.
 #align(center)[
