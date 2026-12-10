@@ -11,6 +11,7 @@ on:
       - '**.txt'
       - '**.ttf'
       - '.github/workflows/typst-build.yml'
+      - '!build/**'
   pull_request:
     paths:
       - '**.typ'
@@ -20,10 +21,11 @@ on:
       - '**.svg'
       - '**.ttf'
       - '.github/workflows/typst-build.yml'
+      - '!build/**'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -54,11 +56,26 @@ jobs:
             preview_dir="build/preview/${relative%.typ}"
             mkdir -p "$preview_dir"
             pdftoppm -png -r 120 "$output" "$preview_dir/page"
-          done < <(find . -type f -name '*.typ' -not -path './.git/*' ! -name 'embedded-assets.typ' ! -name 'main.typ' -print0)
+          done < <(find . -type f -name '*.typ' -not -path './.git/*' -not -path './build/*' ! -name 'embedded-assets.typ' ! -name 'main.typ' -print0)
           if [ "$count" -eq 0 ]; then
             echo "No .typ files found; add Typst sources to enable document builds."
           else
             echo "Compiled $count Typst source file(s)."
+          fi
+
+      - name: Publish PDFs and previews to repository
+        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build/pdf build/preview
+          if git diff --cached --quiet; then
+            echo "Generated documents are already up to date."
+          else
+            git commit -m "Build PDFs and page previews"
+            git push
           fi
 
       - name: Upload PDFs and page previews
