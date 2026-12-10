@@ -16,19 +16,18 @@
 #let ruled(n) = {
   for i in range(n) {
     line(length: 100%, stroke: 0.05em + black)
-    block(below: 0.4em)[ ]
   }
 }
 
 #align(center)[*Activity #3 – ICE Lec*]
-#block(above: 0.36em)[ ]
+
 *Instructions:*
 *Answer the following questions. Write your answer on a clean sheet of paper/computerized containing the format below with a 1cm borderline.*
-#block(above: 0.73em)[ ]
+
 #header("1")
-#block(above: 0.73em)[ ]
+
 #align(center)[*TRANSMISSION TECHNIQUES*]
-#block(above: 1.09em)[ ]
+
 I.  Identification
 \
 1. It is one of the basic communication components which converts the mechanical signal present in a sensor to an electrical signal usable by a signal processor.
@@ -48,7 +47,7 @@ Write your answers here.
 4. #ans[Standard instrument signals]
 5. #ans[230 Ω]
 
-#block(above: 0.73em)[ ]
+
 II.  Enumeration
 - Types of Analog Signals (1-3)
 - Types of Digital Signals (4-6)
