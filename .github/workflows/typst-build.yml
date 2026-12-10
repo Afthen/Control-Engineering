@@ -9,6 +9,7 @@ on:
       - '**.jpeg'
       - '**.svg'
       - '**.txt'
+      - '**.ttf'
       - '.github/workflows/typst-build.yml'
   pull_request:
     paths:
@@ -17,6 +18,7 @@ on:
       - '**.jpg'
       - '**.jpeg'
       - '**.svg'
+      - '**.ttf'
       - '.github/workflows/typst-build.yml'
   workflow_dispatch:
 
@@ -48,7 +50,7 @@ jobs:
             output="build/pdf/${relative%.typ}.pdf"
             mkdir -p "$(dirname "$output")"
             echo "Compiling: $source"
-            typst compile "$source" "$output"
+            typst compile --font-path "fonts/Arial Narrow" "$source" "$output"
             preview_dir="build/preview/${relative%.typ}"
             mkdir -p "$preview_dir"
             pdftoppm -png -r 120 "$output" "$preview_dir/page"

@@ -1,5 +1,5 @@
 #set page(paper: "a4", margin: 20mm)
-#set text(font: "Libertinus Serif", size: 12pt, fill: black)
+#set text(font: "Arial Narrow", size: 12pt, fill: black)
 #set par(leading: 0.28em, spacing: 0.12em)
 #set heading(numbering: none)
 #set table(inset: 2pt, stroke: 0.7pt + black)
