@@ -1,6 +1,6 @@
 #set page(paper: "a4", margin: 20mm)
 #set text(font: "Arial", size: 12pt, fill: black)
-#set par(leading: 1em, spacing: 1em)
+#set par(leading: 1em, spacing: 0.5em)
 #set block(spacing: 1em)
 #show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
@@ -60,7 +60,7 @@ Write your answers here.
 3. #ans[Pneumatic pressure (3–15 psi)]
 4. #ans[Binary / on–off]
 
-#pagebreak()
+#
 5. #ans[Current (4–20 mA)]
 6. #ans[Pulse / frequency]
 7. #ans[Continuous signal representation]
