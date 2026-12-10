@@ -1,6 +1,6 @@
 #set page(paper: "a4", margin: 20mm)
 #set text(font: "Arial", size: 12pt, fill: black)
-#set par(leading: 1em, spacing: 0.5em)
+#set par(leading: 1.25em, spacing: 0.5em)
 #set block(spacing: 1em)
 #show heading: set block(above: 1em, below: 1em)
 #set heading(numbering: none)
@@ -35,7 +35,7 @@
 #align(center)[
   #image("../assets/img9.jpg", width: 40%)
 ]
-#align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]
+#block(above: 0.5em, below: 1em)[#align(center)[*Figure 3. A weight control system from the Antics. An automatic bartender?*]]
 
 #block(above: 0.75em, below: 0.5em)[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
 
@@ -45,7 +45,7 @@ b. Disturbances or loads or environmental variables (these are alternative names
 
 Make your own assumptions.
 
-*The processes are as follows:*
+#block(above: 0.75em, below: 0.5em)[*The processes are as follows:*]
 
 a. Robot arm or manipulator is driven by an electric motor (arm position)
 
