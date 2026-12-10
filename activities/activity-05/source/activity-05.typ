@@ -1,10 +1,8 @@
 #import "../../template.typ": *
 #show: worksheet
-#header()
+#header(2)
 
 #align(center)[*Activity – Instrumentation and Control*]
-
-#align(center)[#image("../assets/img5.jpg", width: 100%)]
 
 #block(above: 1.5em, below: 0.75em)[*I. Identification: Identify the numbered items in the P&ID below.*]
 
