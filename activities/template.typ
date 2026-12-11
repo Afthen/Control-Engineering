@@ -1,9 +1,9 @@
-#let worksheet(body) = {
+#let worksheet(body, font: "Libertinus Serif") = {
   set page(paper: "a4", margin: 20mm)
   // Libertinus Serif is bundled with Typst; fixed line-box edges prevent
   // bold glyph metrics from changing the height of individual lines.
   set text(
-    font: "Libertinus Serif",
+    font: font,
     size: 12pt,
     fill: black,
     top-edge: 0.8em,
