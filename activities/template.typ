@@ -1,7 +1,7 @@
 #let worksheet(body) = {
   set page(paper: "a4", margin: 20mm)
-  // Fixed font metrics keep bold and regular runs on the same baseline.
-  set text(font: "Arial", size: 12pt, fill: black, top-edge: "ascender", bottom-edge: "descender")
+  // Roboto Condensed provides a compact sans-serif face with stable metrics.
+  set text(font: "Roboto Condensed", size: 12pt, fill: black, top-edge: "ascender", bottom-edge: "descender")
   set par(leading: 1em, spacing: 0.8em)
   set block(spacing: 0.8em)
   show heading: set block(above: 0.8em, below: 0.8em)
