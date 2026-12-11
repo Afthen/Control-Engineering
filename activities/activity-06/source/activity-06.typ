@@ -8,7 +8,7 @@
 
 #align(center)[*Programmable Logic Controller (PLC) Fundamentals*]
 
-#block(above: 1.5em, below: 0.75em)[*I. IDENTIFICATION*]
+#section[*I. IDENTIFICATION*]
 
 1. #ans[Transmission medium / communication channel] something that can mediate the propagation of signals for the purposes of telecommunication. Signals are typically imposed on a wave of some kind suitable for the chosen medium.
 
@@ -21,7 +21,7 @@
 5. #ans[Decoding] It is to interpret the sender's message, both verbal and nonverbal, with as little distortion as possible.
 
 #set par(spacing: 0.5em)
-#block(above: 0.5em, below: 0.75em)[*II. Multiple Choice. Encircle the correct answer.*]
+#section[*II. Multiple Choice. Encircle the correct answer.*]
 
 #table(
   columns: (1fr, 1fr),
@@ -45,7 +45,7 @@
 )
 
 #pagebreak()
-#block(above: 1.5em, below: 0.75em)[*III. True or False:*]
+#section[*III. True or False:*]
 
 Write T if the statement is True or F if False.
 
@@ -60,14 +60,14 @@ Write T if the statement is True or F if False.
 #ans[F] 5. PLC stands for programmable logo controller.
 
 #set par(spacing: 1em)
-#block(above: 1.5em, below: 0.75em)[*IV. Complete the flow.*]
+#section[*IV. Complete the flow.*]
 
 Complete the following diagram that shows the elements of a control system.
 #align(center)[#image("../assets/img11.jpg", width: 100%)]
 
 #ans[Input / set point → controller (PLC) → output / actuator; the feedback sensor measures the process variable and returns it to the controller.]
 
-#block(above: 1.5em, below: 0.75em)[*V. Comprehension.*]
+#section[*V. Comprehension.*]
 
 1. What is the importance of data transmission?
 
