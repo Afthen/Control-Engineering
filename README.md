@@ -47,7 +47,7 @@ Browse all generated pages in [build/previews](build/previews/).
 │       ├── originals/
 │       └── source/
 ├── assets/
-│   └── fonts/arial-narrow/
+│   └── fonts/arial-narrow/  # retained for comparison/rollback
 ├── build/
 │   ├── pdf/
 │   └── previews/
@@ -67,4 +67,4 @@ Browse all generated pages in [build/previews](build/previews/).
 
 Push changes to activity Typst sources or their assets on `main`, or run the **Build Typst activity sheets** workflow manually from the Actions tab. The workflow compiles the sources, publishes PDFs/previews under `build/`, and uploads a 30-day workflow artifact.
 
-All activity sheets use A4 paper, 20 mm margins, and 12 pt Arial (bundled font files).
+All activity sheets use A4 paper, 20 mm margins, and 12 pt Roboto Condensed. The build workflow installs the font package before compiling so the same family is used in CI.
