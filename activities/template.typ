@@ -1,17 +1,16 @@
 #let worksheet(body) = {
   set page(paper: "a4", margin: 20mm)
-  // Libertinus Serif is bundled with Typst, so builds do not depend on host fonts.
-  // Pin the line-box edges to the font's ascender/descender metrics so bold runs
-  // cannot enlarge individual lines and disturb the paragraph rhythm.
+  // Libertinus Serif is bundled with Typst; fixed line-box edges prevent
+  // bold glyph metrics from changing the height of individual lines.
   set text(
     font: "Libertinus Serif",
     size: 12pt,
     fill: black,
-    top-edge: "ascender",
-    bottom-edge: "descender",
+    top-edge: 0.8em,
+    bottom-edge: -0.2em,
   )
-  // Leading is the baseline-to-baseline gap; keep it consistent for all runs.
-  set par(leading: 0.7em, spacing: 0.8em)
+  // Keep a modest, uniform interline gap; the line box itself is fixed at 1em.
+  set par(leading: 0.2em, spacing: 0.8em)
   set block(spacing: 0.8em)
   show heading: set block(above: 0.8em, below: 0.8em)
   set heading(numbering: none)
