@@ -39,8 +39,10 @@
   table.cell(colspan: 2)[4. Solenoids, lamps, motors are connected to:],
   [a. Analog output], [#ans[b. Digital output]],
   [c. Analog input], [d. Digital input],
-  table.cell(colspan: 2)[5. First commercial & successful Programmable Logic Controllers was designed and developed by:],
-  table.cell(colspan: 2)[#block(breakable: false)[#grid(columns: (1fr, 1fr), [#ans[a. Modicon]], [b. Apple], [c. General Electric], [d. Audi])]],
+  table.cell(colspan: 2)[#block(breakable: false)[
+    5. First commercial & successful Programmable Logic Controllers was designed and developed by:
+    #grid(columns: (1fr, 1fr), [#ans[a. Modicon]], [b. Apple], [c. General Electric], [d. Audi])
+  ]],
 )
 
 #section[*III. True or False:*]
