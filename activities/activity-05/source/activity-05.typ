@@ -4,7 +4,7 @@
 
 #align(center)[*Activity – Instrumentation and Control*]
 
-#block(above: 1.5em, below: 0.75em)[*I. Identification: Identify the numbered items in the P&ID below.*]
+#section[*I. Identification: Identify the numbered items in the P&ID below.*]
 
 #align(center)[#image("../assets/img6.jpg", width: 78%, height: 111mm, fit: "contain")]
 
@@ -24,7 +24,7 @@
 11. #ans[Alarm / shutdown device (ASD)]
 12. #ans[Solenoid-operated shutoff valve / actuator]
 
-#block(above: 1.5em, below: 0.75em)[*II. Description. Explain how the control system works. The weight control system shown in the figure below seems to be an automatic bartender.*]
+#section[*II. Description. Explain how the control system works. The weight control system shown in the figure below seems to be an automatic bartender.*]
 
 #pagebreak()
 #align(center)[
@@ -34,7 +34,7 @@
 
 #ans[The system dispenses a drink into a container while monitoring its weight. The weighing mechanism (or load cell) measures the increasing mass and sends a feedback signal to the controller. The controller compares the measured weight with the desired set point and operates the pump or control valve. When the target weight is reached, the controller closes the valve and stops the flow. This is closed-loop control because the measured output continuously influences the control action. Disturbances include variations in supply pressure, liquid flow rate, container position and measurement noise.]
 
-#block(above: 1.5em, below: 0.75em)[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
+#section[*III. Statement. Below are mentioned several processes which are supposed to be controlled. The process output variable is indicated in parentheses. For each of the processes, identify the:*]
 
 a. Control (manipulating) variable
 
