@@ -1,84 +1,63 @@
-name: Build Typst activity sheets
+name: Controlled Typst font comparison
 
 on:
   push:
     paths:
-      - 'activities/*.typ'
-      - 'activities/**/*.typ'
-      - 'activities/**/assets/**'
+      - 'activities/**'
       - '.github/workflows/typst-build.yml'
-      - '!build/**'
   pull_request:
     paths:
-      - 'activities/*.typ'
-      - 'activities/**/*.typ'
-      - 'activities/**/assets/**'
+      - 'activities/**'
       - '.github/workflows/typst-build.yml'
-      - '!build/**'
   workflow_dispatch:
 
-concurrency:
-  group: typst-build-${{ github.ref }}
-  cancel-in-progress: true
-
-permissions:
-  contents: write
-
 jobs:
-  build:
+  compare-fonts:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source revision
-        uses: actions/checkout@v4
-      - name: Install Typst
-        uses: typst-community/setup-typst@v4
-      - name: Install PDF preview tools
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils
-      - name: Compile activity sheets
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+      - name: Install preview tools and Roboto fonts
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils fonts-roboto-unhinted
+      - name: Compile identical line-box settings with each font
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p build/pdf build/previews
-          count=0
+          mkdir -p build/font-comparison
+          typst fonts > /tmp/typst-fonts.txt
+          if grep -qi 'Roboto Condensed' /tmp/typst-fonts.txt; then
+            ROBOTO='Roboto Condensed'
+          else
+            echo 'Roboto Condensed not present in runner font set; attempting package-provided family scan.'
+            cat /tmp/typst-fonts.txt | grep -i 'Roboto' || true
+            ROBOTO=''
+          fi
           while IFS= read -r -d '' source; do
-            count=$((count + 1))
             activity_dir="$(basename "$(dirname "$(dirname "$source")")")"
             activity="${activity_dir#activity-}"
-            output="build/pdf/activity-${activity}.pdf"
-            preview_dir="build/previews/activity-${activity}"
-            rm -f "$output"
-            rm -rf "$preview_dir"
-            mkdir -p "$preview_dir"
-            echo "Compiling: $source"
-            typst compile --root . "$source" "$output"
-            pdftoppm -png -r 120 "$output" "$preview_dir/page"
+            for font in 'Arial' 'Libertinus Serif'; do
+              safe="$(echo "$font" | tr ' ' '-')"
+              tmp="${source%.typ}.font-test.typ"
+              sed "s/#show: worksheet/#show: worksheet.with(font: \"$font\")/" "$source" > "$tmp"
+              out="build/font-comparison/${safe}/activity-${activity}.pdf"
+              mkdir -p "$(dirname "$out")"
+              typst compile --root . --font-path assets/fonts/arial-narrow "$tmp" "$out"
+              pdftoppm -png -r 120 "$out" "${out%.pdf}-page"
+              rm "$tmp"
+            done
+            if [ -n "$ROBOTO" ]; then
+              tmp="${source%.typ}.font-test.typ"
+              sed "s/#show: worksheet/#show: worksheet.with(font: \"$ROBOTO\")/" "$source" > "$tmp"
+              out="build/font-comparison/Roboto-Condensed/activity-${activity}.pdf"
+              mkdir -p "$(dirname "$out")"
+              typst compile --root . "$tmp" "$out"
+              pdftoppm -png -r 120 "$out" "${out%.pdf}-page"
+              rm "$tmp"
+            fi
           done < <(find activities -type f -path '*/source/*.typ' -print0 | sort -z)
-          if [ "$count" -eq 0 ]; then
-            echo "No activity Typst sources found."
-            exit 1
-          fi
-          echo "Compiled $count activity sheet(s)."
-      - name: Publish PDFs and previews
-        if: success() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-        shell: bash
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add build/pdf build/previews
-          if git diff --cached --quiet; then
-            echo "Generated documents are already up to date."
-          else
-            git commit -m "Build activity sheet PDFs and previews"
-            git push
-          fi
-      - name: Upload build artifacts
-        if: success()
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: activity-sheets-${{ github.run_number }}
-          path: |
-            build/pdf/
-            build/previews/
+          name: controlled-font-comparison
+          path: build/font-comparison/
           if-no-files-found: error
           retention-days: 30
