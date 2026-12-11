@@ -3,12 +3,14 @@ name: Build Typst activity sheets
 on:
   push:
     paths:
+      - 'activities/*.typ'
       - 'activities/**/*.typ'
       - 'activities/**/assets/**'
       - '.github/workflows/typst-build.yml'
       - '!build/**'
   pull_request:
     paths:
+      - 'activities/*.typ'
       - 'activities/**/*.typ'
       - 'activities/**/assets/**'
       - '.github/workflows/typst-build.yml'
