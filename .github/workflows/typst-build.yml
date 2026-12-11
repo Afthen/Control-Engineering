@@ -35,7 +35,7 @@ jobs:
           while IFS= read -r -d '' source; do
             activity_dir="$(basename "$(dirname "$(dirname "$source")")")"
             activity="${activity_dir#activity-}"
-            for font in 'Arial Narrow' 'Libertinus Serif'; do
+            for font in 'Arial' 'Libertinus Serif'; do
               safe="$(echo "$font" | tr ' ' '-')"
               tmp="${source%.typ}.font-test.typ"
               sed "s/#show: worksheet/#show: worksheet.with(font: \"$font\")/" "$source" > "$tmp"
