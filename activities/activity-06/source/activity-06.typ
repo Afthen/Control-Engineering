@@ -44,7 +44,6 @@
   [c. General Electric], [d. Audi],
 )
 
-#pagebreak()
 #section[*III. True or False:*]
 
 Write T if the statement is True or F if False.
