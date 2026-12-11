@@ -12,6 +12,9 @@
 
 #let ans(x) = text(fill: black, weight: "regular")[#x]
 
+// Reusable section heading; content remains breakable and flows naturally.
+#let section(body) = block(above: 1.5em, below: 0.75em)[#body]
+
 // One editable reproduction of the original three-column, two-row header.
 #let header(act) = [
   #table(
