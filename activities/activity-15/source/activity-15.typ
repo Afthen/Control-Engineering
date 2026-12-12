@@ -10,7 +10,6 @@
 #let color-red-text = color.oklch(50%, 0.75, 25deg)
 #let color-oxidation-bg = color.oklch(50%, 0.75, 145deg)
 #let color-neutral-bg = color.oklch(50%, 0.75, 285deg)
-
 #let inset-standard = 1em
 #let radius-standard = 0.5em
 #let gutter-standard = 1em
@@ -207,7 +206,62 @@ This paper discusses three related condition and safety properties: flash point,
 
   + *What is the operating principle of an open-cup tester?*
 
-    A measured quantity of sample is placed in an open cup and heated at a controlled rate. As temperature rises, vapor forms above the liquid. At prescribed temperature intervals, a small test flame is passed over the surface. The first momentary ignition is recorded as the flash point. Heating continues, and the temperature at which the vapor sustains combustion for the required observation period is recorded as the fire point. ASTM D92 specifies the conditions for the C…973 tokens truncated…s: radius-standard)[
+    A measured quantity of sample is placed in an open cup and heated at a controlled rate. As temperature rises, vapor forms above the liquid. At prescribed temperature intervals, a small test flame is passed over the surface. The first momentary ignition is recorded as the flash point. Heating continues, and the temperature at which the vapor sustains combustion for the required observation period is recorded as the fire point. ASTM D92 specifies the conditions for the Cleveland open-cup procedure #link(<ref-astm-d92>)[(ASTM International, 2024a)].
+
+  + *How does the apparatus determine the flash point?*
+
+    The operator heats the sample while monitoring its temperature with the specified thermometer. The test flame is applied across the cup at the intervals required by the method. When a distinct flash appears over the sample, the corresponding temperature is recorded as the flash point. The operator must distinguish a true flash from a persistent flame or unrelated ignition.
+
+  + *How is the fire point determined?*
+
+    After the flash point has been observed, the sample is heated further and the test flame is applied as prescribed. The fire point is the temperature at which the sample's vapor ignites and continues to burn for the required period. The exact observation and reporting procedure must follow the current edition of the test method.
+
+  + *Why is a thermometer necessary during the experiment?*
+
+    It provides the temperature measurement needed to report the flash and fire points. Without an accurate thermometer and correct positioning, the recorded values may not represent the sample temperature. A suitable range, calibration status, and reading technique are therefore important.
+
+  + *Why must the lubricant be heated gradually?*
+
+    Controlled heating allows vapor formation and temperature change to follow the test method. Heating too rapidly can cause temperature overshoot, uneven heating, or an incorrect observation interval, producing an unreliable result. Gradual heating also reduces the chance of splashing or sudden vapor release.
+
+  + *What is the purpose of the ignition source?*
+
+    The test flame checks whether vapor above the sample has reached an ignitable concentration. Its application must be controlled and consistent because flame size, position, and timing can affect the observation. The ignition source is used only as specified by the test procedure.
+
+  + *What precautions must be observed when conducting the experiment?*
+
+    - Perform the test only in an approved laboratory area with suitable ventilation and fire protection.
+    - Follow the current test method and the laboratory's written procedure; do not improvise a heating or ignition arrangement.
+    - Wear appropriate eye protection, laboratory coat, and heat-resistant gloves when handling hot apparatus.
+    - Keep unnecessary combustible materials away and control access to the test area.
+    - Inspect the apparatus, thermometer, cup, and heating system before use.
+    - Use a small, representative sample and avoid spills or overfilling.
+    - Never leave a heated oil sample unattended.
+    - Keep an appropriate fire extinguisher and emergency shutdown procedure available; never use water on an oil fire.
+    - Allow the apparatus to cool safely before cleaning or handling it.
+    - Dispose of used oil and contaminated materials according to laboratory and environmental rules.
+
+    #figure(
+      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
+        #align(center + horizon)[*Simplified open-cup test arrangement*]
+        #grid(
+          columns: 3,
+          column-gutter: gutter-standard,
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
+            *Thermometer*
+            
+            ↓
+            
+            Measures sample temperature.
+          ]]],
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
+            *Test flame*
+            
+            →
+            
+            Applied above the sample at specified intervals.
+          ]]],
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
             *Open cup*
             
             ◡
