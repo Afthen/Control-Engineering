@@ -43,9 +43,9 @@
 
 *Introduction*
 
-Lubricants reduce friction and wear between moving surfaces, carry heat away from contact zones, help seal clearances, protect metals from corrosion, and transport contaminants toward filters or sumps. Their condition therefore affects machine efficiency, reliability, operating cost, and safety. A lubricant is not selected by viscosity alone: volatility, thermal stability, oxidation resistance, additive chemistry, compatibility, and the operating environment must also be considered (Pirro et al., 2016; Mortier et al., 2010).
+Lubricants reduce friction and wear between moving surfaces, carry heat away from contact zones, help seal clearances, protect metals from corrosion, and transport contaminants toward filters or sumps. Their condition therefore affects machine efficiency, reliability, operating cost, and safety. A lubricant is not selected by viscosity alone: volatility, thermal stability, oxidation resistance, additive chemistry, compatibility, and the operating environment must also be considered (#link(<ref-pirro>)[Pirro et al., 2016]; #link(<ref-mortier>)[Mortier et al., 2010]).
 
-This paper discusses three related condition and safety properties: flash point, fire point, and acidity. Flash and fire point testing evaluates how a heated oil sample behaves when exposed to a small ignition source. Acidity testing estimates the amount of acidic material in the oil. These tests provide useful evidence, but none should be interpreted in isolation. In particular, a flash point is not a complete measure of fire risk, and an acid number is not a direct prediction of corrosion in a particular machine (ASTM International, 2024a, 2024b).
+This paper discusses three related condition and safety properties: flash point, fire point, and acidity. Flash and fire point testing evaluates how a heated oil sample behaves when exposed to a small ignition source. Acidity testing estimates the amount of acidic material in the oil. These tests provide useful evidence, but none should be interpreted in isolation. In particular, a flash point is not a complete measure of fire risk, and an acid number is not a direct prediction of corrosion in a particular machine (#link(<ref-astm-d92>)[ASTM International, 2024a], #link(<ref-astm-d664>)[2024b]).
 
 #set enum(full: true, numbering: (..nums) => {
   let n = nums.pos()
@@ -60,7 +60,7 @@ This paper discusses three related condition and safety properties: flash point,
 
   + *Viscosity.* A fluid's resistance to flow or deformation under shear. Dynamic viscosity relates shear stress to velocity gradient; kinematic viscosity is dynamic viscosity divided by fluid density. Viscosity is important because it affects the thickness of the lubricating film, leakage, frictional losses, and the ability of oil to circulate during starting and normal operation #link(<ref-stachowiak>)[(Stachowiak & Batchelor, 2013)].
 
-  + *Flash point.* The lowest temperature, under a specified test method, at which a liquid gives off enough vapor near its surface to form an ignitable mixture with air that flashes when an ignition source is applied. It is a standardized indicator of a liquid's tendency to form ignitable vapor, not its actual operating temperature or a complete fire-risk rating (ASTM International, 2024a; Occupational Safety and Health Administration [OSHA], n.d.).
+  + *Flash point.* The lowest temperature, under a specified test method, at which a liquid gives off enough vapor near its surface to form an ignitable mixture with air that flashes when an ignition source is applied. It is a standardized indicator of a liquid's tendency to form ignitable vapor, not its actual operating temperature or a complete fire-risk rating (#link(<ref-astm-d92>)[ASTM International, 2024a]; #link(<ref-osha>)[OSHA, n.d.]).
 
   + *Fire point.* The lowest temperature in a specified test at which the vapor above a heated liquid ignites and continues to burn for at least 5 seconds under the specified test conditions. It indicates the sample's ability to sustain combustion after ignition. In the Cleveland open-cup method, the fire point is observed after the flash point as the sample continues to heat #link(<ref-astm-d92>)[(ASTM International, 2024a)].
 
@@ -86,7 +86,7 @@ This paper discusses three related condition and safety properties: flash point,
 
   + *Base Number (BN).* The amount of acid, expressed as an equivalent quantity of potassium hydroxide in mg KOH/g, that a lubricant can neutralize under a specified test method. It is especially important in engine oils, where alkaline additives help neutralize acidic combustion products. BN is not a universal measure of oil quality by itself.
 
-  + *Oxidation of lubricating oil.* A chemical reaction between oil constituents and oxygen, accelerated by heat, metal catalysts, and time. Oxidation can form acids, varnish, sludge, and other degradation products; it may also increase viscosity and reduce the oil's ability to protect machine surfaces (Mortier et al., 2010; Pirro et al., 2016).
+  + *Oxidation of lubricating oil.* A chemical reaction between oil constituents and oxygen, accelerated by heat, metal catalysts, and time. Oxidation can form acids, varnish, sludge, and other degradation products; it may also increase viscosity and reduce the oil's ability to protect machine surfaces (#link(<ref-mortier>)[Mortier et al., 2010]; #link(<ref-pirro>)[Pirro et al., 2016]).
 
   + *Oil degradation.* The deterioration of a lubricant's physical or chemical properties during storage or service. Causes include oxidation, thermal stress, contamination, additive depletion, water ingress, and mechanical shear. Degradation may appear as viscosity change, increased acid number, deposits, foaming, or reduced protective performance.
 
@@ -295,7 +295,7 @@ This paper discusses three related condition and safety properties: flash point,
 
   + *How does oil oxidation contribute to acidity?*
 
-    Oxidation reactions convert susceptible oil molecules into oxygen-containing products, including organic acids. As oxidation progresses, acid number may increase. Oxidation can also form varnish and sludge, increase viscosity, and impair heat transfer or flow. Temperature, oxygen exposure, time, and catalytic metals influence the rate of oxidation (Mortier et al., 2010; Pirro et al., 2016).
+    Oxidation reactions convert susceptible oil molecules into oxygen-containing products, including organic acids. As oxidation progresses, acid number may increase. Oxidation can also form varnish and sludge, increase viscosity, and impair heat transfer or flow. Temperature, oxygen exposure, time, and catalytic metals influence the rate of oxidation (#link(<ref-mortier>)[Mortier et al., 2010]; #link(<ref-pirro>)[Pirro et al., 2016]).
 
   + *How can acidic lubricants affect machine components?*
 
