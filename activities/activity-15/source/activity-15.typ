@@ -1,16 +1,6 @@
 #set page(
   paper: "a4",
-  margin: 2cm,
-  background: place(
-    top + left,
-    dx: 1cm,
-    dy: 1cm,
-    rect(
-      width: 100% - 2cm,
-      height: 100% - 2cm,
-      stroke: 1pt,
-    )
-  )
+  margin: 2cm
 )
 
 #set text(
@@ -21,7 +11,11 @@
 
 #set align(center)
 
+*FINAL RESEARCH REQUIREMENT*
+
 *M.E. Laboratory 2*
+
+*EXPERIMENT NO. 10: Test for Flash Point, Fire Point, and Acidity of Lubricants*
 
 #table(
   columns: 3,
@@ -36,17 +30,7 @@
   [December 11, 2026],
 )
 
-*FINAL RESEARCH REQUIREMENT*
-
-*EXPERIMENT NO. 10*
-
-*Test for Flash Point, Fire Point, and Acidity of Lubricants*
-
-*Research Paper*
-
 #set align(left)
-
-#set par(justify: true)
 
 *Introduction*
 
@@ -158,17 +142,17 @@ This paper discusses three related condition and safety properties: flash point,
     Testing can support lubricant acceptance, storage and handling decisions, investigation of abnormal oil condition, and evaluation of possible volatile contamination. In a high-temperature gearbox, turbine, compressor, hydraulic system, or engine, the results provide useful information for maintenance and safety personnel. They should be considered alongside viscosity, water content, particle contamination, oxidation indicators, and operating history.
 
     #figure(
-      block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+      block(stroke: 0.5pt, inset: 0.5em, radius: 0.5em)[
         #align(center)[*Conceptual comparison of flash point and fire point*]
         #grid(
           columns: (1fr, 1fr),
-          column-gutter: 8pt,
-          [#box(width: 100%, fill: rgb("#e8f0ff"), inset: 8pt, radius: 3pt)[
+          column-gutter: 1em,
+          [#box(width: 100%, fill: rgb("#e8f0ff"), inset: 0.5em, radius: 0.5em)[
             *FLASH POINT*
             #align(center)[#text(weight: "bold", fill: rgb("#2457a6"))[Brief flash]]
             Vapor ignites momentarily; flame does not continue.
           ]],
-          [#box(width: 100%, fill: rgb("#fff0e5"), inset: 8pt, radius: 3pt)[
+          [#box(width: 100%, fill: rgb("#fff0e5"), inset: 0.5em, radius: 0.5em)[
             *FIRE POINT*
             #align(center)[#text(weight: "bold", fill: rgb("#a33c16"))[Sustained flame]]
             Vapor production supports continued burning.
@@ -241,22 +225,22 @@ This paper discusses three related condition and safety properties: flash point,
     - Dispose of used oil and contaminated materials according to laboratory and environmental rules.
 
     #figure(
-      block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+      block(stroke: 0.5pt, inset: 1em, radius: 0.5em)[
         #align(center)[*Simplified open-cup test arrangement*]
         #grid(
-          columns: (1fr, 1fr, 1fr),
-          column-gutter: 6pt,
-          [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[
+          columns: 3,
+          column-gutter: 0.5em,
+          [#box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[
             *Thermometer*
             #align(center)[#text[↓]]
             Measures sample temperature.
           ]],
-          [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[
+          [#box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[
             *Test flame*
             #align(center)[#text[→]]
             Applied above the sample at specified intervals.
           ]],
-          [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[
+          [#box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[
             *Open cup*
             #align(center)[#text[◡]]
             Contains the oil sample.
@@ -313,26 +297,26 @@ This paper discusses three related condition and safety properties: flash point,
     A rising acid number relative to the new-oil baseline can indicate oxidation, contamination, or another change in oil condition. Trending the result helps maintenance personnel identify deterioration early, schedule further analysis, investigate operating causes, and make evidence-based oil-change decisions. Limits should be established for the specific lubricant, equipment, and test method rather than applying one universal condemning value.
 
     #figure(
-      block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+      block(stroke: 0.5pt, inset: 0.5em, radius: 0.5em)[
         #align(center)[*Litmus-paper color-change illustration*]
         #grid(
           columns: (1fr, 1fr),
-          column-gutter: 10pt,
+          column-gutter: 1em,
           [*Acidic aqueous sample*
-            #box(width: 100%, fill: rgb("#e5efff"), inset: 8pt, radius: 3pt)[
+            #box(width: 100%, fill: rgb("#e5efff"), inset: 0.5em, radius: 0.5em)[
               #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE LITMUS]]
             ]
             #align(center)[↓]
-            #box(width: 100%, fill: rgb("#ffe6e6"), inset: 8pt, radius: 3pt)[
+            #box(width: 100%, fill: rgb("#ffe6e6"), inset: 0.5em, radius: 0.5em)[
               #align(center)[#text(weight: "bold", fill: rgb("#b42318"))[RED]]
             ]
           ],
           [*Alkaline aqueous sample*
-            #box(width: 100%, fill: rgb("#ffe6e6"), inset: 8pt, radius: 3pt)[
+            #box(width: 100%, fill: rgb("#ffe6e6"), inset: 0.5em, radius: 0.5em)[
               #align(center)[#text(weight: "bold", fill: rgb("#b42318"))[RED LITMUS]]
             ]
             #align(center)[↓]
-            #box(width: 100%, fill: rgb("#e5efff"), inset: 8pt, radius: 3pt)[
+            #box(width: 100%, fill: rgb("#e5efff"), inset: 0.5em, radius: 0.5em)[
               #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE]]
             ]
           ],
@@ -343,27 +327,27 @@ This paper discusses three related condition and safety properties: flash point,
     )
 
     #figure(
-      block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+      block(stroke: 0.5pt, inset: 0.5em, radius: 0.5em)[
         #align(center)[*Simplified oil-oxidation and degradation pathway*]
         #grid(
           columns: (1fr, 0.25fr, 1fr, 0.25fr, 1fr),
-          column-gutter: 3pt,
-          [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[*Oil + oxygen*]],
+          column-gutter: 0.5em,
+          [#box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[*Oil + oxygen*]],
           [#align(center)[→]],
-          [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[*Heat + time + metal catalysts*]],
+          [#box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[*Heat + time + metal catalysts*]],
           [#align(center)[→]],
-          [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[*Oxidation products*]],
+          [#box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[*Oxidation products*]],
         )
         #align(center)[↓]
         #grid(
           columns: (1fr, 1fr, 1fr),
-          column-gutter: 6pt,
-          [#box(width: 100%, inset: 7pt, fill: rgb("#fff1e6"), radius: 3pt)[*Organic acids*]],
-          [#box(width: 100%, inset: 7pt, fill: rgb("#fff1e6"), radius: 3pt)[*Varnish / sludge*]],
-          [#box(width: 100%, inset: 7pt, fill: rgb("#fff1e6"), radius: 3pt)[*Viscosity change*]],
+          column-gutter: 0.5em,
+          [#box(width: 100%, inset: 0.5em, fill: rgb("#fff1e6"), radius: 0.5em)[*Organic acids*]],
+          [#box(width: 100%, inset: 0.5em, fill: rgb("#fff1e6"), radius: 0.5em)[*Varnish / sludge*]],
+          [#box(width: 100%, inset: 0.5em, fill: rgb("#fff1e6"), radius: 0.5em)[*Viscosity change*]],
         )
         #align(center)[↓]
-        #box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[*Possible outcomes: higher acid number, deposits, impaired flow, and reduced lubricant performance*]
+        #box(width: 100%, inset: 0.5em, stroke: 0.5pt, radius: 0.5em)[*Possible outcomes: higher acid number, deposits, impaired flow, and reduced lubricant performance*]
       ],
       caption: [Generalized oxidation pathway. Actual oil chemistry and degradation rate depend on formulation and operating conditions.]
     )
@@ -397,21 +381,21 @@ This paper discusses three related condition and safety properties: flash point,
     *Examples of industrial machinery that use lubricating oil*
 
     #figure(
-      block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+      block(stroke: 0.5pt, inset: 1em, radius: 0.5em)[
         #grid(
-          columns: (1fr, 1fr, 1fr),
-          column-gutter: 8pt,
-          [#box(width: 100%, inset: 8pt, fill: rgb("#f2f4f7"), radius: 3pt)[
+          columns: 3,
+          column-gutter: 1em,
+          [#box(width: 100%, inset: 1em, fill: rgb("#f2f4f7"), radius: 0.5em)[
             #align(center)[#text[⚙]]
             *Industrial gearbox*
             Gear teeth and bearings rely on an oil film to reduce friction, wear, and heat.
           ]],
-          [#box(width: 100%, inset: 8pt, fill: rgb("#f2f4f7"), radius: 3pt)[
+          [#box(width: 100%, inset: 1em, fill: rgb("#f2f4f7"), radius: 0.5em)[
             #align(center)[#text(weight: "bold")[T]]
             *Turbine*
             Journal and thrust bearings use circulating oil for film formation and heat removal.
           ]],
-          [#box(width: 100%, inset: 8pt, fill: rgb("#f2f4f7"), radius: 3pt)[
+          [#box(width: 100%, inset: 1em, fill: rgb("#f2f4f7"), radius: 0.5em)[
             #align(center)[#text(weight: "bold")[C]]
             *Compressor*
             Bearings and, in some designs, rotors or gears require oil for lubrication and cooling.
