@@ -1,6 +1,20 @@
 #import "../../template.typ": *
 #show: worksheet
 
+#set page(
+  background: place(
+    top + left,
+    dx: 1cm,
+    dy: 1cm,
+    rect(
+      width: 100% - 2cm,
+      height: 100% - 2cm,
+      stroke: 1pt,
+    )
+  )
+)
+#set text(stretch: 50%)
+
 #header(15)
 
 #align(center)[
