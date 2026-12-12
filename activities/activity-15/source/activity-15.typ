@@ -1,4 +1,16 @@
 // Centralized layout controls — edit these values to adjust the document consistently.
+// Perceptually balanced palette selected in OKLCH (OKLab), tuned for white paper.
+#let color-flash-bg = rgb("#E7F2FC")
+#let color-flash-text = rgb("#285476")
+#let color-fire-bg = rgb("#FAEEDE")
+#let color-fire-text = rgb("#73421C")
+#let color-blue-bg = rgb("#E1F1FF")
+#let color-blue-text = rgb("#1D5178")
+#let color-red-bg = rgb("#FFE8E6")
+#let color-red-text = rgb("#753935")
+#let color-oxidation-bg = rgb("#F5E9D9")
+#let color-neutral-bg = rgb("#E7ECF0")
+
 #let inset-standard = 1em
 #let radius-standard = 0.5em
 #let gutter-standard = 1em
@@ -153,14 +165,14 @@ This paper discusses three related condition and safety properties: flash point,
         #grid(
           columns: (1fr, 1fr),
           column-gutter: gutter-standard,
-          [#box(width: 100%, fill: rgb("#e8f0ff"), inset: inset-standard, radius: radius-standard)[
+          [#box(width: 100%, fill: color-flash-bg, inset: inset-standard, radius: radius-standard)[
             *FLASH POINT*
-            #align(center)[#text(weight: "bold", fill: rgb("#2457a6"))[Brief flash]]
+            #align(center)[#text(weight: "bold", fill: color-flash-text)[Brief flash]]
             Vapor ignites momentarily; flame does not continue.
           ]],
-          [#box(width: 100%, fill: rgb("#fff0e5"), inset: inset-standard, radius: radius-standard)[
+          [#box(width: 100%, fill: color-fire-bg, inset: inset-standard, radius: radius-standard)[
             *FIRE POINT*
-            #align(center)[#text(weight: "bold", fill: rgb("#a33c16"))[Sustained flame]]
+            #align(center)[#text(weight: "bold", fill: color-fire-text)[Sustained flame]]
             Vapor production supports continued burning.
           ]],
         )
@@ -314,21 +326,21 @@ This paper discusses three related condition and safety properties: flash point,
           columns: (1fr, 1fr),
           column-gutter: gutter-standard,
           [*Acidic aqueous sample*
-            #box(width: 100%, fill: rgb("#e5efff"), inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE LITMUS]]
+            #box(width: 100%, fill: color-blue-bg, inset: inset-standard, radius: radius-standard)[
+              #align(center)[#text(weight: "bold", fill: color-blue-text)[BLUE LITMUS]]
             ]
             #align(center)[↓]
-            #box(width: 100%, fill: rgb("#ffe6e6"), inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: rgb("#b42318"))[RED]]
+            #box(width: 100%, fill: color-red-bg, inset: inset-standard, radius: radius-standard)[
+              #align(center)[#text(weight: "bold", fill: color-red-text)[RED]]
             ]
           ],
           [*Alkaline aqueous sample*
-            #box(width: 100%, fill: rgb("#ffe6e6"), inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: rgb("#b42318"))[RED LITMUS]]
+            #box(width: 100%, fill: color-red-bg, inset: inset-standard, radius: radius-standard)[
+              #align(center)[#text(weight: "bold", fill: color-red-text)[RED LITMUS]]
             ]
             #align(center)[↓]
-            #box(width: 100%, fill: rgb("#e5efff"), inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE]]
+            #box(width: 100%, fill: color-blue-bg, inset: inset-standard, radius: radius-standard)[
+              #align(center)[#text(weight: "bold", fill: color-blue-text)[BLUE]]
             ]
           ],
         )
@@ -353,9 +365,9 @@ This paper discusses three related condition and safety properties: flash point,
         #grid(
           columns: (1fr, 1fr, 1fr),
           column-gutter: gutter-standard,
-          [#box(width: 100%, inset: inset-standard, fill: rgb("#fff1e6"), radius: radius-standard)[*Organic acids*]],
-          [#box(width: 100%, inset: inset-standard, fill: rgb("#fff1e6"), radius: radius-standard)[*Varnish / sludge*]],
-          [#box(width: 100%, inset: inset-standard, fill: rgb("#fff1e6"), radius: radius-standard)[*Viscosity change*]],
+          [#box(width: 100%, inset: inset-standard, fill: color-oxidation-bg, radius: radius-standard)[*Organic acids*]],
+          [#box(width: 100%, inset: inset-standard, fill: color-oxidation-bg, radius: radius-standard)[*Varnish / sludge*]],
+          [#box(width: 100%, inset: inset-standard, fill: color-oxidation-bg, radius: radius-standard)[*Viscosity change*]],
         )
         #align(center)[↓]
         #box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[*Possible outcomes: higher acid number, deposits, impaired flow, and reduced lubricant performance*]
@@ -396,17 +408,17 @@ This paper discusses three related condition and safety properties: flash point,
         #grid(
           columns: 3,
           column-gutter: gutter-standard,
-          [#box(width: 100%, inset: inset-standard, fill: rgb("#f2f4f7"), radius: radius-standard)[
+          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
             #align(center)[#text[⚙]]
             *Industrial gearbox*
             Gear teeth and bearings rely on an oil film to reduce friction, wear, and heat.
           ]],
-          [#box(width: 100%, inset: inset-standard, fill: rgb("#f2f4f7"), radius: radius-standard)[
+          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
             #align(center)[#text(weight: "bold")[T]]
             *Turbine*
             Journal and thrust bearings use circulating oil for film formation and heat removal.
           ]],
-          [#box(width: 100%, inset: inset-standard, fill: rgb("#f2f4f7"), radius: radius-standard)[
+          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
             #align(center)[#text(weight: "bold")[C]]
             *Compressor*
             Bearings and, in some designs, rotors or gears require oil for lubrication and cooling.
