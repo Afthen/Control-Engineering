@@ -1,5 +1,5 @@
 #import "../../template.typ": *
-#show: worksheet
+#show: worksheet.with(font: "Arial")
 
 #set page(
   background: place(
