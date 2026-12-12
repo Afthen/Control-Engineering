@@ -1,16 +1,15 @@
 // Centralized layout controls — edit these values to adjust the document consistently.
-// Perceptually balanced palette selected in OKLCH (OKLab), tuned for white paper.
-#let color-flash-bg = rgb("#E7F2FC")
-#let color-flash-text = rgb("#285476")
-#let color-fire-bg = rgb("#FAEEDE")
-#let color-fire-text = rgb("#73421C")
-#let color-blue-bg = rgb("#E1F1FF")
-#let color-blue-text = rgb("#1D5178")
-#let color-red-bg = rgb("#FFE8E6")
-#let color-red-text = rgb("#753935")
-#let color-oxidation-bg = rgb("#F5E9D9")
-#let color-neutral-bg = rgb("#E7ECF0")
-
+// Oklch palette: constant lightness (0.5) and chroma (0.75), with distinct hues.
+#let color-flash-bg = color.oklch(50%, 0.75, 245deg)
+#let color-flash-text = color.oklch(50%, 0.75, 65deg)
+#let color-fire-bg = color.oklch(50%, 0.75, 65deg)
+#let color-fire-text = color.oklch(50%, 0.75, 245deg)
+#let color-blue-bg = color.oklch(50%, 0.75, 220deg)
+#let color-blue-text = color.oklch(50%, 0.75, 40deg)
+#let color-red-bg = color.oklch(50%, 0.75, 25deg)
+#let color-red-text = color.oklch(50%, 0.75, 205deg)
+#let color-oxidation-bg = color.oklch(50%, 0.75, 145deg)
+#let color-neutral-bg = color.oklch(50%, 0.75, 285deg)
 #let inset-standard = 1em
 #let radius-standard = 0.5em
 #let gutter-standard = 1em
