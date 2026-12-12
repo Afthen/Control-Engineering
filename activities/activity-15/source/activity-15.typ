@@ -26,7 +26,7 @@
 
 #align(center)[*Research Paper*]
 
-#par(justify: true)
+#set par(justify: true)
 
 = Introduction
 
