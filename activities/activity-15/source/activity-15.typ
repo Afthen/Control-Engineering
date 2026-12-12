@@ -448,7 +448,3 @@ Occupational Safety and Health Administration. (n.d.). *Hazard communication: Ap
 Pirro, D. M., Webster, M., & Daschner, E. (2016). *Lubrication fundamentals* (3rd ed., revised and expanded). CRC Press.
 
 Stachowiak, G. W., & Batchelor, A. W. (2013). *Engineering tribology* (4th ed.). Butterworth-Heinemann.
-
-*Technical Note*
-
-This paper is a research discussion, not a laboratory result sheet. No measured flash point, fire point, acid number, or base number has been invented. Actual testing must be conducted by trained personnel using the applicable current standard, calibrated equipment, and the laboratory's approved safety procedure.
