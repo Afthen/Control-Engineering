@@ -11,6 +11,7 @@ The PDFs and page previews are generated from the Typst sources by GitHub Action
 | 04 | [PDF](build/pdf/activity-04.pdf) | [Typst](activities/activity-04/source/activity-04.typ) |
 | 05 | [PDF](build/pdf/activity-05.pdf) | [Typst](activities/activity-05/source/activity-05.typ) |
 | 06 | [PDF](build/pdf/activity-06.pdf) | [Typst](activities/activity-06/source/activity-06.typ) |
+| 15 | — | [Typst](activities/activity-15/source/activity-15.typ) |
 
 ### Page previews
 
