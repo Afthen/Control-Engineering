@@ -15,7 +15,16 @@
 )
 #set text(stretch: 50%)
 
-#header(15)
+#table(
+  columns: (1fr, 2.1fr, 1fr),
+  stroke: 0.6pt + black,
+  inset: (x: 5pt, y: 4pt),
+  [*Name:* #line(length: 65%)],
+  [*Eulogio "Amang" Rodriguez Institute of Science and Technology*],
+  table.cell(rowspan: 2)[*ACTIVITY 15* #linebreak() *Date:* #line(length: 60%)],
+  [*Yr/Sec:* #line(length: 60%)],
+  [*Subject:* #line(length: 70%)],
+)
 
 #align(center)[
   #text(size: 14pt, weight: "bold")[FINAL RESEARCH REQUIREMENT]
@@ -44,7 +53,7 @@ This paper discusses three related condition and safety properties: flash point,
 
 4. *Flash point.* The lowest temperature, under a specified test method, at which a liquid gives off enough vapor near its surface to form an ignitable mixture with air that flashes when an ignition source is applied. It is a standardized indicator of a liquid's tendency to form ignitable vapor, not its actual operating temperature or a complete fire-risk rating (ASTM International, 2024a; Occupational Safety and Health Administration [OSHA], n.d.).
 
-5. *Fire point.* The lowest temperature in a specified test at which the vapor above a heated liquid ignites and continues to burn for the required observation period. It indicates the sample's ability to sustain combustion after ignition. In the Cleveland open-cup method, the fire point is observed after the flash point as the sample continues to heat (ASTM International, 2024a).
+5. *Fire point.* The lowest temperature in a specified test at which the vapor above a heated liquid ignites and continues to burn for at least 5 seconds under the specified test conditions. It indicates the sample's ability to sustain combustion after ignition. In the Cleveland open-cup method, the fire point is observed after the flash point as the sample continues to heat (ASTM International, 2024a).
 
 6. *Ignition temperature.* A general term for the temperature at which a material or its vapor begins to ignite under stated test conditions. The term must be qualified because ignition may be initiated by an external flame or hot surface, while autoignition occurs without an external ignition source.
 
@@ -375,12 +384,12 @@ Regular testing establishes a baseline and reveals trends before a failure becom
         Gear teeth and bearings rely on an oil film to reduce friction, wear, and heat.
       ]],
       [#box(width: 100%, inset: 8pt, fill: rgb("#f2f4f7"), radius: 3pt)[
-        #align(center)[#text(size: 18pt)[◉]]
+        #align(center)[#text(size: 18pt, weight: "bold")[T]]
         *Turbine*
         Journal and thrust bearings use circulating oil for film formation and heat removal.
       ]],
       [#box(width: 100%, inset: 8pt, fill: rgb("#f2f4f7"), radius: 3pt)[
-        #align(center)[#text(size: 18pt)[⇧]]
+        #align(center)[#text(size: 18pt, weight: "bold")[C]]
         *Compressor*
         Bearings and, in some designs, rotors or gears require oil for lubrication and cooling.
       ]],
