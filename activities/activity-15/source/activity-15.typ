@@ -32,7 +32,7 @@
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
   [Activity #15],
   [BSME 4A],
-  [M.E. Laboratory 2],
+  [Control Engineering],
   [December 11, 2026],
 )
 
