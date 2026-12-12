@@ -201,6 +201,8 @@ This paper discusses three related condition and safety properties: flash point,
 
   *Important distinction:* The list above combines common classroom laboratory items with the standardized tester. ASTM D92 describes a controlled manual or automated Cleveland open-cup apparatus. A beaker, matchstick, tripod, wire gauze, Bunsen burner, or test tube should not be represented as required ASTM D92 components unless the specific apparatus and procedure actually use them. Follow the laboratory's approved procedure and the current standard.
 
+  *Testing-method questions*
+
   + *What is the operating principle of an open-cup tester?*
 
     A measured quantity of sample is placed in an open cup and heated at a controlled rate. As temperature rises, vapor forms above the liquid. At prescribed temperature intervals, a small test flame is passed over the surface. The first momentary ignition is recorded as the flash point. Heating continues, and the temperature at which the vapor sustains combustion for the required observation period is recorded as the fire point. ASTM D92 specifies the conditions for the Cleveland open-cup procedure (ASTM International, 2024a).
