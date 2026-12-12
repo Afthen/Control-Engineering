@@ -1,10 +1,7 @@
 // Centralized layout controls — edit these values to adjust the document consistently.
-#let inset-tight = 0.5em
 #let inset-standard = 1em
 #let radius-standard = 0.5em
-#let gutter-tight = 0.5em
 #let gutter-standard = 1em
-#let stroke-light = 0.5pt
 #let stroke-standard = 1pt
 
 #set page(
@@ -30,7 +27,7 @@
   columns: 3,
   align: (left + top),
   stroke: stroke-standard,
-  inset: inset-tight,
+  inset: inset-standard,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
   [Experiment No. 10],
@@ -52,7 +49,7 @@ This paper discusses three related condition and safety properties: flash point,
   numbering(if n.len() == 1 { "I." } else if n.len() == 2 { "1." } else { "a." }, n.last())
 })
 
-+ *Part 1. Definition of Terms*
++ *Definition of Terms*
 
   + *Lubricant.* A substance introduced between surfaces in relative motion to reduce friction, wear, and heat generation. It may be a liquid oil, grease, solid lubricant, or gas. In machinery, lubricants can also provide sealing, corrosion protection, cooling, and contaminant removal.
 
@@ -94,7 +91,7 @@ This paper discusses three related condition and safety properties: flash point,
 
   + *Lubrication failure.* A condition in which the lubricant or lubrication system can no longer maintain adequate separation and protection between moving surfaces. It may result from wrong lubricant selection, insufficient supply, loss of viscosity, contamination, overheating, additive depletion, or severe degradation, and can lead to excessive friction, wear, seizure, or machine breakdown.
 
-+ *Part 2. Flash Point and Fire Point*
++ *Flash Point and Fire Point*
 
   + *What is flash point?*
 
@@ -109,8 +106,8 @@ This paper discusses three related condition and safety properties: flash point,
     #table(
       columns: 2,
       align: (left + top),
-      stroke: stroke-light,
-      inset: inset-tight,
+      stroke: stroke-standard,
+      inset: inset-standard,
       [*Flash point*], [*Fire point*],
       [Produces a momentary flash when the test flame is applied.], [Produces burning that continues for the required period.],
       [Indicates the temperature at which ignitable vapor first forms under the test conditions.], [Indicates the temperature at which vapor generation can sustain combustion.],
@@ -151,17 +148,17 @@ This paper discusses three related condition and safety properties: flash point,
     Testing can support lubricant acceptance, storage and handling decisions, investigation of abnormal oil condition, and evaluation of possible volatile contamination. In a high-temperature gearbox, turbine, compressor, hydraulic system, or engine, the results provide useful information for maintenance and safety personnel. They should be considered alongside viscosity, water content, particle contamination, oxidation indicators, and operating history.
 
     #figure(
-      block(stroke: stroke-light, inset: inset-tight, radius: radius-standard)[
+      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
         #align(center)[*Conceptual comparison of flash point and fire point*]
         #grid(
           columns: (1fr, 1fr),
           column-gutter: gutter-standard,
-          [#box(width: 100%, fill: rgb("#e8f0ff"), inset: inset-tight, radius: radius-standard)[
+          [#box(width: 100%, fill: rgb("#e8f0ff"), inset: inset-standard, radius: radius-standard)[
             *FLASH POINT*
             #align(center)[#text(weight: "bold", fill: rgb("#2457a6"))[Brief flash]]
             Vapor ignites momentarily; flame does not continue.
           ]],
-          [#box(width: 100%, fill: rgb("#fff0e5"), inset: inset-tight, radius: radius-standard)[
+          [#box(width: 100%, fill: rgb("#fff0e5"), inset: inset-standard, radius: radius-standard)[
             *FIRE POINT*
             #align(center)[#text(weight: "bold", fill: rgb("#a33c16"))[Sustained flame]]
             Vapor production supports continued burning.
@@ -172,7 +169,7 @@ This paper discusses three related condition and safety properties: flash point,
       caption: [Conceptual distinction between the brief ignition at flash point and sustained combustion at fire point. This is an explanatory illustration, not a temperature scale or a substitute for the standard test.]
     )
 
-+ *Part 3. Apparatus and Testing Methods*
++ *Apparatus and Testing Methods*
 
   *Apparatus and functions*
 
@@ -234,36 +231,41 @@ This paper discusses three related condition and safety properties: flash point,
     - Dispose of used oil and contaminated materials according to laboratory and environmental rules.
 
     #figure(
-      block(stroke: stroke-light, inset: inset-standard, radius: radius-standard)[
-        #align(center)[*Simplified open-cup test arrangement*]
+      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
+        #align(center + horizon)[*Simplified open-cup test arrangement*]
         #grid(
           columns: 3,
-          column-gutter: gutter-tight,
-          [#box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[
+          column-gutter: gutter-standard,
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
             *Thermometer*
-            #align(center)[#text[↓]]
+            
+            ↓
+            
             Measures sample temperature.
-          ]],
-          [#box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[
+          ]]],
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
             *Test flame*
-            #align(center)[#text[→]]
+            
+            →
+            
             Applied above the sample at specified intervals.
-          ]],
-          [#box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[
+          ]]],
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
             *Open cup*
-            #align(center)[#text[◡]]
+            
+            ◡
+            
             Contains the oil sample.
-          ]],
+          ]]],
         )
-        #align(center)[
-          #text[↑]
-          *Controlled heating source*
-        ]
+        #text[↑]
+        
+        *Controlled heating source*
       ],
       caption: [Simplified conceptual arrangement of an open-cup flash and fire point test. Actual ASTM D92 equipment and operating details must follow the standard.]
     )
 
-+ *Part 4. Acidity of Lubricants*
++ *Acidity of Lubricants*
 
   + *What is acidity in lubricating oil?*
 
@@ -306,26 +308,26 @@ This paper discusses three related condition and safety properties: flash point,
     A rising acid number relative to the new-oil baseline can indicate oxidation, contamination, or another change in oil condition. Trending the result helps maintenance personnel identify deterioration early, schedule further analysis, investigate operating causes, and make evidence-based oil-change decisions. Limits should be established for the specific lubricant, equipment, and test method rather than applying one universal condemning value.
 
     #figure(
-      block(stroke: stroke-light, inset: inset-tight, radius: radius-standard)[
+      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
         #align(center)[*Litmus-paper color-change illustration*]
         #grid(
           columns: (1fr, 1fr),
           column-gutter: gutter-standard,
           [*Acidic aqueous sample*
-            #box(width: 100%, fill: rgb("#e5efff"), inset: inset-tight, radius: radius-standard)[
+            #box(width: 100%, fill: rgb("#e5efff"), inset: inset-standard, radius: radius-standard)[
               #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE LITMUS]]
             ]
             #align(center)[↓]
-            #box(width: 100%, fill: rgb("#ffe6e6"), inset: inset-tight, radius: radius-standard)[
+            #box(width: 100%, fill: rgb("#ffe6e6"), inset: inset-standard, radius: radius-standard)[
               #align(center)[#text(weight: "bold", fill: rgb("#b42318"))[RED]]
             ]
           ],
           [*Alkaline aqueous sample*
-            #box(width: 100%, fill: rgb("#ffe6e6"), inset: inset-tight, radius: radius-standard)[
+            #box(width: 100%, fill: rgb("#ffe6e6"), inset: inset-standard, radius: radius-standard)[
               #align(center)[#text(weight: "bold", fill: rgb("#b42318"))[RED LITMUS]]
             ]
             #align(center)[↓]
-            #box(width: 100%, fill: rgb("#e5efff"), inset: inset-tight, radius: radius-standard)[
+            #box(width: 100%, fill: rgb("#e5efff"), inset: inset-standard, radius: radius-standard)[
               #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE]]
             ]
           ],
@@ -336,32 +338,32 @@ This paper discusses three related condition and safety properties: flash point,
     )
 
     #figure(
-      block(stroke: stroke-light, inset: inset-tight, radius: radius-standard)[
+      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
         #align(center)[*Simplified oil-oxidation and degradation pathway*]
         #grid(
           columns: (1fr, 0.25fr, 1fr, 0.25fr, 1fr),
-          column-gutter: gutter-tight,
-          [#box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[*Oil + oxygen*]],
-          [#align(center)[→]],
-          [#box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[*Heat + time + metal catalysts*]],
-          [#align(center)[→]],
-          [#box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[*Oxidation products*]],
+          column-gutter: gutter-standard,
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[*Oil + oxygen*]]],
+          [#align(center + horizon)[→]],
+          [#align(center + horizon)[#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[*Heat + time + metal catalysts*]]],
+          [#align(center + horizon)[→]],
+          [#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[*Oxidation products*]],
         )
         #align(center)[↓]
         #grid(
           columns: (1fr, 1fr, 1fr),
-          column-gutter: gutter-tight,
-          [#box(width: 100%, inset: inset-tight, fill: rgb("#fff1e6"), radius: radius-standard)[*Organic acids*]],
-          [#box(width: 100%, inset: inset-tight, fill: rgb("#fff1e6"), radius: radius-standard)[*Varnish / sludge*]],
-          [#box(width: 100%, inset: inset-tight, fill: rgb("#fff1e6"), radius: radius-standard)[*Viscosity change*]],
+          column-gutter: gutter-standard,
+          [#box(width: 100%, inset: inset-standard, fill: rgb("#fff1e6"), radius: radius-standard)[*Organic acids*]],
+          [#box(width: 100%, inset: inset-standard, fill: rgb("#fff1e6"), radius: radius-standard)[*Varnish / sludge*]],
+          [#box(width: 100%, inset: inset-standard, fill: rgb("#fff1e6"), radius: radius-standard)[*Viscosity change*]],
         )
         #align(center)[↓]
-        #box(width: 100%, inset: inset-tight, stroke: stroke-light, radius: radius-standard)[*Possible outcomes: higher acid number, deposits, impaired flow, and reduced lubricant performance*]
+        #box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[*Possible outcomes: higher acid number, deposits, impaired flow, and reduced lubricant performance*]
       ],
       caption: [Generalized oxidation pathway. Actual oil chemistry and degradation rate depend on formulation and operating conditions.]
     )
 
-+ *Part 5. Engineering Applications and Analysis*
++ *Engineering Applications and Analysis*
 
   + *An industrial engine uses lubricating oil that has a relatively low flash point. What possible problems could occur during operation?*
 
@@ -390,7 +392,7 @@ This paper discusses three related condition and safety properties: flash point,
     *Examples of industrial machinery that use lubricating oil*
 
     #figure(
-      block(stroke: stroke-light, inset: inset-standard, radius: radius-standard)[
+      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
         #grid(
           columns: 3,
           column-gutter: gutter-standard,
@@ -414,7 +416,7 @@ This paper discusses three related condition and safety properties: flash point,
       caption: [Three schematic examples of industrial machinery that use lubricating oil. The lubrication arrangement varies with machine design.]
     )
 
-+ *Part 6. Standards and Technical References*
++ *Standards and Technical References*
 
   + *ASTM D92 – Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester*
 
