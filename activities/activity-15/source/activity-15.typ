@@ -128,7 +128,7 @@ Possible consequences include increased formation of flammable vapor, greater fi
 Testing can support lubricant acceptance, storage and handling decisions, investigation of abnormal oil condition, and evaluation of possible volatile contamination. In a high-temperature gearbox, turbine, compressor, hydraulic system, or engine, the results provide useful information for maintenance and safety personnel. They should be considered alongside viscosity, water content, particle contamination, oxidation indicators, and operating history.
 
 #figure(
-  #block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+  block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
     #align(center)[*Conceptual comparison of flash point and fire point*]
     #grid(
       columns: (1fr, 1fr),
@@ -209,7 +209,7 @@ The test flame checks whether vapor above the sample has reached an ignitable co
 - Dispose of used oil and contaminated materials according to laboratory and environmental rules.
 
 #figure(
-  #block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+  block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
     #align(center)[*Simplified open-cup test arrangement*]
     #grid(
       columns: (1fr, 1fr, 1fr),
@@ -281,7 +281,7 @@ Acidic degradation products may contribute to corrosion or chemical attack, depe
 A rising acid number relative to the new-oil baseline can indicate oxidation, contamination, or another change in oil condition. Trending the result helps maintenance personnel identify deterioration early, schedule further analysis, investigate operating causes, and make evidence-based oil-change decisions. Limits should be established for the specific lubricant, equipment, and test method rather than applying one universal condemning value.
 
 #figure(
-  #block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+  block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
     #align(center)[*Litmus-paper color-change illustration*]
     #grid(
       columns: (1fr, 1fr),
@@ -311,7 +311,7 @@ A rising acid number relative to the new-oil baseline can indicate oxidation, co
 )
 
 #figure(
-  #block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+  block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
     #align(center)[*Simplified oil-oxidation and degradation pathway*]
     #grid(
       columns: (1fr, 0.25fr, 1fr, 0.25fr, 1fr),
@@ -365,7 +365,7 @@ Regular testing establishes a baseline and reveals trends before a failure becom
 == Examples of industrial machinery that use lubricating oil
 
 #figure(
-  #block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
+  block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
     #grid(
       columns: (1fr, 1fr, 1fr),
       column-gutter: 8pt,
