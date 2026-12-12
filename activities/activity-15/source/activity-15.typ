@@ -1,15 +1,15 @@
 // Centralized layout controls — edit these values to adjust the document consistently.
-// Oklch palette: constant lightness (0.5) and chroma (0.75), with distinct hues.
-#let color-flash-bg = color.oklch(50%, 0.75, 245deg)
-#let color-flash-text = color.oklch(50%, 0.75, 65deg)
-#let color-fire-bg = color.oklch(50%, 0.75, 65deg)
-#let color-fire-text = color.oklch(50%, 0.75, 245deg)
-#let color-blue-bg = color.oklch(50%, 0.75, 220deg)
-#let color-blue-text = color.oklch(50%, 0.75, 40deg)
-#let color-red-bg = color.oklch(50%, 0.75, 25deg)
-#let color-red-text = color.oklch(50%, 0.75, 205deg)
-#let color-oxidation-bg = color.oklch(50%, 0.75, 145deg)
-#let color-neutral-bg = color.oklch(50%, 0.75, 285deg)
+// Oklch palette: constant lightness (0.75) and restrained chroma (0.10) for comfortable sRGB colors.
+#let color-flash-bg = color.oklch(75%, 0.10, 245deg)
+#let color-flash-text = color.oklch(75%, 0.10, 65deg)
+#let color-fire-bg = color.oklch(75%, 0.10, 65deg)
+#let color-fire-text = color.oklch(75%, 0.10, 245deg)
+#let color-blue-bg = color.oklch(75%, 0.10, 220deg)
+#let color-blue-text = color.oklch(75%, 0.10, 40deg)
+#let color-red-bg = color.oklch(75%, 0.10, 25deg)
+#let color-red-text = color.oklch(75%, 0.10, 205deg)
+#let color-oxidation-bg = color.oklch(75%, 0.10, 145deg)
+#let color-neutral-bg = color.oklch(75%, 0.10, 285deg)
 #let inset-standard = 1em
 #let radius-standard = 0.5em
 #let gutter-standard = 1em
