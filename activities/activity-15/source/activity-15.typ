@@ -118,7 +118,7 @@ Testing can support lubricant acceptance, storage and handling decisions, invest
     #align(center)[*Conceptual comparison of flash point and fire point*]
     #grid(
       columns: (1fr, 1fr),
-      gutter: 8pt,
+      column-gutter: 8pt,
       [#box(width: 100%, fill: rgb("#e8f0ff"), inset: 8pt, radius: 3pt)[
         *FLASH POINT*
         #align(center)[#text(size: 18pt, weight: "bold", fill: rgb("#2457a6"))[Brief flash]]
@@ -199,7 +199,7 @@ The test flame checks whether vapor above the sample has reached an ignitable co
     #align(center)[*Simplified open-cup test arrangement*]
     #grid(
       columns: (1fr, 1fr, 1fr),
-      gutter: 6pt,
+      column-gutter: 6pt,
       [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[
         *Thermometer*
         #align(center)[#text(size: 18pt)[↓]]
@@ -271,7 +271,7 @@ A rising acid number relative to the new-oil baseline can indicate oxidation, co
     #align(center)[*Litmus-paper color-change illustration*]
     #grid(
       columns: (1fr, 1fr),
-      gutter: 10pt,
+      column-gutter: 10pt,
       [*Acidic aqueous sample*
         #box(width: 100%, fill: rgb("#e5efff"), inset: 8pt, radius: 3pt)[
           #align(center)[#text(weight: "bold", fill: rgb("#174ea6"))[BLUE LITMUS]]
@@ -301,7 +301,7 @@ A rising acid number relative to the new-oil baseline can indicate oxidation, co
     #align(center)[*Simplified oil-oxidation and degradation pathway*]
     #grid(
       columns: (1fr, 0.25fr, 1fr, 0.25fr, 1fr),
-      gutter: 3pt,
+      column-gutter: 3pt,
       [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[*Oil + oxygen*]],
       [#align(center)[→]],
       [#box(width: 100%, inset: 7pt, stroke: 0.7pt, radius: 3pt)[*Heat + time + metal catalysts*]],
@@ -311,7 +311,7 @@ A rising acid number relative to the new-oil baseline can indicate oxidation, co
     #align(center)[↓]
     #grid(
       columns: (1fr, 1fr, 1fr),
-      gutter: 6pt,
+      column-gutter: 6pt,
       [#box(width: 100%, inset: 7pt, fill: rgb("#fff1e6"), radius: 3pt)[*Organic acids*]],
       [#box(width: 100%, inset: 7pt, fill: rgb("#fff1e6"), radius: 3pt)[*Varnish / sludge*]],
       [#box(width: 100%, inset: 7pt, fill: rgb("#fff1e6"), radius: 3pt)[*Viscosity change*]],
@@ -354,7 +354,7 @@ Regular testing establishes a baseline and reveals trends before a failure becom
   #block(stroke: 0.7pt, inset: 8pt, radius: 4pt)[
     #grid(
       columns: (1fr, 1fr, 1fr),
-      gutter: 8pt,
+      column-gutter: 8pt,
       [#box(width: 100%, inset: 8pt, fill: rgb("#f2f4f7"), radius: 3pt)[
         #align(center)[#text(size: 18pt)[⚙]]
         *Industrial gearbox*
