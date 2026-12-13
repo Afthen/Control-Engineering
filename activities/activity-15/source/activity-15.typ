@@ -65,6 +65,22 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
   + *Viscosity.* A fluid's resistance to flow. In a lubricated machine, viscosity affects oil circulation and the ability to maintain a separating film between loaded surfaces (Stachowiak & Batchelor, 2013).
 
+  + *Ignition temperature.* The temperature at which a substance or its vapor can ignite when an ignition source is present under specified conditions. The term is used broadly and should not be confused with a standardized flash-point result.
+
+  + *Autoignition temperature.* The minimum temperature at which a substance ignites in air without an external flame or spark under a specified test method. It is distinct from flash point, which involves applying an ignition source.
+
+  + *Flammability.* The ability of a material or vapor-air mixture to ignite and burn. It depends on composition and conditions such as temperature, concentration, pressure, and oxygen availability.
+
+  + *Open-Cup Tester.* An apparatus in which a liquid sample is heated in a cup open to the surrounding atmosphere while a test flame is applied at prescribed intervals. The method and apparatus configuration determine the reported result.
+
+  + *Cleveland Open Cup Tester.* A standardized open-cup apparatus used in ASTM D92 to determine flash point and fire point of suitable petroleum products. It includes a test cup, controlled heating arrangement, temperature-measuring device, and test-flame applicator (ASTM International, 2024a).
+
+  + *Acidity.* The presence or amount of acidic constituents in a material. For lubricating oil, it is commonly evaluated by an acid-number method rather than by directly measuring aqueous pH.
+
+  + *Alkalinity.* The capacity of a material to neutralize acid. In lubricants, reserve alkalinity is relevant to formulations such as many engine oils and is commonly assessed using a base-number test.
+
+  + *Lubrication failure.* A condition in which the lubricant film or lubrication system no longer adequately separates and protects moving surfaces. It can result from unsuitable viscosity, starvation, contamination, overheating, degradation, or component/system faults.
+
   + *Flash point.* The lowest temperature at which vapor above a sample flashes momentarily when an ignition source is applied under a specified test method. The result depends on the method used and is not a complete measure of fire risk (ASTM International, 2024a).
 
   + *Fire point.* The temperature at which vapor above a heated sample ignites and continues to burn for the observation period specified by the test method. It is generally observed after flash point during continued heating in an open-cup test (ASTM International, 2024a).
@@ -156,29 +172,60 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
       caption: [Conceptual comparison of momentary ignition and sustained combustion. This illustration is not a temperature scale.]
     )
 
-+ *Open-Cup Testing Method*
++ *Apparatus and Testing Methods*
+
+  + *Open-Cup Tester.* Holds the lubricant sample while it is heated and exposed to the test flame. In a standardized test, the cup geometry, heating arrangement, and flame application are controlled so results can be compared.
+
+  + *Tripod.* A three-legged support used in basic laboratory heating demonstrations to hold a wire gauze or vessel above a burner. It is not a defining component of the Cleveland Open Cup Tester.
+
+  + *Beaker.* A general-purpose glass vessel used for holding, mixing, or transferring liquids. It is not the test cup specified for ASTM D92 and should not be substituted for the standardized cup.
+
+  + *Thermometer.* Measures the sample temperature during heating. Its range, calibration, and position must be suitable for the selected method.
+
+  + *Matchstick.* A simple ignition source that may be mentioned in elementary demonstrations. It is not the prescribed test-flame applicator for ASTM D92; the standardized method uses a controlled test-flame arrangement.
+
+  + *Wire gauze.* A mesh support that distributes heat beneath a vessel in basic laboratory setups. It is not part of the Cleveland tester's specified cup assembly.
+
+  + *Bunsen burner.* A gas burner used as a heat source in general laboratory demonstrations. A Cleveland tester uses a controlled heating arrangement; an open flame beneath an improvised cup is not an equivalent ASTM D92 setup.
+
+  + *Test tube.* A small glass vessel used for holding or heating small quantities of material in laboratory demonstrations. It is not used as the sample cup for the Cleveland open-cup method.
+
+  + #figure(
+      image("../assets/open-cup-apparatus.svg", width: 100%),
+      caption: [Labeled schematic of the principal elements of an open-cup flash- and fire-point test. This is a teaching diagram, not a construction drawing. The tripod, beaker, matchstick, wire gauze, Bunsen burner, and test tube listed above are general laboratory items, not components required by ASTM D92.]
+    )
+
+  + *Open-Cup Testing Method*
+
+    The following questions explain the method conceptually. They do not represent a record of a test performed for this paper.
 
   + *What is the operating principle of an open-cup tester?*
 
     A sample is heated in an open cup under controlled conditions. As its temperature rises, vapor forms above the liquid. A test flame is applied at prescribed intervals. The temperature at the first distinct flash is recorded as flash point. Heating continues until the vapor sustains combustion for the required period, which identifies the fire point (ASTM International, 2024a).
 
-  + #block(breakable: false)[
-    *How does the method determine flash point and fire point?*
+  + *How does the method determine flash point?*
 
-    The sample temperature is monitored while the test flame is applied as prescribed. The temperature at the first momentary flash is the flash point. With further heating, the temperature at which burning continues for the required observation period is the fire point. The exact procedure and reporting requirements depend on the selected test method.
-  ]
+    The sample is heated at the rate prescribed by the method while a test flame is passed over the cup at specified intervals. The temperature at the first distinct flash across the sample surface is recorded as the flash point.
+
+  + *How is the fire point determined?*
+
+    Heating continues after the flash point has been observed. The fire point is the temperature at which the vapor ignites and sustains burning for the observation period required by the method (ASTM International, 2024a).
 
   + *Why is a thermometer necessary?*
 
     A thermometer or temperature sensor measures the sample temperature used to report both points. An unsuitable range, incorrect position, or poor calibration can make the result unreliable.
 
-  + *Why must the sample be heated at a controlled rate?*
+  + *Why must the sample be heated gradually?*
 
     A controlled heating rate keeps test conditions consistent and helps prevent temperature overshoot. Heating too quickly can cause the first flash to be missed. The heating rate and test-flame schedule are specified by the selected method.
 
-  + *What safety precautions are important when this test is performed?*
+  + *What is the purpose of the ignition source?*
 
-    The test involves hot oil and an ignition source, so it must only be performed by trained personnel using an approved laboratory procedure. Appropriate ventilation, protective equipment, fire protection, suitable apparatus, and safe handling and disposal practices are essential. The procedure must not be improvised.
+    The test flame checks whether vapor above the heated sample can ignite. Applying it in the manner specified by the method makes it possible to identify the first momentary flash and, with continued heating, sustained combustion. The ignition source is a controlled part of the test, not a means of heating the sample.
+
+  + *What precautions must be observed when conducting the test?*
+
+    The test involves hot oil and an ignition source, so it must only be performed by trained personnel using an approved laboratory procedure. Appropriate ventilation, protective equipment, fire protection, suitable apparatus, and safe handling and disposal practices are essential. Keep combustible materials away, avoid overfilling the cup, and follow the method's instructions for heating and flame application. The procedure must not be improvised.
 
 + *Acidity of Lubricants*
 
@@ -221,33 +268,8 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
     Comparing used-oil results with the new-oil baseline can reveal changes that may be associated with oxidation or contamination. Trending the result helps maintenance personnel decide whether further analysis is needed. Limits should be established for the particular lubricant and equipment; one universal condemning value should not be assumed.
 
     #figure(
-      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-        #align(center)[*Litmus response in aqueous samples*]
-        #grid(
-          columns: (1fr, 1fr),
-          column-gutter: gutter-standard,
-          [*Acidic sample*
-            #box(width: 100%, fill: color-blue-bg, inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: color-blue-text)[BLUE LITMUS]]
-            ]
-            #align(center)[↓]
-            #box(width: 100%, fill: color-red-bg, inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: color-red-text)[RED]]
-            ]
-          ],
-          [*Alkaline sample*
-            #box(width: 100%, fill: color-red-bg, inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: color-red-text)[RED LITMUS]]
-            ]
-            #align(center)[↓]
-            #box(width: 100%, fill: color-blue-bg, inset: inset-standard, radius: radius-standard)[
-              #align(center)[#text(weight: "bold", fill: color-blue-text)[BLUE]]
-            ]
-          ],
-        )
-        #text(style: "italic")[These responses apply to aqueous indicator tests, not direct measurement of oil acidity.]
-      ],
-      caption: [Qualitative litmus color changes in aqueous samples.]
+      image("../assets/litmus-paper.svg", width: 100%),
+      caption: [Blue and red litmus paper and their color changes in acidic and alkaline aqueous samples. Litmus is illustrative only; it is not a quantitative test for lubricant acidity.]
     )
 
     #figure(
@@ -307,24 +329,12 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
         #grid(
           columns: 3,
           column-gutter: gutter-standard,
-          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
-            #align(center)[#text[⚙]]
-            *Industrial gearbox*
-            Oil separates gear teeth and lubricates bearings.
-          ]],
-          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
-            #align(center)[#text(weight: "bold")[T]]
-            *Turbine*
-            Circulating oil lubricates bearings and removes heat.
-          ]],
-          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
-            #align(center)[#text(weight: "bold")[C]]
-            *Compressor*
-            Oil lubricates bearings and, in some designs, gears or rotors.
-          ]],
+          [#image("../assets/industrial-gearbox.svg", width: 100%) *Industrial gearbox* Oil lubricates gear teeth and bearings.],
+          [#image("../assets/industrial-turbine.svg", width: 100%) *Industrial turbine* Oil circulates through bearing systems.],
+          [#image("../assets/industrial-compressor.svg", width: 100%) *Industrial compressor* Oil lubricates bearings and selected drive elements.],
         )
       ],
-      caption: [Examples of machinery that use lubricating oil; the lubrication arrangement depends on the machine design.]
+      caption: [Schematic examples of machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
     )
 
 + *Standards and Technical References*
