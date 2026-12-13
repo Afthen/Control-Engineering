@@ -1,71 +1,51 @@
 # Control Engineering
 
-Editable activity sheets, original reference material, and reproducible Typst builds for the Control Engineering project.
+Typst source files, reference material, and reproducible builds for the Control Engineering project.
 
-## Activity sheets
+## Current rendered submission
 
-The PDFs and page previews are generated from the Typst sources by GitHub Actions.
+**Experiment No. 10 — Test for Flash Point, Fire Point, and Acidity of Lubricants**
 
-| Activity | PDF | Source |
-|---|---|---|
-| 04 | [PDF](build/pdf/activity-04.pdf) | [Typst](activities/activity-04/source/activity-04.typ) |
-| 05 | [PDF](build/pdf/activity-05.pdf) | [Typst](activities/activity-05/source/activity-05.typ) |
-| 06 | [PDF](build/pdf/activity-06.pdf) | [Typst](activities/activity-06/source/activity-06.typ) |
-| 15 | — | [Typst](activities/activity-15/source/activity-15.typ) |
+- [Open the complete PDF](build/pdf/experiment-10.pdf)
+- [Browse all page previews](build/previews/experiment-10/)
 
-### Page previews
+[![Experiment 10 — first-page preview](build/previews/experiment-10/page-01.png)](build/pdf/experiment-10.pdf)
 
-**Activity 04**
+The preview above opens the complete PDF when clicked. The PDF and page images are generated from the Typst source by GitHub Actions and are committed under `build/` so they can be viewed directly in the repository.
 
-![Activity 04 preview](build/previews/activity-04/page-1.png)
+## Source
 
-**Activity 05**
+- [Experiment No. 10 Typst source](activities/activity-15/source/activity-15.typ)
+- [Experiment No. 10 figures and diagrams](activities/activity-15/assets/)
 
-![Activity 05 preview](build/previews/activity-05/page-1.png)
+The directory name `activity-15` is retained for repository continuity; the document itself is **Experiment No. 10**.
 
-**Activity 06**
+## Archived submissions
 
-![Activity 06 preview](build/previews/activity-06/page-1.png)
-
-Browse all generated pages in [build/previews](build/previews/).
+Activities 04, 05, and 06 have already been submitted. Their source files, supplied originals, and supporting assets remain in `activities/` for reference, but they are no longer included in the current rendered output. Only Experiment No. 10 is published in `build/`.
 
 ## Repository layout
 
 ```text
 .
 ├── activities/
-│   ├── template.typ                 # shared page, typography, spacing and worksheet helpers
-│   ├── activity-04/
-│   │   ├── assets/
-│   │   ├── originals/
-│   │   └── source/
-│   ├── activity-05/
-│   │   ├── assets/
-│   │   ├── originals/
-│   │   └── source/
-│   └── activity-06/
-│       ├── assets/
-│       ├── originals/
-│       └── source/
-├── assets/
-│   └── fonts/arial-narrow/  # retained for comparison/rollback
+│   ├── activity-04/                 # archived source and originals
+│   ├── activity-05/                 # archived source and originals
+│   ├── activity-06/                 # archived source and originals
+│   ├── activity-15/
+│   │   ├── assets/                  # Experiment 10 diagrams
+│   │   └── source/activity-15.typ   # Experiment 10 source
+│   └── template.typ
 ├── build/
-│   ├── pdf/
-│   └── previews/
-├── .github/workflows/
+│   ├── pdf/experiment-10.pdf
+│   └── previews/experiment-10/      # one PNG per PDF page
+├── .github/workflows/typst-build.yml
 ├── CORE_RULES.md
 └── README.md
 ```
 
-- `activities/template.typ`: shared worksheet layout and reusable helpers (`ans`, `header`, and `ruled`).
-- `activities/activity-XX/source/`: activity-specific content; imports the shared template so layout changes apply consistently.
-- `activities/activity-XX/originals/`: supplied DOCX, PDF, and page scans, retained as references.
-- `activities/activity-XX/assets/`: images and diagrams used by that activity.
-- `assets/fonts/`: shared fonts used by Typst builds.
-- `build/`: generated PDFs and page-by-page PNG previews. Do not edit these by hand.
-
 ## Build process
 
-Push changes to activity Typst sources or their assets on `main`, or run the **Build Typst activity sheets** workflow manually from the Actions tab. The workflow compiles the sources, publishes PDFs/previews under `build/`, and uploads a 30-day workflow artifact.
+The **Build Experiment 10** workflow compiles only `activities/activity-15/source/activity-15.typ`, renders each PDF page to PNG, and uploads a build artifact. Pull requests run the build for validation. A successful push to `main` also updates the committed PDF and page previews in `build/`.
 
-All activity sheets use A4 paper, 20 mm margins, and 12 pt Libertinus Serif, a font bundled with Typst. The template pins ascender/descender line-box edges to keep bold runs from changing line spacing.
+The document uses A4 paper, Roboto, and 12 pt text throughout.

@@ -1,63 +1,79 @@
-name: Controlled Typst font comparison
+name: Build Experiment 10
 
 on:
   push:
+    branches: [main]
     paths:
-      - 'activities/**'
+      - 'activities/activity-15/**'
       - '.github/workflows/typst-build.yml'
+      - 'README.md'
   pull_request:
     paths:
-      - 'activities/**'
+      - 'activities/activity-15/**'
       - '.github/workflows/typst-build.yml'
+      - 'README.md'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  compare-fonts:
+  build-experiment-10:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: typst-community/setup-typst@v4
-      - name: Install preview tools and Roboto fonts
-        run: sudo apt-get update && sudo apt-get install -y poppler-utils fonts-roboto-unhinted
-      - name: Compile identical line-box settings with each font
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Typst, PDF tools, and Roboto
+        uses: typst-community/setup-typst@v4
+
+      - name: Install rendering dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils fonts-roboto-unhinted
+          fc-match Roboto | grep -qi Roboto
+
+      - name: Compile Experiment 10 and render page previews
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p build/font-comparison
-          typst fonts > /tmp/typst-fonts.txt
-          if grep -qi 'Roboto Condensed' /tmp/typst-fonts.txt; then
-            ROBOTO='Roboto Condensed'
-          else
-            echo 'Roboto Condensed not present in runner font set; attempting package-provided family scan.'
-            cat /tmp/typst-fonts.txt | grep -i 'Roboto' || true
-            ROBOTO=''
-          fi
-          while IFS= read -r -d '' source; do
-            activity_dir="$(basename "$(dirname "$(dirname "$source")")")"
-            activity="${activity_dir#activity-}"
-            for font in 'Arial' 'Libertinus Serif'; do
-              safe="$(echo "$font" | tr ' ' '-')"
-              tmp="${source%.typ}.font-test.typ"
-              sed "s/#show: worksheet/#show: worksheet.with(font: \"$font\")/" "$source" > "$tmp"
-              out="build/font-comparison/${safe}/activity-${activity}.pdf"
-              mkdir -p "$(dirname "$out")"
-              typst compile --root . --font-path assets/fonts/arial-narrow "$tmp" "$out"
-              pdftoppm -png -r 120 "$out" "${out%.pdf}-page"
-              rm "$tmp"
-            done
-            if [ -n "$ROBOTO" ]; then
-              tmp="${source%.typ}.font-test.typ"
-              sed "s/#show: worksheet/#show: worksheet.with(font: \"$ROBOTO\")/" "$source" > "$tmp"
-              out="build/font-comparison/Roboto-Condensed/activity-${activity}.pdf"
-              mkdir -p "$(dirname "$out")"
-              typst compile --root . "$tmp" "$out"
-              pdftoppm -png -r 120 "$out" "${out%.pdf}-page"
-              rm "$tmp"
-            fi
-          done < <(find activities -type f -path '*/source/*.typ' -print0 | sort -z)
-      - uses: actions/upload-artifact@v4
+          SOURCE="activities/activity-15/source/activity-15.typ"
+          PDF="build/pdf/experiment-10.pdf"
+          PREVIEWS="build/previews/experiment-10"
+
+          mkdir -p "$(dirname "$PDF")" "$PREVIEWS"
+          typst compile --root . "$SOURCE" "$PDF"
+          pdfinfo "$PDF"
+          pdftoppm -png -r 120 "$PDF" "$PREVIEWS/page"
+
+          test -s "$PDF"
+          test -s "$PREVIEWS/page-01.png"
+          PAGE_COUNT="$(pdfinfo "$PDF" | awk '/^Pages:/ {print $2}')"
+          PREVIEW_COUNT="$(find "$PREVIEWS" -maxdepth 1 -type f -name 'page-*.png' | wc -l)"
+          test "$PAGE_COUNT" -eq "$PREVIEW_COUNT"
+          echo "Built Experiment 10: $PAGE_COUNT PDF pages and $PREVIEW_COUNT page previews."
+
+      - name: Upload PDF and page previews
+        uses: actions/upload-artifact@v4
         with:
-          name: controlled-font-comparison
-          path: build/font-comparison/
+          name: experiment-10-render
+          path: |
+            build/pdf/experiment-10.pdf
+            build/previews/experiment-10/
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish rendered files to main
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build/pdf/experiment-10.pdf build/previews/experiment-10/
+          if ! git diff --cached --quiet; then
+            git commit -m "Build Experiment 10 PDF and page previews"
+            git push
+          fi
