@@ -355,7 +355,7 @@ This research paper examines three lubricant properties: flash point, fire point
   + #block(breakable: false)[
     *Why consider flash point and fire point when selecting oil for a high-temperature machine?*
 
-    These values provide information about vapor ignition and sustained combustion under defined test conditions. They are relevant to selection and safety screening, but they do not replace checks of viscosity at operating temperature, oxidation stability, volatility, additive performance, material compatibility, and the machine manufacturer's requirements.
+    These results inform vapor-ignition screening; lubricant selection must also meet viscosity, oxidation, additive, compatibility, and manufacturer requirements.
   ]
 
   + *A lubricant turns blue litmus paper red. What does this indicate?*
