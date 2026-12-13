@@ -2,13 +2,14 @@
 #set text(font: "Roboto", size: 12pt, lang: "en")
 #set par(justify: true, leading: 0.55em, spacing: 0.75em)
 #set heading(numbering: none, outlined: true)
+#show heading: set text(size: 12pt, weight: "bold")
 #set list(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
 #set enum(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
 #set figure(gap: 0.5em)
 
 #let section(title) = [
   #v(0.6em)
-  #text(weight: "bold")[#title]
+  #text(size: 13pt, weight: "bold")[#title]
   #v(0.2em)
 ]
 #let node(title, detail) = block(
@@ -23,7 +24,9 @@
 ]
 
 #align(center)[
-  #text(size: 15pt, weight: "bold")[APPLICATION OF CONTROL ENGINEERING PRINCIPLES IN RESERVOIR-BASED HYDROELECTRIC GENERATION]
+  #text(size: 14pt, weight: "bold")[APPLICATION OF CONTROL ENGINEERING PRINCIPLES]
+  #v(0.1em)
+  #text(size: 14pt, weight: "bold")[IN RESERVOIR-BASED HYDROELECTRIC GENERATION]
   #v(0.4em)
   #text(size: 13pt, weight: "bold")[Control of a Francis Turbine–Generator Unit]
   #v(0.7em)
@@ -186,7 +189,7 @@ The two operating modes require different outer-loop interpretations. The diagra
     #align(center)[↓]
     #node("Synchronous generator", "G_g(s); ΔP_m − ΔP_e drives rotor acceleration")
     #align(center)[↓]
-    #node("Measured rotor speed / frequency", "Δω is fed back to the reference summing junction")
+    #node("Measured rotor speed / frequency", "↶ Negative speed feedback: measured Δω returns to the summing junction")
     #align(center)[#text(size: 9pt, style: "italic")[Electrical load change ΔP_e enters at the generator power-balance summing point.]]
   ],
   caption: [Simplified islanded speed-control loop. The generator swing dynamics are part of the controlled plant.]
