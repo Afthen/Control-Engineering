@@ -385,6 +385,11 @@ This research paper examines three lubricant properties: flash point, fire point
       caption: [Schematic examples of machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
     )
 
+#set enum(numbering: (..nums) => {
+  let n = nums.pos()
+  numbering(if n.len() == 1 { "I." } else if n.len() == 2 { "1." } else { "a." }, if n.len() == 1 { n.last() + 5 } else { n.last() })
+})
+
 + #block(breakable: false)[
     *Standards and Technical References*
 
@@ -406,6 +411,11 @@ This research paper examines three lubricant properties: flash point, fire point
   + *How do these standards contribute to lubricant evaluation?*
 
     ASTM D92 provides a controlled method for measuring flash and fire points. ASTM D664 provides a method for measuring acid number. The results describe different properties and should be interpreted alongside other tests, such as viscosity, water content, contamination, oxidation, and wear-debris analysis. Neither standard replaces equipment-specific limits or the manufacturer's lubricant requirements.
+
+#set enum(numbering: (..nums) => {
+  let n = nums.pos()
+  numbering(if n.len() == 1 { "I." } else if n.len() == 2 { "1." } else { "a." }, n.last())
+})
 
 #pagebreak()
 *Conclusion*
