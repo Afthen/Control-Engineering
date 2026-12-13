@@ -80,7 +80,7 @@ This paper examines flash point, fire point, and acidity as separate but complem
 
   + *Base number (BN).* A test result that expresses a lubricant's ability to neutralize acid under a specified method. It is relevant to oils formulated with alkaline reserve, particularly engine oils, and should not be treated as a direct inverse of acid number.
 
-  + *Oxidation.* A chemical reaction between oil constituents and oxygen. Heat, time, and catalytic metals can accelerate oxidation, producing acids and deposits and changing viscosity or other properties #link(<ref-mortier>)[(Mortier et al., 2010); #link(<ref-pirro>)[Pirro et al., 2016)].
+  + *Oxidation.* A chemical reaction between oil constituents and oxygen. Heat, time, and catalytic metals can accelerate oxidation, producing acids and deposits and changing viscosity or other properties (#link(<ref-mortier>)[Mortier et al., 2010]; #link(<ref-pirro>)[Pirro et al., 2016]).
 
   + *Contamination.* The entry of unwanted material such as fuel, water, coolant, dust, process fluid, or solvent into a lubricant. Contaminants can alter measured properties and accelerate wear or degradation; their identity should be established by suitable analysis rather than inferred from one test alone.
 
