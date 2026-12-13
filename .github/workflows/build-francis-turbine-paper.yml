@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - research/issue-35-hydroelectric-governing
+      - research/issue-35-typst-default-metrics
     paths:
       - "research/issue-35/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
