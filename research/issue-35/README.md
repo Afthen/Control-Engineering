@@ -19,7 +19,7 @@ The mathematical model is a simplified, local linearization. It is not a plant-s
 
 ## Reproducible build
 
-The build requires Typst, Poppler utilities (`pdfinfo`, `pdftoppm`, `pdftotext`, and `pdffonts`), and the Roboto font family.
+The build requires Typst, Poppler utilities (`pdfinfo`, `pdftoppm`, `pdftotext`, and `pdffonts`), and Typst's built-in Libertinus Serif default font.
 
 From the repository root:
 
@@ -27,7 +27,7 @@ From the repository root:
 bash research/issue-35/build.sh
 ```
 
-The script compiles the Typst source, verifies that the PDF contains Roboto and not Roboto Condensed, checks the required assignment sections and key DOI strings in extracted text, renders every PDF page to PNG, and checks that the preview count matches the PDF page count.
+The script compiles the Typst source, verifies that the PDF uses Typst's default Libertinus Serif font, checks the required assignment sections and key DOI strings in extracted text, renders every PDF page to PNG, and checks that the preview count matches the PDF page count.
 
 ## Technical model boundaries
 
