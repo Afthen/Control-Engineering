@@ -174,7 +174,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
 + *Apparatus and Testing Methods*
 
-  #enum(start: 1, numbering: "1.")[
+  #enum(start: 1, numbering: "1.", full: false)[
     #block(breakable: false)[
       *Open-Cup Tester.* Holds the lubricant sample while it is heated and exposed to the test flame. In a standardized test, the cup geometry, heating arrangement, and flame application are controlled so results can be compared.
     ]
@@ -217,7 +217,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   The following questions explain the method conceptually. They do not represent a record of a test performed for this paper.
 
-  #enum(start: 1, numbering: "1.")[
+  #enum(start: 1, numbering: "1.", full: false)[
     #block(breakable: false)[
       *What is the operating principle of an open-cup tester?*
 
