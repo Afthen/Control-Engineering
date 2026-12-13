@@ -1,0 +1,53 @@
+name: Build Francis turbine-governing research paper
+
+on:
+  push:
+    branches:
+      - research/issue-35-hydroelectric-governing
+    paths:
+      - "research/issue-35/**"
+      - ".github/workflows/build-francis-turbine-paper.yml"
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "research/issue-35/**"
+      - ".github/workflows/build-francis-turbine-paper.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: francis-turbine-paper-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install fonts and PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes fonts-roboto-unhinted poppler-utils
+
+      - name: Set up Typst
+        uses: typst-community/setup-typst@v4
+
+      - name: Build and validate manuscript
+        run: bash research/issue-35/build.sh
+
+      - name: Upload PDF, page previews, and QA reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: francis-turbine-governing-paper
+          if-no-files-found: error
+          retention-days: 30
+          path: |
+            build/pdf/francis-turbine-governing.pdf
+            build/previews/francis-turbine-governing/page-*.png
+            build/text/francis-turbine-governing.txt
+            build/text/francis-turbine-governing-fonts.txt
