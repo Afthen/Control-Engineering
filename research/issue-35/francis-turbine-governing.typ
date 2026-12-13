@@ -288,4 +288,3 @@ Institute of Electrical and Electronics Engineers. (2011). *IEEE guide for the a
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Wang, E., Yuan, L., Zeng, F., Liu, X., Liu, J., Sun, L., & Zhuang, M. (2024). Load frequency optimal control of the hydropower-photovoltaic hybrid microgrid system based on the off-policy integral reinforcement learning algorithm. *Frontiers in Energy Research, 12*, 1464722. #link("https://doi.org/10.3389/fenrg.2024.1464722")[https://doi.org/10.3389/fenrg.2024.1464722]
-]
