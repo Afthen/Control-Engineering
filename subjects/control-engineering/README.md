@@ -20,7 +20,7 @@ Experiment 10 outputs:
 - [Francis turbine-governing research paper](research/francis-turbine-governing/README.md)
   - [Typst source](research/francis-turbine-governing/francis-turbine-governing.typ)
   - [Build script](research/francis-turbine-governing/build.sh)
-  - [PDF](../../../build/control-engineering/research/francis-turbine-governing/pdf/francis-turbine-governing.pdf)
+  - [PDF](../../build/control-engineering/research/francis-turbine-governing/pdf/francis-turbine-governing.pdf)
 
 ## Templates
 
