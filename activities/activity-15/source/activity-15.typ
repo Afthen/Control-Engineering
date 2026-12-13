@@ -51,9 +51,9 @@
 
 *Introduction*
 
-Lubricants separate moving surfaces and limit friction and wear. In many systems they also carry heat, protect against corrosion, seal clearances, and transport contaminants to filters or sumps. Their performance affects machine reliability and operating cost. Viscosity is important, but lubricant selection also depends on volatility, oxidation stability, additive chemistry, material compatibility, and the machine's operating conditions (#link(<ref-pirro>)[Pirro et al., 2016]; #link(<ref-mortier>)[Mortier et al., 2010]).
+Lubricants separate moving surfaces and limit friction and wear. In many systems they also carry heat, protect against corrosion, seal clearances, and transport contaminants to filters or sumps. Their performance affects machine reliability and operating cost. Viscosity is important, but lubricant selection also depends on volatility, oxidation stability, additive chemistry, material compatibility, and the machine's operating conditions (#link(<ref-pirro>)[Pirro et al., 2016] and #link(<ref-mortier>)[Mortier et al., 2010]).
 
-This paper examines flash point, fire point, and acidity as separate but complementary properties in lubricant evaluation. The first two are observed during controlled heating and ignition tests; acidity is assessed through a chemical titration. The methods answer different questions and their results must be interpreted within the limits of each test. A flash point does not describe every aspect of fire risk, while acid number alone cannot establish whether an oil will corrode a particular component (#link(<ref-astm-d92>)[ASTM International, 2024a]; #link(<ref-astm-d664>)[ASTM International, 2024b]).
+This paper examines flash point, fire point, and acidity as separate but complementary properties in lubricant evaluation. The first two are observed during controlled heating and ignition tests; acidity is assessed through a chemical titration. The methods answer different questions and their results must be interpreted within the limits of each test. A flash point does not describe every aspect of fire risk, while acid number alone cannot establish whether an oil will corrode a particular component (#link(<ref-astm-d92>)[ASTM International, 2024a] and #link(<ref-astm-d664>)[ASTM International, 2024b]).
 
 #set enum(full: true, numbering: (..nums) => {
   let n = nums.pos()
@@ -80,7 +80,7 @@ This paper examines flash point, fire point, and acidity as separate but complem
 
   + *Base number (BN).* A test result that expresses a lubricant's ability to neutralize acid under a specified method. It is relevant to oils formulated with alkaline reserve, particularly engine oils, and should not be treated as a direct inverse of acid number.
 
-  + *Oxidation.* A chemical reaction between oil constituents and oxygen. Heat, time, and catalytic metals can accelerate oxidation, producing acids and deposits and changing viscosity or other properties (#link(<ref-mortier>)[Mortier et al., 2010]; #link(<ref-pirro>)[Pirro et al., 2016]).
+  + *Oxidation.* A chemical reaction between oil constituents and oxygen. Heat, time, and catalytic metals can accelerate oxidation, producing acids and deposits and changing viscosity or other properties (#link(<ref-mortier>)[Mortier et al., 2010] and #link(<ref-pirro>)[Pirro et al., 2016]).
 
   + *Contamination.* The entry of unwanted material such as fuel, water, coolant, dust, process fluid, or solvent into a lubricant. Contaminants can alter measured properties and accelerate wear or degradation; their identity should be established by suitable analysis rather than inferred from one test alone.
 
@@ -284,7 +284,7 @@ This paper examines flash point, fire point, and acidity as separate but complem
 
   + *How does oil oxidation contribute to acidity?*
 
-    Oxidation reactions convert susceptible oil molecules into oxygen-containing products, including organic acids. As oxidation progresses, acid number may increase. Oxidation can also form varnish and sludge, increase viscosity, and impair heat transfer or flow. Temperature, oxygen exposure, time, and catalytic metals influence the rate of oxidation (#link(<ref-mortier>)[Mortier et al., 2010]; #link(<ref-pirro>)[Pirro et al., 2016]).
+    Oxidation reactions convert susceptible oil molecules into oxygen-containing products, including organic acids. As oxidation progresses, acid number may increase. Oxidation can also form varnish and sludge, increase viscosity, and impair heat transfer or flow. Temperature, oxygen exposure, time, and catalytic metals influence the rate of oxidation (#link(<ref-mortier>)[Mortier et al., 2010] and #link(<ref-pirro>)[Pirro et al., 2016]).
 
   + *How can acidic lubricants affect machine components?*
 
@@ -429,6 +429,7 @@ Acid number provides a standardized way to quantify acidic constituents in oil. 
 
 For maintenance decisions, flash-point and acid-number results are most useful when combined with viscosity, water, contamination, oxidation, and wear-debris analysis. The engineer should use the applicable test method, representative sampling, and equipment-specific limits before recommending an oil change or diagnosing a machine fault.
 
+#pagebreak()
 *References*
 
 ASTM International. (2024a). #link("https://doi.org/10.1520/D0092-24")[*Standard test method for flash and fire points by Cleveland open cup tester*] (ASTM Standard No. D92-24). <ref-astm-d92>
