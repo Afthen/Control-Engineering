@@ -27,7 +27,7 @@
 *Control of a Francis Turbine–Generator Unit*
 
 #table(
-  columns: (1.3fr, 3.4fr, 1.8fr),
+  columns: (1fr, 2fr),
   align: (left + top),
   stroke: 1pt,
   inset: 1em,
