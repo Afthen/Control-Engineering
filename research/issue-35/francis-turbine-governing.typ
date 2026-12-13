@@ -1,19 +1,17 @@
-#set page(paper: "a4", margin: (x: 22mm, y: 20mm))
+// Document-wide typography and spacing follow the completed Experiment 10 reference.
+#set page(paper: "a4", margin: 2cm)
 #set text(font: "Roboto", size: 12pt, lang: "en")
-#set par(justify: true, leading: 0.55em, spacing: 0.75em)
+#set par(justify: true, spacing: 0.65em)
 #set heading(numbering: none, outlined: true)
 #show heading: set text(size: 12pt, weight: "bold")
 #set list(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
 #set enum(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
 #set figure(gap: 0.5em)
 
-#let section(title) = [
-  #v(0.6em)
-  #text(size: 13pt, weight: "bold")[#title]
-  #v(0.2em)
-]
 #let node(title, detail) = block(
   width: 100%,
+  above: 0.2em,
+  below: 0.2em,
   inset: 8pt,
   radius: 4pt,
   stroke: 0.8pt + rgb("#526579"),
@@ -24,18 +22,33 @@
 ]
 
 #align(center)[
-  #text(size: 14pt, weight: "bold")[APPLICATION OF CONTROL ENGINEERING PRINCIPLES]
-  #v(0.1em)
-  #text(size: 14pt, weight: "bold")[IN RESERVOIR-BASED HYDROELECTRIC GENERATION]
-  #v(0.4em)
-  #text(size: 13pt, weight: "bold")[Control of a Francis Turbine–Generator Unit]
-  #v(0.7em)
+  *APPLICATION OF CONTROL ENGINEERING PRINCIPLES*
+  
+  *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
+  
+  *Control of a Francis Turbine–Generator Unit*
+  
   MEENG415/MEENG416 — Control Engineering
-  #v(0.2em)
+  
   Final Research Paper
 ]
 
-#section("1. Introduction")
+#table(
+  columns: 3,
+  align: (left + top),
+  stroke: 1pt,
+  inset: 1em,
+  [Malgapo, Mark Justin],
+  [Eulogio "Amang" Rodriguez Institute of Science and Technology],
+  [BSME 4A],
+  [Control Engineering],
+  [Final Research Paper],
+  [December 11, 2026],
+)
+
+#set align(left)
+
+= 1. Introduction
 
 Hydroelectric generation converts the gravitational potential energy of stored or flowing water into mechanical shaft power and then electrical power. In a conventional reservoir plant, water is retained at an elevated level and released through an intake and water-conveyance system when generation is required. The reservoir provides an energy buffer: operators can schedule releases and adjust unit output within the limits imposed by available storage, inflow, downstream obligations, hydraulic conditions, and equipment capability. This makes reservoir hydropower dispatchable relative to weather-dependent wind and solar generation, but it does not make it unlimited or continuously available. Drought, seasonal inflow, competing water uses, environmental-flow requirements, maintenance, and reservoir operating rules constrain generation (Koritarov et al., 2013; United Nations Industrial Development Organization [UNIDO] & International Network on Small Hydro Power [INSHP], 2019).
 
@@ -45,7 +58,7 @@ The control objective depends on the electrical operating regime. When a unit op
 
 #pagebreak()
 
-#section("2. Objectives")
+= 2. Objectives
 
 The objectives of this research are to:
 
@@ -56,7 +69,7 @@ The objectives of this research are to:
 - identify the main factors affecting stability, transient response, efficiency, and operational reliability; and
 - recommend control and maintenance practices that respect hydraulic and mechanical operating limits.
 
-#section("3. System Description")
+= 3. System Description
 
 == 3.1 Energy conversion and main components
 
@@ -67,7 +80,6 @@ A Francis turbine is a reaction turbine and is commonly selected for medium-head
 #figure(
   block(width: 100%, inset: 9pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
     #align(center)[*Simplified energy-conversion path*]
-    #v(0.4em)
     #node("Reservoir", "Stored water at elevation; finite energy inventory")
     #align(center)[↓]
     #node("Intake and penstock", "Water conveyance; head losses and water-column inertia")
@@ -98,7 +110,7 @@ A modern electro-hydraulic governor typically contains a speed or frequency meas
 
 The guide vanes are not simply an on/off valve. Their opening is constrained by minimum and maximum positions, opening and closing rates, turbine operating maps, cavitation limits, vibration zones, and water-hammer considerations. A fast gate movement may improve the immediate response but can create unacceptable pressure transients in the waterway. The governor therefore operates within rate and position limits rather than commanding arbitrary changes.
 
-#section("4. Control Engineering Principles")
+= 4. Control Engineering Principles
 
 == 4.1 Open-loop and closed-loop control
 
@@ -220,7 +232,7 @@ Stability depends on the combined dynamics of the controller, actuator, water co
 
 The water-column transfer function contains a non-minimum-phase zero, while the actuator and generator add lag. The lumped water-column approximation also omits reflected pressure waves; for a long waterway, the wave travel time must be compared with the water starting time. These features limit how aggressively the governor can be tuned. More detailed Francis-turbine studies model penstock elasticity, water compressibility, surge tanks, and servo-actuator loops; Pennacchi et al. (2012) validated a detailed numerical model against measurements from a 75 MW Francis unit. Such work demonstrates why a simple transfer-function model is useful for explaining principles but insufficient for final plant-specific tuning. Stability should be assessed using an identified plant model, operating-point data, time-domain disturbance tests, and appropriate small-signal or nonlinear analysis.
 
-#section("5. Practical Application")
+= 5. Practical Application
 
 == 5.1 Performance and efficiency
 
@@ -236,7 +248,7 @@ Gate movement must be coordinated with waterway pressure constraints. Rapid clos
 
 Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope; it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
 
-#section("6. Conclusion and Recommendations")
+= 6. Conclusion and Recommendations
 
 The Francis turbine-governor system is a clear mechanical-engineering application of feedback control. The reservoir and waterway supply hydraulic energy; the wicket gates regulate flow to the runner; the runner and shaft transmit torque to the synchronous generator; and the electro-hydraulic governor adjusts gate position using measured speed, frequency, or power-related feedback. The plant's response is shaped by fluid inertia, turbine characteristics, actuator lag, generator inertia, and electrical loading.
 
@@ -254,10 +266,10 @@ The following recommendations are made:
 
 Reservoir-based hydroelectric generation is therefore a controllable renewable resource, but its sustainable and reliable operation depends on both sound control engineering and responsible water-resource management.
 
-#section("References")
+= References
 
-#text(size: 10pt)[
-#set par(spacing: 0.3em, leading: 0.4em)
+#set par(spacing: 0.3em)
+
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Koritarov, V., Guzowski, L., Feltes, J., Kazachkov, Y., Lam, B., Grande-Moran, C., Thomann, G., Eng, L., Trouille, B., & Donalek, P. (2013). *Review of existing hydroelectric turbine-governor simulation models* (ANL/DIS-13/05). Argonne National Laboratory. #link("https://www.osti.gov/biblio/1098022")[https://www.osti.gov/biblio/1098022]
 ]
@@ -276,5 +288,4 @@ Institute of Electrical and Electronics Engineers. (2011). *IEEE guide for the a
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Wang, E., Yuan, L., Zeng, F., Liu, X., Liu, J., Sun, L., & Zhuang, M. (2024). Load frequency optimal control of the hydropower-photovoltaic hybrid microgrid system based on the off-policy integral reinforcement learning algorithm. *Frontiers in Energy Research, 12*, 1464722. #link("https://doi.org/10.3389/fenrg.2024.1464722")[https://doi.org/10.3389/fenrg.2024.1464722]
-]
 ]
