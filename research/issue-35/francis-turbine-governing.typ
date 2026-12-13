@@ -119,15 +119,15 @@ where $U(s)$ is the governor's normalized command, $Delta Y(s)$ is the wicket-ga
 
 For a rigid-water-column approximation, the classical linearized penstock/turbine relationship used in hydro-governor simulation is
 
-$G_t(s) = (Delta P_m(s))/(Delta Y(s)) = (1 - T_w s)/(1 + (T_w/2)s),$
+$G_t(s) = (Delta P_m(s))/(Delta Y(s)) = (1 - T_(w,lin) s)/(1 + (T_(w,lin)/2)s),$
 
-where $Delta P_m$ is the per-unit mechanical-power deviation and $T_w$ is the water starting-time constant evaluated at the selected operating point. The numerator has a right-half-plane zero, so the simplified model is non-minimum-phase: immediately after a gate movement, the water-column response can initially oppose the eventual steady-state power change. This inverse response is a consequence of water inertia and is one reason hydro governors cannot be tuned as though the turbine were a static gain (Koritarov et al., 2013).
+where $Delta P_m$ is the per-unit mechanical-power deviation and $T_(w,lin)$ is the water starting-time constant linearized at the selected operating point. The numerator has a right-half-plane zero, so the simplified model is non-minimum-phase: immediately after a gate movement, the water-column response can initially oppose the eventual steady-state power change. This inverse response is a consequence of water inertia and is one reason hydro governors cannot be tuned as though the turbine were a static gain (Koritarov et al., 2013).
 
 For the rigid-water-column approximation, the operating-point water starting time can be estimated as
 
-$T_w approx (L Q_0)/(g_v A H_0),$
+$T_(w,lin) approx (L Q_0)/(g_v A H_0),$
 
-where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll case, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives $T_w$ in seconds. In the Argonne report's per-unit convention, the base water time constant is calculated using base flow and base net head, then adjusted for the operating point using $T_(w,lin) = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
+where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll case, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w,lin)$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w,lin) = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
 
 This lumped model is not sufficient for every waterway. The pressure-wave travel time is approximately $T_e = L/a$, where $a$ is the pressure-wave velocity. When wave travel time approaches roughly one-quarter of the water starting time, reflected pressure waves become significant and the classical lumped $T_w$ model should not be used alone; penstock elasticity, water compressibility, and surge-tank dynamics may need explicit representation (Koritarov et al., 2013; IEEE, 2011).
 
