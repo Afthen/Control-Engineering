@@ -160,11 +160,9 @@ This paper discusses three properties used in lubricant evaluation: flash point,
       caption: [Conceptual comparison of momentary ignition and sustained combustion. This illustration is not a temperature scale.]
     )
 
-#pagebreak()
-
 + *Apparatus and Testing Methods*
 
-  *Apparatus and functions*
+  The Cleveland open-cup method uses a heated sample cup, a temperature-measuring device, and a prescribed test-flame applicator. The components and procedure used in a particular laboratory must be confirmed from its actual instructions.
 
   + *Cleveland open-cup tester.* Holds and heats the sample in the cup specified by ASTM D92. The apparatus provides the prescribed heating arrangement and means of applying the test flame.
 
