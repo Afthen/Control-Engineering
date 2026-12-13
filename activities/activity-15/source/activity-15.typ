@@ -174,30 +174,34 @@ This research paper examines three lubricant properties: flash point, fire point
 
 + *Apparatus and Testing Methods*
 
-  + *Open-Cup Tester.* Holds the lubricant sample while it is heated and exposed to the test flame. In a standardized test, the cup geometry, heating arrangement, and flame application are controlled so results can be compared.
+  The apparatus depends on the selected procedure. ASTM D92 specifies a Cleveland open-cup tester with a test cup, controlled heating arrangement, temperature-measuring device, and test-flame applicator. The tripod, beaker, matchstick, wire gauze, Bunsen burner, and test tube listed below are general laboratory items; they are not all components of the standardized Cleveland apparatus. The standardized method and equipment instructions take precedence (ASTM International, 2024a).
 
-  + *Tripod.* A three-legged support used in basic laboratory heating demonstrations to hold a wire gauze or vessel above a burner. It is not a defining component of the Cleveland Open Cup Tester.
+  *Laboratory apparatus and functions*
 
-  + *Beaker.* A general-purpose glass vessel used for holding, mixing, or transferring liquids. It is not the test cup specified for ASTM D92 and should not be substituted for the standardized cup.
+  *Open-Cup Tester.* Holds the lubricant sample while it is heated and exposed to a test flame. In a standardized test, the cup geometry, heating arrangement, and flame application are controlled so results can be compared.
 
-  + *Thermometer.* Measures the sample temperature during heating. Its range, calibration, and position must be suitable for the selected method.
+  *Tripod.* A three-legged support used in basic laboratory heating demonstrations to hold wire gauze or a vessel above a burner. It is not a defining component of the Cleveland Open Cup Tester.
 
-  + *Matchstick.* A simple ignition source that may be mentioned in elementary demonstrations. It is not the prescribed test-flame applicator for ASTM D92; the standardized method uses a controlled test-flame arrangement.
+  *Beaker.* A general-purpose glass vessel used for holding, mixing, or transferring liquids. It is not the test cup specified for ASTM D92 and should not be substituted for the standardized cup.
 
-  + *Wire gauze.* A mesh support that distributes heat beneath a vessel in basic laboratory setups. It is not part of the Cleveland tester's specified cup assembly.
+  *Thermometer.* Measures sample temperature during heating. Its range, calibration, and position must be suitable for the selected method.
 
-  + *Bunsen burner.* A gas burner used as a heat source in general laboratory demonstrations. A Cleveland tester uses a controlled heating arrangement; an open flame beneath an improvised cup is not an equivalent ASTM D92 setup.
+  *Matchstick.* A simple ignition source that may be mentioned in elementary demonstrations. It is not the prescribed test-flame applicator for ASTM D92; the standardized method uses a controlled test-flame arrangement.
 
-  + *Test tube.* A small glass vessel used for holding or heating small quantities of material in laboratory demonstrations. It is not used as the sample cup for the Cleveland open-cup method.
+  *Wire gauze.* A mesh support that distributes heat beneath a vessel in basic laboratory setups. It is not part of the Cleveland tester's specified cup assembly.
 
-  + #figure(
-      image("../assets/open-cup-apparatus.svg", width: 100%),
-      caption: [Labeled schematic of the principal elements of an open-cup flash- and fire-point test. This is a teaching diagram, not a construction drawing. The tripod, beaker, matchstick, wire gauze, Bunsen burner, and test tube listed above are general laboratory items, not components required by ASTM D92.]
-    )
+  *Bunsen burner.* A gas burner used as a heat source in general laboratory demonstrations. A Cleveland tester uses a controlled heating arrangement; an open flame beneath an improvised cup is not an equivalent ASTM D92 setup.
 
-  + *Open-Cup Testing Method*
+  *Test tube.* A small glass vessel used for holding or heating small quantities of material in laboratory demonstrations. It is not used as the sample cup for the Cleveland open-cup method.
 
-    The following questions explain the method conceptually. They do not represent a record of a test performed for this paper.
+  #figure(
+    image("../assets/open-cup-apparatus.svg", width: 100%),
+    caption: [Labeled schematic of the principal elements of an open-cup flash- and fire-point test. This is a teaching diagram, not a construction drawing. The tripod, beaker, matchstick, wire gauze, Bunsen burner, and test tube listed above are general laboratory items, not components required by ASTM D92.]
+  )
+
+  *Open-Cup Testing Method*
+
+  The following questions explain the method conceptually. They do not represent a record of a test performed for this paper.
 
   + *What is the operating principle of an open-cup tester?*
 
