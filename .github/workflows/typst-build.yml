@@ -49,7 +49,7 @@ jobs:
           pdftoppm -png -r 120 "$PDF" "$PREVIEWS/page"
 
           test -s "$PDF"
-          test -s "$PREVIEWS/page-1.png"
+          test -s "$PREVIEWS/page-01.png"
           PAGE_COUNT="$(pdfinfo "$PDF" | awk '/^Pages:/ {print $2}')"
           PREVIEW_COUNT="$(find "$PREVIEWS" -maxdepth 1 -type f -name 'page-*.png' | wc -l)"
           test "$PAGE_COUNT" -eq "$PREVIEW_COUNT"
