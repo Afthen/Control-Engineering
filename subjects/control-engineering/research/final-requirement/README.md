@@ -1,4 +1,4 @@
-# Francis turbine governing research paper
+# Final Requirement research paper
 
 This directory contains the source and reproducible build procedure for the individual Control Engineering research paper required by [assignment issue #35](https://github.com/Afthen/Control-Engineering/issues/35).
 
@@ -10,12 +10,12 @@ The mathematical model is a simplified, local linearization. It is not a plant-s
 
 ## Source and outputs
 
-- Source: `francis-turbine-governing.typ`
+- Source: `final-requirement.typ`
 - Build script: `build.sh`
-- PDF output: `build/control-engineering/research/francis-turbine-governing/pdf/francis-turbine-governing.pdf`
-- Page previews: `build/control-engineering/research/francis-turbine-governing/previews/`
-- Extracted text: `build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing.txt`
-- Embedded-font report: `build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing-fonts.txt`
+- PDF output: `build/control-engineering/research/final-requirement/pdf/final-requirement.pdf`
+- Page previews: `build/control-engineering/research/final-requirement/previews/`
+- Extracted text: `build/control-engineering/research/final-requirement/text/final-requirement.txt`
+- Embedded-font report: `build/control-engineering/research/final-requirement/text/final-requirement-fonts.txt`
 
 ## Reproducible build
 
@@ -24,7 +24,7 @@ The build requires Typst, Poppler utilities (`pdfinfo`, `pdftoppm`, `pdftotext`,
 From the repository root:
 
 ```bash
-bash subjects/control-engineering/research/francis-turbine-governing/build.sh
+bash subjects/control-engineering/research/final-requirement/build.sh
 ```
 
 The script compiles the Typst source, verifies that the PDF uses Typst's default Libertinus Serif font, checks the required assignment sections and key DOI strings in extracted text, renders every PDF page to PNG, and checks that the preview count matches the PDF page count.

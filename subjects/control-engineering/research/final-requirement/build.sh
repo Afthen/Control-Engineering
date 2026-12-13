@@ -4,11 +4,11 @@ set -euo pipefail
 ROOT="$(git rev-parse --show-toplevel)"
 cd "$ROOT"
 
-SOURCE="subjects/control-engineering/research/francis-turbine-governing/francis-turbine-governing.typ"
-PDF="build/control-engineering/research/francis-turbine-governing/pdf/francis-turbine-governing.pdf"
-PREVIEWS="build/control-engineering/research/francis-turbine-governing/previews"
-TEXT="build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing.txt"
-FONTS="build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing-fonts.txt"
+SOURCE="subjects/control-engineering/research/final-requirement/final-requirement.typ"
+PDF="build/control-engineering/research/final-requirement/pdf/final-requirement.pdf"
+PREVIEWS="build/control-engineering/research/final-requirement/previews"
+TEXT="build/control-engineering/research/final-requirement/text/final-requirement.txt"
+FONTS="build/control-engineering/research/final-requirement/text/final-requirement-fonts.txt"
 
 for tool in typst pdfinfo pdftoppm pdftotext pdffonts; do
   command -v "$tool" >/dev/null 2>&1 || {
