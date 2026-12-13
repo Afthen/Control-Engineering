@@ -6,14 +6,18 @@ on:
       - research/issue-35-hydroelectric-governing
       - research/issue-35-typst-default-metrics
     paths:
-      - "research/issue-35/**"
+      - "subjects/control-engineering/research/francis-turbine-governing/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
+      - "subjects/README.md"
+      - "subjects/control-engineering/README.md"
   pull_request:
     branches:
       - main
     paths:
-      - "research/issue-35/**"
+      - "subjects/control-engineering/research/francis-turbine-governing/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
+      - "subjects/README.md"
+      - "subjects/control-engineering/README.md"
   workflow_dispatch:
 
 permissions:
@@ -39,14 +43,14 @@ jobs:
         uses: typst-community/setup-typst@v4
 
       - name: Build and validate manuscript
-        run: bash research/issue-35/build.sh
+        run: bash subjects/control-engineering/research/francis-turbine-governing/build.sh
 
       - name: Commit generated PDF and QA outputs to the candidate branch
         if: github.event_name == 'push' && (github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f build/pdf/francis-turbine-governing.pdf build/previews/francis-turbine-governing build/text/francis-turbine-governing.txt build/text/francis-turbine-governing-fonts.txt
+          git add -f build/control-engineering/research/francis-turbine-governing/pdf/francis-turbine-governing.pdf build/control-engineering/research/francis-turbine-governing/previews build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing.txt build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing-fonts.txt
           if ! git diff --cached --quiet; then
             git commit -m "build: commit rendered Francis turbine paper and QA outputs"
             git pull --rebase origin "$GITHUB_REF_NAME"
@@ -61,7 +65,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
           path: |
-            build/pdf/francis-turbine-governing.pdf
-            build/previews/francis-turbine-governing/page-*.png
-            build/text/francis-turbine-governing.txt
-            build/text/francis-turbine-governing-fonts.txt
+            build/control-engineering/research/francis-turbine-governing/pdf/francis-turbine-governing.pdf
+            build/control-engineering/research/francis-turbine-governing/previews/page-*.png
+            build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing.txt
+            build/control-engineering/research/francis-turbine-governing/text/francis-turbine-governing-fonts.txt

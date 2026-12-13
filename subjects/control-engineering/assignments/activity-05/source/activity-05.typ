@@ -1,4 +1,4 @@
-#import "../../template.typ": *
+#import "../../../templates/worksheet.typ": *
 #show: worksheet
 #header(2)
 
