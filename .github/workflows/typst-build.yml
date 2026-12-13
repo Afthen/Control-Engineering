@@ -33,6 +33,13 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y poppler-utils fonts-roboto-unhinted
+          # Prevent Typst from satisfying 50% stretch with the separate Roboto Condensed family.
+          sudo find /usr/share/fonts -type f -iname '*RobotoCondensed*' -delete
+          sudo fc-cache -f
+          if typst fonts | grep -qi 'Roboto Condensed'; then
+            echo 'Roboto Condensed is still available to Typst.' >&2
+            exit 1
+          fi
           test "$(fc-match -f '%{family}' 'Roboto:style=Regular')" = "Roboto"
           test "$(fc-match -f '%{family}' 'Roboto:style=Bold')" = "Roboto"
           typst fonts | grep -Fx 'Roboto'
@@ -55,6 +62,10 @@ jobs:
           PAGE_COUNT="$(pdfinfo "$PDF" | awk '/^Pages:/ {print $2}')"
           PREVIEW_COUNT="$(find "$PREVIEWS" -maxdepth 1 -type f -name 'page-*.png' | wc -l)"
           test "$PAGE_COUNT" -eq "$PREVIEW_COUNT"
+          if pdffonts "$PDF" | grep -q 'RobotoCondensed'; then
+            echo 'PDF unexpectedly embeds Roboto Condensed.' >&2
+            exit 1
+          fi
           echo "Built Experiment 10: $PAGE_COUNT PDF pages and $PREVIEW_COUNT page previews."
 
       - name: Upload PDF and page previews
