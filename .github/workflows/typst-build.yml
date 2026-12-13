@@ -33,7 +33,9 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y poppler-utils fonts-roboto-unhinted
-          fc-match Roboto | grep -qi Roboto
+          test "$(fc-match -f '%{family}' 'Roboto:style=Regular')" = "Roboto"
+          test "$(fc-match -f '%{family}' 'Roboto:style=Bold')" = "Roboto"
+          typst fonts | grep -Fx 'Roboto'
 
       - name: Compile Experiment 10 and render page previews
         shell: bash
