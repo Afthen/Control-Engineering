@@ -46,11 +46,13 @@
 
 #set align(left)
 
+*Individual Research Paper*
+
 *Introduction*
 
 Lubricating oil forms a film between moving surfaces. This film reduces direct contact, friction, and wear. Oil can also carry heat away from components, limit corrosion, and transport contaminants to a filter or sump. Its suitability therefore depends on more than viscosity; volatility, oxidation stability, additive chemistry, and compatibility with the machine also matter (Pirro et al., 2016; Mortier et al., 2010).
 
-This worksheet covers three lubricant properties: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties provide different information and should not be treated as interchangeable measures of oil quality (ASTM International, 2024a, 2024b).
+This research paper examines flash point, fire point, and acidity. It explains the relevant apparatus and testing principles, considers engineering applications, and relates the results to lubricant condition and machine reliability. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties provide different information and should not be treated as interchangeable measures of oil quality (ASTM International, 2024a, 2024b).
 
 #set enum(full: true, numbering: (..nums) => {
   let n = nums.pos()
@@ -59,30 +61,45 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
 + *Definition of Terms*
 
-  + *Lubricant.* A substance placed between surfaces in relative motion to reduce friction and wear. Depending on the application, it may also remove heat, protect against corrosion, or carry contaminants away from working surfaces.
+  + *Lubricant.* A substance placed between surfaces in relative motion to reduce friction and wear. It may also remove heat, protect against corrosion, and carry contaminants away.
 
   + *Lubricating oil.* A liquid lubricant made from base oil and, when required, performance additives. Its properties must suit the machine, load, temperature, and operating environment (Pirro et al., 2016).
 
-  + *Viscosity.* A fluid's resistance to flow. In a lubricated machine, viscosity affects oil circulation and the ability to maintain a separating film between loaded surfaces (Stachowiak & Batchelor, 2013).
+  + *Viscosity.* A fluid's resistance to flow. It affects oil circulation and the ability to maintain a separating film between loaded surfaces (Stachowiak & Batchelor, 2013).
 
-  + *Flash point.* The lowest temperature at which vapor above a sample flashes momentarily when an ignition source is applied under a specified test method. The result depends on the method used and is not a complete measure of fire risk (ASTM International, 2024a).
+  + *Flash point.* The lowest temperature at which vapor above a sample flashes momentarily when an ignition source is applied under a specified test method. The result depends on the method and is not a complete measure of fire risk (ASTM International, 2024a).
 
-  + *Fire point.* The temperature at which vapor above a heated sample ignites and continues to burn for the observation period specified by the test method. It is generally observed after flash point during continued heating in an open-cup test (ASTM International, 2024a).
+  + *Fire point.* The temperature at which vapor above a heated sample ignites and continues to burn for the observation period specified by the test method (ASTM International, 2024a).
+
+  + *Ignition temperature.* A general term for the temperature at which a material or its vapor ignites under stated conditions. Ignition by an external flame differs from spontaneous ignition.
+
+  + *Autoignition temperature.* The minimum temperature at which a substance ignites in air without an external spark or flame under a specified test procedure. It is distinct from flash point.
 
   + *Volatility.* The tendency of a liquid to vaporize. A volatile contaminant, such as fuel or solvent, can lower the measured flash point of used oil (ASTM International, 2024a).
 
-  + *Acid number.* The quantity of potassium hydroxide, expressed in milligrams, needed to neutralize acidic constituents in one gram of oil. It is reported in mg KOH/g and is an operational test result, not the concentration of one particular acid (ASTM International, 2024b).
+  + *Flammability.* The ability of a substance or its vapor to ignite and burn under suitable conditions. It depends on vapor concentration, oxygen availability, temperature, and ignition energy.
 
-  + *Total acid number (TAN).* A common term for the acid-number result of a lubricant. Comparing used-oil results with a new-oil baseline can help identify changes during service, but limits must be established for the particular oil and application (ASTM International, 2024b).
+  + *Open-Cup Tester.* Test apparatus in which a liquid sample is heated in a cup open to the surrounding atmosphere while an ignition source is applied at prescribed intervals.
 
-  + *Base number (BN).* A test result indicating a lubricant's ability to neutralize acid under a specified method. It is relevant to oils formulated with an alkaline reserve, such as many engine oils. It is not simply the inverse of acid number.
+  + *Cleveland Open Cup Tester.* A standardized open-cup apparatus used in ASTM D92 to determine flash point and, when required, fire point of petroleum products within the method's scope (ASTM International, 2024a).
 
-  + *Oxidation.* A chemical reaction between oil constituents and oxygen. In service, oxidation can produce acidic compounds and deposits and can change the oil's viscosity and other properties (Mortier et al., 2010).
+  + *Acidity.* The presence or amount of acidic constituents in a material. Lubricant acidity is commonly evaluated by a standardized acid-number method rather than an ordinary aqueous pH reading.
 
-  + *Contamination.* The entry of unwanted material—such as fuel, water, coolant, dust, process fluid, or solvent—into a lubricant. The contaminant should be identified through suitable analysis rather than inferred from one test result.
+  + *Alkalinity.* The capacity of a material to neutralize acid. In lubricants, alkaline reserve is important in some formulations and is evaluated using an appropriate base-number test.
 
-  + *Lubricant degradation.* A change in a lubricant's properties during storage or service. Oxidation, thermal stress, contamination, additive depletion, and mechanical shear are possible causes.
+  + *Acid Number (AN).* The quantity of potassium hydroxide, expressed in milligrams, needed to neutralize acidic constituents in one gram of oil. It is reported in mg KOH/g (ASTM International, 2024b).
 
+  + *Total Acid Number (TAN).* A common term for the acid-number result of a lubricant. Comparing used-oil results with a new-oil baseline can help identify changes during service (ASTM International, 2024b).
+
+  + *Base Number (BN).* A test result indicating a lubricant's ability to neutralize acid under a specified method. It is relevant to oils formulated with an alkaline reserve and is not simply the inverse of acid number.
+
+  + *Oxidation of Lubricating Oil.* A chemical reaction between oil constituents and oxygen. In service, oxidation can produce acidic compounds and deposits and change viscosity (Mortier et al., 2010).
+
+  + *Oil Degradation.* An unwanted change in lubricant properties during storage or service. Oxidation, thermal stress, contamination, additive depletion, and mechanical shear are possible causes.
+
+  + *Contamination.* The entry of unwanted material—such as fuel, water, coolant, dust, process fluid, or solvent—into a lubricant.
+
+  + *Lubrication Failure.* A condition in which the lubricant film or lubrication system can no longer adequately separate, cool, or protect moving surfaces, potentially causing excessive friction, wear, overheating, or seizure.
 + *Flash Point and Fire Point*
 
   + *What is flash point?*
