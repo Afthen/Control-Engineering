@@ -309,9 +309,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
     Some acidic degradation products may contribute to corrosion, depending on their chemistry and the conditions at the metal surface. Oxidation deposits can also restrict oil passages and interfere with lubrication. Acid number alone, however, cannot predict whether an oil will corrode a particular metal (ASTM International, 2024b).
 
-  + *Why is monitoring lubricant acidity important in preventive maintenance?*
+  + #block(breakable: false)[
+    *Why is monitoring lubricant acidity important in preventive maintenance?*
 
     Comparing used-oil results with the new-oil baseline can reveal changes that may be associated with oxidation or contamination. Trending the result helps maintenance personnel decide whether further analysis is needed. Limits should be established for the particular lubricant and equipment; one universal condemning value should not be assumed.
+  ]
 
     #figure(
       image("../assets/litmus-paper.svg", width: 100%),
@@ -348,9 +350,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
     A low result can indicate that the oil may form ignitable vapor at a lower temperature than expected. It may also indicate fuel dilution. If fuel has entered the crankcase, viscosity can fall and the lubricating film can become weaker. The result should be confirmed and investigated with suitable fuel-dilution and viscosity tests.
 
-  + *A maintenance engineer discovers that the flash point of used engine oil has decreased compared with its original condition. What possible contamination or deterioration could explain this result?*
+  + #block(breakable: false)[
+    *A maintenance engineer discovers that the flash point of used engine oil has decreased compared with its original condition. What possible contamination or deterioration could explain this result?*
 
     Fuel dilution is one possible explanation because gasoline and diesel fuel are more volatile than engine oil. A cleaning solvent or another volatile contaminant may also lower the result. The test should be repeated on a representative sample and followed by an appropriate contamination analysis; the flash-point change alone does not identify the contaminant (ASTM International, 2024a).
+  ]
 
   + #block(breakable: false)[
     *A machine operates continuously at high temperatures. Why should the maintenance engineer consider the flash point and fire point when selecting its lubricant?*
