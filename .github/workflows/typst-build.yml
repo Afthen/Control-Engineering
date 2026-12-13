@@ -7,11 +7,15 @@ on:
       - 'subjects/control-engineering/assignments/experiment-10/**'
       - '.github/workflows/typst-build.yml'
       - 'README.md'
+      - 'subjects/README.md'
+      - 'subjects/control-engineering/README.md'
   pull_request:
     paths:
       - 'subjects/control-engineering/assignments/experiment-10/**'
       - '.github/workflows/typst-build.yml'
       - 'README.md'
+      - 'subjects/README.md'
+      - 'subjects/control-engineering/README.md'
   workflow_dispatch:
 
 permissions:

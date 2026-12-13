@@ -8,12 +8,16 @@ on:
     paths:
       - "subjects/control-engineering/research/francis-turbine-governing/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
+      - "subjects/README.md"
+      - "subjects/control-engineering/README.md"
   pull_request:
     branches:
       - main
     paths:
       - "subjects/control-engineering/research/francis-turbine-governing/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
+      - "subjects/README.md"
+      - "subjects/control-engineering/README.md"
   workflow_dispatch:
 
 permissions:
