@@ -27,8 +27,6 @@
 
 #set align(center)
 
-*TECHNICAL RESEARCH PAPER*
-
 *M.E. Laboratory 2*
 
 *EXPERIMENT NO. 10: Test for Flash Point, Fire Point, and Acidity of Lubricants*
@@ -52,9 +50,7 @@
 
 Lubricating oil forms a film between moving surfaces. This film reduces direct contact, friction, and wear. Oil can also carry heat away from components, limit corrosion, and transport contaminants to a filter or sump. Its suitability therefore depends on more than viscosity; volatility, oxidation stability, additive chemistry, and compatibility with the machine also matter (Pirro et al., 2016; Mortier et al., 2010).
 
-This paper discusses three properties used in lubricant evaluation: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These tests provide different information and should not be treated as interchangeable measures of oil quality (ASTM International, 2024a, 2024b).
-
-*Scope of this paper.* The material available for this revision did not include recorded test temperatures, titration readings, or a verified list of the apparatus actually used. The discussion is therefore limited to the principles, applications, and recognized test methods. It does not present invented experimental results or claim that a particular laboratory procedure complied with an ASTM standard.
+This worksheet covers three lubricant properties: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties provide different information and should not be treated as interchangeable measures of oil quality (ASTM International, 2024a, 2024b).
 
 #set enum(full: true, numbering: (..nums) => {
   let n = nums.pos()
@@ -160,75 +156,27 @@ This paper discusses three properties used in lubricant evaluation: flash point,
       caption: [Conceptual comparison of momentary ignition and sustained combustion. This illustration is not a temperature scale.]
     )
 
-+ *Apparatus and Testing Methods*
-
-  The Cleveland open-cup method uses a heated sample cup, a temperature-measuring device, and a prescribed test-flame applicator. The components and procedure used in a particular laboratory must be confirmed from its actual instructions.
-
-  + *Cleveland open-cup tester.* Holds and heats the sample in the cup specified by ASTM D92. The apparatus provides the prescribed heating arrangement and means of applying the test flame.
-
-  + *Thermometer or temperature sensor.* Measures sample temperature during heating. Its range, calibration, and position must be suitable for the selected method.
-
-  + *Sample container and transfer tools.* Clean, compatible containers and tools help prevent contamination before testing. A transfer beaker is not the Cleveland test cup.
-
-  + *Test-flame applicator.* Applies the ignition source in the manner specified by the test method. An improvised flame is not an equivalent substitute.
-
-  *Important distinction.* A tripod, wire gauze, Bunsen burner, test tube, or matchstick may appear in a simplified classroom demonstration. These items do not, by themselves, constitute the Cleveland open-cup apparatus specified by ASTM D92. The equipment actually used should be identified from the laboratory procedure rather than assumed.
-
-  *Testing-method questions*
++ *Open-Cup Testing Method*
 
   + *What is the operating principle of an open-cup tester?*
 
-    A measured sample is placed in an open cup and heated under controlled conditions. As the temperature rises, vapor forms above the liquid. The test flame is applied at the intervals required by the method. The temperature at the first distinct flash is recorded as flash point. Heating continues until the vapor sustains combustion for the required period, which identifies the fire point (ASTM International, 2024a).
+    A sample is heated in an open cup under controlled conditions. As its temperature rises, vapor forms above the liquid. A test flame is applied at prescribed intervals. The temperature at the first distinct flash is recorded as flash point. Heating continues until the vapor sustains combustion for the required period, which identifies the fire point (ASTM International, 2024a).
 
-  + *How does the apparatus determine flash point and fire point?*
+  + *How does the method determine flash point and fire point?*
 
-    The operator monitors the sample temperature while applying the test flame as prescribed. The temperature at the first momentary flash is recorded as flash point. The sample is then heated further; the temperature at which burning continues for the required observation period is recorded as fire point. The actual procedure and reporting requirements must follow the applicable edition of the standard.
+    The sample temperature is monitored while the test flame is applied as prescribed. The temperature at the first momentary flash is the flash point. With further heating, the temperature at which burning continues for the required observation period is the fire point. The exact procedure and reporting requirements depend on the selected test method.
 
   + *Why is a thermometer necessary?*
 
-    The thermometer or sensor provides the temperature measurement used to report the two points. Incorrect positioning, unsuitable range, or poor calibration can make the recorded temperature unreliable.
+    A thermometer or temperature sensor measures the sample temperature used to report both points. An unsuitable range, incorrect position, or poor calibration can make the result unreliable.
 
   + *Why must the sample be heated at a controlled rate?*
 
-    A controlled heating rate keeps the test conditions consistent and helps prevent temperature overshoot. Heating too quickly can cause the operator to miss the point at which a flash occurs. The rate and test-flame schedule must come from the selected procedure.
+    A controlled heating rate keeps test conditions consistent and helps prevent temperature overshoot. Heating too quickly can cause the first flash to be missed. The heating rate and test-flame schedule are specified by the selected method.
 
-  + *What precautions must be observed?*
+  + *What safety precautions are important when this test is performed?*
 
-    - Conduct the test only in an approved laboratory area with suitable ventilation and fire protection.
-    - Follow the laboratory's written procedure and the applicable test method; do not improvise the heating or ignition arrangement.
-    - Wear the required eye protection, laboratory coat, and suitable heat-resistant protective equipment.
-    - Keep unnecessary combustible materials away from the test area.
-    - Inspect the apparatus and temperature-measuring device before use.
-    - Avoid spills and do not overfill the test cup.
-    - Never leave a heated oil sample unattended.
-    - Keep suitable fire-extinguishing equipment and an emergency shutdown procedure available.
-    - Allow the apparatus to cool before cleaning or handling it.
-    - Dispose of used oil and contaminated materials according to laboratory rules.
-
-    #figure(
-      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-        #align(center)[*Main functions in an open-cup test*]
-        #grid(
-          columns: (1fr, 1fr, 1fr),
-          column-gutter: gutter-standard,
-          [#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
-            *Temperature sensor*
-            Measures the sample temperature.
-          ]],
-          [#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
-            *Test flame*
-            Checks for ignition above the sample.
-          ]],
-          [#box(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
-            *Open cup*
-            Holds the oil sample during heating.
-          ]],
-        )
-        #align(center)[↓]
-        #align(center)[*Controlled heating source*]
-      ],
-      caption: [Functional overview only; it is not a construction drawing of an ASTM D92 tester.]
-    )
+    The test involves hot oil and an ignition source, so it must only be performed by trained personnel using an approved laboratory procedure. Appropriate ventilation, protective equipment, fire protection, suitable apparatus, and safe handling and disposal practices are essential. The procedure must not be improvised.
 
 + *Acidity of Lubricants*
 
