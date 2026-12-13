@@ -320,7 +320,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
     #figure(
       block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-        #align(center)[*Simplified oil-oxidation pathway*]
+        #align(center)[*Oil oxidation and degradation pathway*]
         #grid(
           columns: (1fr, 0.25fr, 1fr, 0.25fr, 1fr),
           column-gutter: gutter-standard,
@@ -339,7 +339,7 @@ This research paper examines three lubricant properties: flash point, fire point
           [#box(width: 100%, inset: inset-standard, fill: color-oxidation-bg, radius: radius-standard)[*Viscosity change*]],
         )
       ],
-      caption: [Generalized pathway; the actual products and rate of degradation depend on oil formulation and service conditions.]
+      caption: [Generalized effects of oil oxidation and degradation; actual products and rates depend on oil formulation and service conditions.]
     )
 
 + *Engineering Applications and Analysis*
@@ -421,7 +421,7 @@ This research paper examines three lubricant properties: flash point, fire point
 #pagebreak()
 *Conclusion*
 
-Flash point and fire point describe different responses of a heated oil sample to an ignition source. Flash point is associated with a momentary flash, while fire point is associated with sustained burning under the test conditions. These values can help screen lubricant volatility and investigate possible volatile contamination, but they do not establish the complete fire risk of a machine.
+Flash point and fire point describe different responses of a heated oil sample to an ignition source. Flash point is associated with a momentary flash, while fire point is associated with sustained burning under the test conditions. These values inform lubricant selection and screening for volatile contamination, but they do not establish the complete fire risk of a machine.
 
 Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. A change from the new-oil baseline can indicate a change in oil condition, but the result must be interpreted with other analyses and the machine's operating history. Litmus paper demonstrates acid-base behavior in aqueous samples; it is not a quantitative test for oil acidity.
 
