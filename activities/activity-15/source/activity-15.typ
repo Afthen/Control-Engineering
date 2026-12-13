@@ -374,20 +374,22 @@ This research paper examines three lubricant properties: flash point, fire point
 
     Regular sampling establishes a baseline and helps reveal changes before they become obvious during machine operation. Results can guide further investigation of contamination, viscosity change, oxidation, additive condition, or wear debris. They are most useful when samples are collected consistently and interpreted with operating history and equipment limits.
 
-    *Examples of machinery that use lubricating oil*
+    #block(breakable: false)[
+      *Examples of machinery that use lubricating oil*
 
-    #figure(
-      block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-        #grid(
-          columns: 3,
-          column-gutter: gutter-standard,
-          [#image("../assets/industrial-gearbox.svg", width: 100%) *Industrial gearbox* Oil lubricates gear teeth and bearings.],
-          [#image("../assets/industrial-turbine.svg", width: 100%) *Industrial turbine* Oil circulates through bearing systems.],
-          [#image("../assets/industrial-compressor.svg", width: 100%) *Industrial compressor* Oil lubricates bearings and selected drive elements.],
-        )
-      ],
-      caption: [Schematic examples of machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
-    )
+      #figure(
+        block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
+          #grid(
+            columns: 3,
+            column-gutter: gutter-standard,
+            [#image("../assets/industrial-gearbox.svg", width: 100%) *Industrial gearbox* Oil lubricates gear teeth and bearings.],
+            [#image("../assets/industrial-turbine.svg", width: 100%) *Industrial turbine* Oil circulates through bearing systems.],
+            [#image("../assets/industrial-compressor.svg", width: 100%) *Industrial compressor* Oil lubricates bearings and selected drive elements.],
+          )
+        ],
+        caption: [Schematic examples of machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
+      )
+    ]
 
 #set enum(numbering: (..nums) => {
   let n = nums.pos()
