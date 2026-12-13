@@ -27,12 +27,12 @@
 *Control of a Francis Turbine–Generator Unit*
 
 #table(
-  columns: 3,
+  columns: (1.3fr, 3.4fr, 1.8fr),
   align: (left + top),
   stroke: 1pt,
   inset: 1em,
   [Malgapo, Mark Justin],
-  table.cell(colspan: 2)[Eulogio "Amang" Rodriguez Institute of Science and Technology],
+  [Eulogio "Amang" Rodriguez Institute of Science and Technology],
   [MEENG415/MEENG416],
   [Control Engineering],
   [Final Research Paper],
@@ -260,6 +260,8 @@ The following recommendations are made:
 - coordinate short-term governor response with longer-term reservoir scheduling and environmental/downstream water requirements.
 
 Reservoir-based hydroelectric generation is therefore a controllable renewable resource, but its sustainable and reliable operation depends on both sound control engineering and responsible water-resource management.
+
+#pagebreak()
 
 = References
 
