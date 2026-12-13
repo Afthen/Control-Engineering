@@ -57,7 +57,7 @@ The objectives of this research are to:
 
 The reservoir establishes an upstream water level. Water passes through an intake structure, trash rack, and usually a main inlet valve before entering the penstock. The penstock conveys pressurized water to the turbine spiral casing. In a Francis turbine, the stay vanes and adjustable wicket gates distribute and regulate the flow entering the runner. The runner extracts energy from the water through a combination of pressure and velocity changes. The rotating runner drives a shaft connected to a synchronous generator. Water leaves the runner through the draft tube and returns to the tailrace. The generator converts shaft power into electrical power for the plant bus and, when synchronized, the grid.
 
-A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives a normal applicable head range of approximately 25–450 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
+A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives a indicative applicable head range of 20–500 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
 
 #figure(
   block(width: 100%, inset: 9pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
@@ -260,7 +260,7 @@ Pennacchi, P., Chatterton, S., & Vania, A. (2012). Modeling of the dynamic respo
 ]
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
-United Nations Industrial Development Organization, & International Network on Small Hydro Power. (2019). *Technical guidelines for the development of small hydropower plants: Design, Part 6-1—Hydraulic machinery and turbine generator* (SHP/TG 002-6-1: 2019). UNIDO. #link("https://www.unido.org/sites/default/files/files/2021-04/Part%206-1%20Hydraulic%20Machinery%20and%20Turbine%20Generator%28%20in%20English%29.pdf")[https://www.unido.org/sites/default/files/files/2021-04/Part%206-1%20Hydraulic%20Machinery%20and%20Turbine%20Generator%28%20in%20English%29.pdf]
+United Nations Industrial Development Organization, & International Network on Small Hydro Power. (2019). *Technical guidelines for the development of small hydropower plants: Design, Part 6-1—Hydraulic machinery and turbine generator* (SHP/TG 002-6-1: 2019). UNIDO. #link("https://www.unido.org/sites/default/files/files/2019-12/P6-1_DES_002-6-1.pdf")[https://www.unido.org/sites/default/files/files/2019-12/P6-1_DES_002-6-1.pdf]
 ]
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
