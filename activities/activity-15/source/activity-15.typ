@@ -430,6 +430,8 @@ For maintenance decisions, these tests are most useful as part of a wider oil-an
 #pagebreak()
 *References*
 
+#set par(hanging-indent: 1em)
+
 ASTM International. (2024a). #link("https://doi.org/10.1520/D0092-24")[*Standard test method for flash and fire points by Cleveland open cup tester*] (ASTM Standard No. D92-24). https://doi.org/10.1520/D0092-24
 
 ASTM International. (2024b). #link("https://doi.org/10.1520/D0664-24")[*Standard test method for acid number of petroleum products by potentiometric titration*] (ASTM Standard No. D664-24). https://doi.org/10.1520/D0664-24
