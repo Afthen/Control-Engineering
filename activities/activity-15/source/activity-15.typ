@@ -223,6 +223,14 @@ This research paper examines flash point, fire point, and acidity. It explains t
 
     The test involves hot oil and an ignition source. It must be performed only by trained personnel using the approved apparatus and written laboratory procedure. Maintain ventilation, wear suitable protective equipment, remove unnecessary combustible materials, provide appropriate fire protection, avoid leaning over the cup, and allow the apparatus to cool before handling. Do not improvise the heating or ignition arrangement. Follow laboratory emergency and disposal procedures.
 
+  #figure(
+    block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
+      #align(center)[*Cleveland open-cup tester — principal parts*]
+      #image("../assets/cleveland-open-cup.svg", width: 100%)
+    ],
+    caption: [Schematic of the principal parts and test arrangement. This is an explanatory diagram, not a construction drawing or operating instruction.]
+  )
+
 + *Acidity of Lubricants*
 
   + *What is acidity in lubricating oil?*
@@ -265,7 +273,8 @@ This research paper examines flash point, fire point, and acidity. It explains t
 
     #figure(
       block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-        #align(center)[*Litmus response in aqueous samples*]
+        #align(center)[*Litmus paper and its color changes*]
+        #image("../assets/litmus-color-change.svg", width: 100%)
         #grid(
           columns: (1fr, 1fr),
           column-gutter: gutter-standard,
@@ -350,24 +359,21 @@ This research paper examines flash point, fire point, and acidity. It explains t
         #grid(
           columns: 3,
           column-gutter: gutter-standard,
-          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
-            #align(center)[#text[⚙]]
+          [#image("../assets/industrial-gearbox.svg", width: 100%)
             *Industrial gearbox*
             Oil separates gear teeth and lubricates bearings.
-          ]],
-          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
-            #align(center)[#text(weight: "bold")[T]]
-            *Turbine*
-            Circulating oil lubricates bearings and removes heat.
-          ]],
-          [#box(width: 100%, inset: inset-standard, fill: color-neutral-bg, radius: radius-standard)[
-            #align(center)[#text(weight: "bold")[C]]
-            *Compressor*
+          ],
+          [#image("../assets/industrial-turbine.svg", width: 100%)
+            *Industrial turbine*
+            Circulating oil lubricates shaft bearings and removes heat.
+          ],
+          [#image("../assets/industrial-compressor.svg", width: 100%)
+            *Industrial compressor*
             Oil lubricates bearings and, in some designs, gears or rotors.
-          ]],
+          ],
         )
       ],
-      caption: [Examples of machinery that use lubricating oil; the lubrication arrangement depends on the machine design.]
+      caption: [Examples of industrial machinery that use lubricating oil. The lubrication arrangement depends on the machine design.]
     )
 
 + *Standards and Technical References*
