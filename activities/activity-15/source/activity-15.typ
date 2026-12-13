@@ -50,7 +50,7 @@
 
 Lubricating oil forms a film between moving surfaces. This film reduces direct contact, friction, and wear. Oil can also carry heat away from components, limit corrosion, and transport contaminants to a filter or sump. Its suitability therefore depends on more than viscosity; volatility, oxidation stability, additive chemistry, and compatibility with the machine also matter (Pirro et al., 2016; Mortier et al., 2010).
 
-This worksheet covers three lubricant properties: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties provide different information and should not be treated as interchangeable measures of oil quality (ASTM International, 2024a, 2024b).
+This research paper examines three lubricant properties: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties provide different information and should not be treated as interchangeable measures of oil quality (ASTM International, 2024a, 2024b).
 
 #set enum(full: true, numbering: (..nums) => {
   let n = nums.pos()
@@ -59,15 +59,21 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
 + *Definition of Terms*
 
-  + *Lubricant.* A substance placed between surfaces in relative motion to reduce friction and wear. Depending on the application, it may also remove heat, protect against corrosion, or carry contaminants away from working surfaces.
+  + *Lubricant.* A substance introduced between surfaces in relative motion to reduce friction and wear. Depending on the application, it may also remove heat, protect against corrosion, and carry contaminants away.
 
   + *Lubricating oil.* A liquid lubricant made from base oil and, when required, performance additives. Its properties must suit the machine, load, temperature, and operating environment (Pirro et al., 2016).
 
   + *Viscosity.* A fluid's resistance to flow. In a lubricated machine, viscosity affects oil circulation and the ability to maintain a separating film between loaded surfaces (Stachowiak & Batchelor, 2013).
 
+  + *Flash point.* The lowest temperature at which vapor above a sample flashes momentarily when an ignition source is applied under a specified test method. The result depends on the method used and is not a complete measure of fire risk (ASTM International, 2024a).
+
+  + *Fire point.* The temperature at which vapor above a heated sample ignites and continues to burn for the observation period specified by the test method. It is generally observed after flash point during continued heating in an open-cup test (ASTM International, 2024a).
+
   + *Ignition temperature.* The temperature at which a substance or its vapor can ignite when an ignition source is present under specified conditions. The term is used broadly and should not be confused with a standardized flash-point result.
 
   + *Autoignition temperature.* The minimum temperature at which a substance ignites in air without an external flame or spark under a specified test method. It is distinct from flash point, which involves applying an ignition source.
+
+  + *Volatility.* The tendency of a liquid to vaporize. A volatile contaminant, such as fuel or solvent, can lower the measured flash point of used oil (ASTM International, 2024a).
 
   + *Flammability.* The ability of a material or vapor-air mixture to ignite and burn. It depends on composition and conditions such as temperature, concentration, pressure, and oxygen availability.
 
@@ -79,25 +85,19 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
   + *Alkalinity.* The capacity of a material to neutralize acid. In lubricants, reserve alkalinity is relevant to formulations such as many engine oils and is commonly assessed using a base-number test.
 
-  + *Lubrication failure.* A condition in which the lubricant film or lubrication system no longer adequately separates and protects moving surfaces. It can result from unsuitable viscosity, starvation, contamination, overheating, degradation, or component/system faults.
-
-  + *Flash point.* The lowest temperature at which vapor above a sample flashes momentarily when an ignition source is applied under a specified test method. The result depends on the method used and is not a complete measure of fire risk (ASTM International, 2024a).
-
-  + *Fire point.* The temperature at which vapor above a heated sample ignites and continues to burn for the observation period specified by the test method. It is generally observed after flash point during continued heating in an open-cup test (ASTM International, 2024a).
-
-  + *Volatility.* The tendency of a liquid to vaporize. A volatile contaminant, such as fuel or solvent, can lower the measured flash point of used oil (ASTM International, 2024a).
-
-  + *Acid number.* The quantity of potassium hydroxide, expressed in milligrams, needed to neutralize acidic constituents in one gram of oil. It is reported in mg KOH/g and is an operational test result, not the concentration of one particular acid (ASTM International, 2024b).
+  + *Acid number (AN).* The quantity of potassium hydroxide, expressed in milligrams, needed to neutralize acidic constituents in one gram of oil. It is reported in mg KOH/g and is an operational test result, not the concentration of one particular acid (ASTM International, 2024b).
 
   + *Total acid number (TAN).* A common term for the acid-number result of a lubricant. Comparing used-oil results with a new-oil baseline can help identify changes during service, but limits must be established for the particular oil and application (ASTM International, 2024b).
 
   + *Base number (BN).* A test result indicating a lubricant's ability to neutralize acid under a specified method. It is relevant to oils formulated with an alkaline reserve, such as many engine oils. It is not simply the inverse of acid number.
 
-  + *Oxidation.* A chemical reaction between oil constituents and oxygen. In service, oxidation can produce acidic compounds and deposits and can change the oil's viscosity and other properties (Mortier et al., 2010).
+  + *Oxidation of lubricating oil.* A chemical reaction between oil constituents and oxygen. In service, oxidation can produce acidic compounds and deposits and can change the oil's viscosity and other properties (Mortier et al., 2010).
+
+  + *Oil degradation.* A change in a lubricant's properties during storage or service. Oxidation, thermal stress, contamination, additive depletion, and mechanical shear are possible causes.
 
   + *Contamination.* The entry of unwanted material—such as fuel, water, coolant, dust, process fluid, or solvent—into a lubricant. The contaminant should be identified through suitable analysis rather than inferred from one test result.
 
-  + *Lubricant degradation.* A change in a lubricant's properties during storage or service. Oxidation, thermal stress, contamination, additive depletion, and mechanical shear are possible causes.
+  + *Lubrication failure.* A condition in which the lubricant film or lubrication system no longer adequately separates and protects moving surfaces. It can result from unsuitable viscosity, starvation, contamination, overheating, degradation, or component/system faults.
 
 + *Flash Point and Fire Point*
 
@@ -237,9 +237,13 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
     Oxidation during exposure to heat and oxygen can produce acidic compounds. Other possible contributors include combustion by-products, contamination, and changes in additives. A rising acid number should be investigated with oil-analysis trends and operating information rather than assigned to one cause without further evidence.
 
-  + *What are the purposes of blue and red litmus paper?*
+  + *What is the purpose of using blue litmus paper?*
 
-    Litmus paper is a qualitative indicator for acid-base behavior in aqueous samples. Blue litmus turns red in an acidic aqueous sample; red litmus turns blue in an alkaline aqueous sample. These indicators can demonstrate the color response, but direct contact with oil does not provide a dependable measurement of lubricant acidity.
+    Blue litmus is used as a qualitative indicator for acidic behavior in an aqueous sample. It turns red when exposed to an acidic aqueous solution. It does not measure acid concentration and is not a substitute for an oil acid-number test.
+
+  + *What is the purpose of using red litmus paper?*
+
+    Red litmus is used as a qualitative indicator for alkaline behavior in an aqueous sample. It turns blue when exposed to an alkaline aqueous solution. Direct contact with lubricating oil does not provide a dependable measurement of its acidity or alkalinity.
 
   + #block(breakable: false)[
     *What happens when blue litmus is exposed to an acidic substance?*
