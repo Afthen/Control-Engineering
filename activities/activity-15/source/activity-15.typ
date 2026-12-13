@@ -414,4 +414,3 @@ Pirro, D. M., Webster, M., & Daschner, E. (2016). #link("https://www.routledge.c
 
 Stachowiak, G. W., & Batchelor, A. W. (2013). #link("https://doi.org/10.1016/C2011-0-07515-4")[*Engineering tribology*] (4th ed.). Butterworth-Heinemann.
 
-*AI-use disclosure.* AI assistance was used to revise wording, organize the technical discussion, and check bibliographic metadata. The student is responsible for verifying the content, understanding the material, and following the instructor's requirements for disclosure.
