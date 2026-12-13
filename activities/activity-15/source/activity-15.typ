@@ -385,6 +385,7 @@ This research paper examines three lubricant properties: flash point, fire point
       caption: [Schematic examples of machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
     )
 
+#pagebreak()
 + *Standards and Technical References*
 
   + #block(breakable: false)[
