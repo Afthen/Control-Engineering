@@ -386,7 +386,6 @@ This research paper examines three lubricant properties: flash point, fire point
     )
 
 #pagebreak()
-#pagebreak()
 
 + *Standards and Technical References*
 
