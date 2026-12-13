@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: francis-turbine-paper-${{ github.ref }}
@@ -41,6 +41,17 @@ jobs:
 
       - name: Build and validate manuscript
         run: bash research/issue-35/build.sh
+
+      - name: Commit generated PDF and QA outputs to the candidate branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/research/issue-35-hydroelectric-governing'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f build/pdf/francis-turbine-governing.pdf build/previews/francis-turbine-governing build/text/francis-turbine-governing.txt build/text/francis-turbine-governing-fonts.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "build: commit rendered Francis turbine paper and QA outputs"
+            git push origin HEAD:research/issue-35-hydroelectric-governing
+          fi
 
       - name: Upload PDF, page previews, and QA reports
         if: always()
