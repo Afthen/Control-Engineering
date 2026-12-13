@@ -53,11 +53,11 @@ The objectives of this research are to:
 
 #section("3. System Description")
 
-## 3.1 Energy conversion and main components
+== 3.1 Energy conversion and main components
 
 The reservoir establishes an upstream water level. Water passes through an intake structure, trash rack, and usually a main inlet valve before entering the penstock. The penstock conveys pressurized water to the turbine spiral casing. In a Francis turbine, the stay vanes and adjustable wicket gates distribute and regulate the flow entering the runner. The runner extracts energy from the water through a combination of pressure and velocity changes. The rotating runner drives a shaft connected to a synchronous generator. Water leaves the runner through the draft tube and returns to the tailrace. The generator converts shaft power into electrical power for the plant bus and, when synchronized, the grid.
 
-A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives a indicative applicable head range of 20–500 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
+A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives an indicative applicable head range of 20–500 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
 
 #figure(
   block(width: 100%, inset: 9pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
@@ -87,7 +87,7 @@ $P_e = rho g Q H_n eta_t eta_g,$
 
 where $eta_t$ and $eta_g$ are turbine and generator efficiencies. These expressions are steady-state energy relationships; they do not by themselves describe transient governor behavior. During a disturbance, flow and head cannot change instantaneously because the water column has inertia and the conduit has hydraulic compliance. Detailed Francis-turbine models may also include penstock elasticity, water compressibility, surge-tank dynamics, and distributor-actuator position control (Pennacchi et al., 2012).
 
-## 3.2 Turbine-governing equipment
+== 3.2 Turbine-governing equipment
 
 A modern electro-hydraulic governor typically contains a speed or frequency measurement channel, a controller, a hydraulic power unit, a pilot or proportional valve, a servomotor, and mechanical linkages to the wicket gates. The controller compares a reference with the measured variable and calculates a gate-position command. The hydraulic servo supplies the force needed to move the guide-vane mechanism against hydraulic loading. Gate-position feedback may be used in an inner actuator loop, while speed/frequency or power feedback closes the outer governing loop. UNIDO/INSHP (2019) describes microcomputer-based governor control with parallel PID structure and auxiliary functions such as frequency tracking for synchronization, fault detection, manual/automatic transfer, and partial fault tolerance.
 
@@ -95,19 +95,19 @@ The guide vanes are not simply an on/off valve. Their opening is constrained by 
 
 #section("4. Control Engineering Principles")
 
-## 4.1 Open-loop and closed-loop control
+== 4.1 Open-loop and closed-loop control
 
 In open-loop operation, a gate command is issued without correcting it from the measured speed, frequency, or power response. For example, an operator could command a predetermined wicket-gate opening based on an expected load. This may be adequate for a limited manual procedure or a steady operating point, but it cannot automatically reject an unexpected load change, head variation, or modeling error. The resulting speed and power depend on the actual hydraulic and electrical conditions.
 
 In closed-loop governing, the controller continuously compares the measured output with a reference. The error drives the controller and hydraulic actuator, which changes gate opening and turbine torque. The resulting speed, frequency, or power is measured again. This feedback compensates for disturbances and variations in the plant, provided that sensors, actuator authority, tuning, and operating limits are adequate.
 
-## 4.2 Feedback architecture and operating modes
+== 4.2 Feedback architecture and operating modes
 
 For an islanded unit, the controlled variable is generator speed (and therefore frequency). A load increase initially raises electrical torque above turbine torque, causing the rotor to decelerate. The governor detects the speed decrease and opens the wicket gates, increasing water flow and turbine torque. The generator accelerates toward the reference speed. A load decrease produces the opposite response. In this mode, the governor's speed-control loop directly regulates the unit frequency.
 
 For a grid-connected synchronous unit, the electrical network fixes the steady synchronous speed according to grid frequency and machine pole count. A local governor does not independently set the grid frequency. Instead, primary frequency response uses droop: a fall in measured grid frequency causes the governor to increase the unit's mechanical-power command, subject to available headroom and water constraints. A rise in frequency causes the unit to reduce mechanical power. Secondary control, such as automatic generation control or a plant-level power controller, can adjust the reference to restore scheduled output or help return system frequency toward nominal. The excitation system, not the turbine governor, primarily regulates generator terminal voltage and reactive power (Koritarov et al., 2013). Recent hydroelectric microgrid research also treats hydro units as controllable sources that compensate for load and photovoltaic-output disturbances, illustrating the role of hydro generation in frequency support (Wang et al., 2024).
 
-## 4.3 Simplified transfer-function model
+== 4.3 Simplified transfer-function model
 
 A transfer function relates the Laplace transform of an output deviation to an input deviation under zero initial conditions. For control design, hydro-turbine models are commonly linearized around a steady operating point. Their parameters therefore describe small deviations near that operating condition; they should not be treated as globally valid nonlinear equations. Koritarov et al. (2013) emphasize that linear hydro models are suitable for small-signal studies and that water-column time constants vary with loading. A new operating point may require updated model parameters.
 
@@ -167,7 +167,7 @@ A practical hydro governor may include droop compensation, derivative filtering,
 
 For an islanded unit, the conceptual loop is formed by the controller, actuator, turbine, and generator, with speed feedback and electrical load as a disturbance. For a grid-connected unit, the same turbine and actuator dynamics remain, but the primary-control input includes frequency deviation through permanent droop, while the grid and other generators determine the system frequency response. A plant-level power reference may be added as a separate input.
 
-## 4.4 Block-diagram representation
+== 4.4 Block-diagram representation
 
 The two operating modes require different outer-loop interpretations. The diagrams below separate the islanded generator-speed loop from grid-connected droop response rather than treating them as one interchangeable feedback system.
 
@@ -207,7 +207,7 @@ The two operating modes require different outer-loop interpretations. The diagra
   caption: [Simplified grid-connected governor droop response. The network, not an individual unit, determines system frequency.]
 )
 
-## 4.5 Stability and transient response
+== 4.5 Stability and transient response
 
 A stable governing system produces bounded responses that settle after a bounded disturbance. In practical terms, a load change should not cause sustained speed or frequency oscillations, excessive gate hunting, or repeated pressure surges. The response should be fast enough to support the electrical system but not so aggressive that waterway transients, mechanical stress, or turbine operating limits are violated.
 
@@ -217,17 +217,17 @@ The water-column transfer function contains a non-minimum-phase zero, while the 
 
 #section("5. Practical Application")
 
-## 5.1 Performance and efficiency
+== 5.1 Performance and efficiency
 
 The governor allows the unit to follow dispatch commands and respond to load or grid-frequency changes by adjusting the guide-vane opening. In an islanded system, this supports frequency regulation. In a grid-connected system, droop response contributes to primary frequency control, while slower supervisory control can schedule active power. Proper control keeps the turbine near an efficient operating region while respecting head, flow, and power limits. It does not guarantee operation at peak efficiency under every condition: the best operating point shifts with net head, discharge, tailwater level, and turbine characteristics.
 
-## 5.2 Reliability and protection
+== 5.2 Reliability and protection
 
 The governor improves reliability by coordinating sensor feedback, actuator movement, gate limits, and fault handling. Reliability also depends on the mechanical condition of the hydraulic power unit, servomotor seals, linkages, guide-vane bearings, speed sensors, position transducers, and control electronics. Periodic testing should verify sensor calibration, actuator response, gate travel, rate limits, emergency shutdown logic, and the integrity of feedback signals. The control system should provide a defined safe response to loss of sensor signal, low hydraulic pressure, controller fault, or abnormal vibration.
 
 Gate movement must be coordinated with waterway pressure constraints. Rapid closure can create water hammer and high pressure, while excessively slow closure may allow overspeed after load rejection. The governing design therefore balances generator overspeed protection, pressure-transient limits, and mechanical loading. UNIDO/INSHP (2019) includes requirements for governor operating capacity and auxiliary functions, while modern dynamic models represent gate position and velocity limits explicitly. IEEE Std 1207-2011 likewise addresses the application of hydroelectric turbine governing systems and their influence on unit and power-system dynamic performance (Institute of Electrical and Electronics Engineers [IEEE], 2011).
 
-## 5.3 Operational constraints of reservoir hydropower
+== 5.3 Operational constraints of reservoir hydropower
 
 Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope; it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
 
