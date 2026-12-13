@@ -1,37 +1,30 @@
-// Document-wide typography and spacing follow the completed Experiment 10 reference.
 #set page(paper: "a4", margin: 2cm)
-#set text(font: "Roboto", size: 12pt, lang: "en")
-#set par(justify: true, spacing: 0.65em)
+#set text(font: "Roboto", stretch: 50%, size: 12pt, lang: "en")
+#set par(justify: true, leading: 0.55em, spacing: 0.75em)
 #set heading(numbering: none, outlined: true)
-#show heading: set text(size: 12pt, weight: "bold")
+#show heading: set text(weight: "bold")
+#show heading: set block(above: 1em, below: 0.5em)
 #set list(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
 #set enum(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
 #set figure(gap: 0.5em)
 
 #let node(title, detail) = block(
   width: 100%,
-  above: 0.2em,
-  below: 0.2em,
   inset: 8pt,
   radius: 4pt,
   stroke: 0.8pt + rgb("#526579"),
   fill: rgb("#f3f6f8"),
 )[
   #align(center)[*#title*]
-  #align(center)[#text(size: 9.5pt)[#detail]]
+  #align(center)[#detail]
 ]
 
-#align(center)[
-  *APPLICATION OF CONTROL ENGINEERING PRINCIPLES*
-  
-  *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
-  
-  *Control of a Francis Turbine–Generator Unit*
-  
-  MEENG415/MEENG416 — Control Engineering
-  
-  Final Research Paper
-]
+#set align(center)
+*M.E. Research Paper*
+
+*APPLICATION OF CONTROL ENGINEERING PRINCIPLES* #linebreak() *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
+
+*Control of a Francis Turbine–Generator Unit*
 
 #table(
   columns: 3,
@@ -39,11 +32,11 @@
   stroke: 1pt,
   inset: 1em,
   [Malgapo, Mark Justin],
-  [Eulogio "Amang" Rodriguez Institute of Science and Technology],
-  [BSME 4A],
+  table.cell(colspan: 2)[Eulogio "Amang" Rodriguez Institute of Science and Technology],
+  [MEENG415/MEENG416],
   [Control Engineering],
   [Final Research Paper],
-  [December 11, 2026],
+  [December 13, 2026],
 )
 
 #set align(left)
@@ -80,7 +73,7 @@ A Francis turbine is a reaction turbine and is commonly selected for medium-head
 #figure(
   block(width: 100%, inset: 9pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
     #align(center)[*Simplified energy-conversion path*]
-    #node("Reservoir", "Stored water at elevation; finite energy inventory")
+        #node("Reservoir", "Stored water at elevation; finite energy inventory")
     #align(center)[↓]
     #node("Intake and penstock", "Water conveyance; head losses and water-column inertia")
     #align(center)[↓]
@@ -89,7 +82,7 @@ A Francis turbine is a reaction turbine and is commonly selected for medium-head
     #node("Shaft and synchronous generator", "Mechanical power converted to electrical power")
     #align(center)[↓]
     #node("Switchyard and grid / local load", "Electrical output delivered subject to synchronization and dispatch")
-    #align(center)[#text(size: 9pt, style: "italic")[Water exits through the draft tube to the tailrace; this return path is omitted from the energy-conversion chain.]]
+    #align(center)[#text(style: "italic")[Water exits through the draft tube to the tailrace; this return path is omitted from the energy-conversion chain.]]
   ],
   caption: [Functional path of a conventional reservoir-based Francis hydroelectric unit.]
 )
@@ -202,7 +195,7 @@ The two operating modes require different outer-loop interpretations. The diagra
     #node("Synchronous generator", "G_g(s); ΔP_m − ΔP_e drives rotor acceleration")
     #align(center)[↓]
     #node("Measured rotor speed / frequency", "↶ Negative speed feedback: measured Δω returns to the summing junction")
-    #align(center)[#text(size: 9pt, style: "italic")[Electrical load change ΔP_e enters at the generator power-balance summing point.]]
+    #align(center)[#text(style: "italic")[Electrical load change ΔP_e enters at the generator power-balance summing point.]]
   ],
   caption: [Simplified islanded speed-control loop. The generator swing dynamics are part of the controlled plant.]
 )
@@ -219,7 +212,7 @@ The two operating modes require different outer-loop interpretations. The diagra
     #node("Mechanical-power response", "ΔP_m changes the unit's active-power contribution")
     #align(center)[↓]
     #node("Synchronous generator and interconnected grid", "Grid/network dynamics determine the frequency response")
-    #align(center)[↺ #text(size: 9pt, style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
+    #align(center)[↺ #text(style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
   ],
   caption: [Simplified grid-connected governor droop response. The network, not an individual unit, determines system frequency.]
 )
@@ -248,6 +241,8 @@ Gate movement must be coordinated with waterway pressure constraints. Rapid clos
 
 Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope; it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
 
+#pagebreak()
+
 = 6. Conclusion and Recommendations
 
 The Francis turbine-governor system is a clear mechanical-engineering application of feedback control. The reservoir and waterway supply hydraulic energy; the wicket gates regulate flow to the runner; the runner and shaft transmit torque to the synchronous generator; and the electro-hydraulic governor adjusts gate position using measured speed, frequency, or power-related feedback. The plant's response is shaped by fluid inertia, turbine characteristics, actuator lag, generator inertia, and electrical loading.
@@ -268,8 +263,7 @@ Reservoir-based hydroelectric generation is therefore a controllable renewable r
 
 = References
 
-#set par(spacing: 0.3em)
-
+#set par(spacing: 0.3em, leading: 0.4em)
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Koritarov, V., Guzowski, L., Feltes, J., Kazachkov, Y., Lam, B., Grande-Moran, C., Thomann, G., Eng, L., Trouille, B., & Donalek, P. (2013). *Review of existing hydroelectric turbine-governor simulation models* (ANL/DIS-13/05). Argonne National Laboratory. #link("https://www.osti.gov/biblio/1098022")[https://www.osti.gov/biblio/1098022]
 ]
