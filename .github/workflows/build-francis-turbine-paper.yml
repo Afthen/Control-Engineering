@@ -33,6 +33,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install --yes fonts-roboto-unhinted poppler-utils
+          sudo rm -f /usr/share/fonts/truetype/roboto/unhinted/RobotoCondensed-*.ttf
+          sudo fc-cache --force
 
       - name: Set up Typst
         uses: typst-community/setup-typst@v4
