@@ -162,9 +162,11 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
     A sample is heated in an open cup under controlled conditions. As its temperature rises, vapor forms above the liquid. A test flame is applied at prescribed intervals. The temperature at the first distinct flash is recorded as flash point. Heating continues until the vapor sustains combustion for the required period, which identifies the fire point (ASTM International, 2024a).
 
-  + *How does the method determine flash point and fire point?*
+  + #block(breakable: false)[
+    *How does the method determine flash point and fire point?*
 
     The sample temperature is monitored while the test flame is applied as prescribed. The temperature at the first momentary flash is the flash point. With further heating, the temperature at which burning continues for the required observation period is the fire point. The exact procedure and reporting requirements depend on the selected test method.
+  ]
 
   + *Why is a thermometer necessary?*
 
@@ -192,9 +194,11 @@ This worksheet covers three lubricant properties: flash point, fire point, and a
 
     Litmus paper is a qualitative indicator for acid-base behavior in aqueous samples. Blue litmus turns red in an acidic aqueous sample; red litmus turns blue in an alkaline aqueous sample. These indicators can demonstrate the color response, but direct contact with oil does not provide a dependable measurement of lubricant acidity.
 
-  + *What happens when blue litmus is exposed to an acidic substance?*
+  + #block(breakable: false)[
+    *What happens when blue litmus is exposed to an acidic substance?*
 
     In an aqueous test, blue litmus changes to red. The change indicates acidic behavior but does not measure the amount of acid present.
+  ]
 
   + *What happens when red litmus is exposed to an alkaline substance?*
 
