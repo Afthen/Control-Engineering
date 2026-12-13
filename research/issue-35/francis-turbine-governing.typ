@@ -133,7 +133,7 @@ This lumped model is not sufficient for every waterway. The pressure-wave travel
 
 For the rotating unit, a per-unit swing equation is
 
-$2 H d(Delta omega)/dt = Delta P_m - Delta P_e - D Delta omega,$
+$2 H (d Delta omega)/(d t) = Delta P_m - Delta P_e - D Delta omega,$
 
 or, in the Laplace domain,
 
