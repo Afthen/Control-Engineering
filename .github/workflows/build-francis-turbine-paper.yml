@@ -42,7 +42,7 @@ jobs:
         run: bash research/issue-35/build.sh
 
       - name: Commit generated PDF and QA outputs to the candidate branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/research/issue-35-hydroelectric-governing'
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
