@@ -214,7 +214,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   #figure(
     block(width: 100%, stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-      image("../assets/open-cup-apparatus.svg", width: 100%)
+      #image("../assets/open-cup-apparatus.svg", width: 100%)
     ],
     caption: [Open-cup flash- and fire-point test apparatus.]
   )
@@ -319,7 +319,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
     #figure(
       block(width: 100%, stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
-        image("../assets/litmus-paper.svg", width: 100%)
+        #image("../assets/litmus-paper.svg", width: 100%)
       ],
       caption: [Color response of blue and red litmus paper in aqueous samples.]
     )
