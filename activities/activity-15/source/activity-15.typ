@@ -374,11 +374,9 @@ This research paper examines three lubricant properties: flash point, fire point
 
     Regular sampling establishes a baseline and helps reveal changes before they become obvious during machine operation. Results can guide further investigation of contamination, viscosity change, oxidation, additive condition, or wear debris. They are most useful when samples are collected consistently and interpreted with operating history and equipment limits.
 
-    #block(breakable: false)[
-      *Examples of machinery that use lubricating oil*
-
+    #align(center)[
       #figure(
-        block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
+        block(width: 85%, stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
           #grid(
             columns: 3,
             column-gutter: gutter-standard,
@@ -387,7 +385,7 @@ This research paper examines three lubricant properties: flash point, fire point
             [#image("../assets/industrial-compressor.svg", width: 100%) *Industrial compressor* Oil lubricates bearings and selected drive elements.],
           )
         ],
-        caption: [Schematic examples of machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
+        caption: [Examples of industrial machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
       )
     ]
 
