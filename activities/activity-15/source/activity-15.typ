@@ -397,19 +397,15 @@ This research paper examines three lubricant properties: flash point, fire point
     ]
   ]
 
-  + #block(breakable: false)[
-    *ASTM D664-24 — Standard Test Method for Acid Number of Petroleum Products by Potentiometric Titration*
+  + *ASTM D664-24 — Standard Test Method for Acid Number of Petroleum Products by Potentiometric Titration*
 
     ASTM D664-24 determines acidic constituents in petroleum products and lubricants by potentiometric titration. For lubricants soluble or nearly soluble in the specified solvent mixture, the method reports acid number as milligrams of potassium hydroxide required to neutralize the acidic constituents in one gram of sample (ASTM International, 2024b).
 
     The result can be used in quality control and to monitor relative changes in oil during service. ASTM states that acid number is not an absolute property for predicting oil performance. Because acidic compounds differ in their corrosive behavior, the result cannot be used by itself to predict corrosiveness toward metals. Any oil-condemnation limits must be established empirically for the product and application (ASTM International, 2024b).
-  ]
 
-  + #block(breakable: false)[
-    *How do these standards contribute to lubricant evaluation?*
+  + *How do these standards contribute to lubricant evaluation?*
 
     ASTM D92 provides a controlled method for measuring flash and fire points. ASTM D664 provides a method for measuring acid number. The results describe different properties and should be interpreted alongside other tests, such as viscosity, water content, contamination, oxidation, and wear-debris analysis. Neither standard replaces equipment-specific limits or the manufacturer's lubricant requirements.
-  ]
 
 #pagebreak()
 *Conclusion*
