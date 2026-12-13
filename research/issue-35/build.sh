@@ -46,8 +46,8 @@ for section in Introduction Objectives 'System Description' 'Control Engineering
   }
 done
 
-grep -Fq '10.1016/j.ymssp.2011.05.012' "$TEXT"
-grep -Fq '10.3389/fenrg.2024.1464722' "$TEXT"
+tr -d '[:space:]' < "$TEXT" | grep -Fq '10.1016/j.ymssp.2011.05.012'
+tr -d '[:space:]' < "$TEXT" | grep -Fq '10.3389/fenrg.2024.1464722'
 
 rm -f "$PREVIEWS"/page-*.png
 pdftoppm -png -r 120 "$PDF" "$PREVIEWS/page"
