@@ -221,8 +221,6 @@ This research paper examines three lubricant properties: flash point, fire point
 
   *Open-Cup Testing Method*
 
-  The following questions explain the method conceptually. They do not represent a record of a test performed for this paper.
-
   #enum(start: 1, numbering: "1.", full: false)[
     #block(breakable: false)[
       *What is the operating principle of an open-cup tester?*
