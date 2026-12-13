@@ -1,0 +1,38 @@
+# Francis turbine governing research paper
+
+This directory contains the source and reproducible build procedure for the individual Control Engineering research paper required by [assignment issue #35](https://github.com/Afthen/Control-Engineering/issues/35).
+
+## Scope
+
+The paper studies the electro-hydraulic turbine-governing system of a conventional reservoir-based hydroelectric generating unit with a Francis reaction turbine and synchronous generator. It emphasizes the mechanical plant (waterway, water inertia, wicket gates, hydraulic servomotor, turbine runner, shaft, and generator) and the control-engineering concepts required by the assignment.
+
+The mathematical model is a simplified, local linearization. It is not a plant-specific governor design or a substitute for a validated nonlinear model. Islanded speed regulation and grid-connected droop response are presented as distinct operating modes.
+
+## Source and outputs
+
+- Source: `francis-turbine-governing.typ`
+- Build script: `build.sh`
+- PDF output: `build/pdf/francis-turbine-governing.pdf`
+- Page previews: `build/previews/francis-turbine-governing/`
+- Extracted text: `build/text/francis-turbine-governing.txt`
+- Embedded-font report: `build/text/francis-turbine-governing-fonts.txt`
+
+## Reproducible build
+
+The build requires Typst, Poppler utilities (`pdfinfo`, `pdftoppm`, `pdftotext`, and `pdffonts`), and the Roboto font family.
+
+From the repository root:
+
+```bash
+bash research/issue-35/build.sh
+```
+
+The script compiles the Typst source, verifies that the PDF contains Roboto and not Roboto Condensed, checks the required assignment sections and key DOI strings in extracted text, renders every PDF page to PNG, and checks that the preview count matches the PDF page count.
+
+## Technical model boundaries
+
+- The governor actuator is represented by a first-order approximation.
+- The classical rigid-water-column turbine transfer function is evaluated around a stated operating point.
+- The generator swing equation is used for the islanded frequency-response loop.
+- Grid-connected primary response is represented through permanent droop; system-frequency dynamics require an appropriate network equivalent.
+- Gate position/rate limits, hydraulic transients, long-penstock wave travel, and reservoir water availability remain operating constraints.
