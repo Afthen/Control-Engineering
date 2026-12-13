@@ -40,6 +40,8 @@ This paper examines the turbine-governing system of a conventional reservoir-bas
 
 The control objective depends on the electrical operating regime. When a unit operates as an isolated generator, its governor regulates rotational speed and therefore electrical frequency. When synchronized to a strong interconnected grid, the grid largely constrains synchronous speed; the governor instead changes mechanical power in response to frequency deviation and power reference commands. The two operating modes are related, but they must not be described as identical control problems (Koritarov et al., 2013).
 
+#pagebreak()
+
 #section("2. Objectives")
 
 The objectives of this research are to:
@@ -251,6 +253,8 @@ Reservoir-based hydroelectric generation is therefore a controllable renewable r
 
 #section("References")
 
+#text(size: 10pt)[
+#set par(spacing: 0.3em, leading: 0.4em)
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Koritarov, V., Guzowski, L., Feltes, J., Kazachkov, Y., Lam, B., Grande-Moran, C., Thomann, G., Eng, L., Trouille, B., & Donalek, P. (2013). *Review of existing hydroelectric turbine-governor simulation models* (ANL/DIS-13/05). Argonne National Laboratory. #link("https://www.osti.gov/biblio/1098022")[https://www.osti.gov/biblio/1098022]
 ]
@@ -269,4 +273,5 @@ Institute of Electrical and Electronics Engineers. (2011). *IEEE guide for the a
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Wang, E., Yuan, L., Zeng, F., Liu, X., Liu, J., Sun, L., & Zhuang, M. (2024). Load frequency optimal control of the hydropower-photovoltaic hybrid microgrid system based on the off-policy integral reinforcement learning algorithm. *Frontiers in Energy Research, 12*, 1464722. #link("https://doi.org/10.3389/fenrg.2024.1464722")[https://doi.org/10.3389/fenrg.2024.1464722]
+]
 ]
