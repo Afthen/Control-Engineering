@@ -12,7 +12,6 @@ on:
       - main
     paths:
       - "research/issue-35/**"
-      - "build/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
   workflow_dispatch:
 
