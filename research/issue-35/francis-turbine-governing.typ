@@ -27,12 +27,12 @@
 *Control of a Francis Turbine–Generator Unit*
 
 #table(
-  columns: (1fr, 2fr, 1fr),
+  columns: 3,
   align: (left + top),
   stroke: 1pt,
   inset: 1em,
   [Malgapo, Mark Justin],
-  [Eulogio "Amang" Rodriguez Institute of Science and Technology],
+  table.cell(colspan: 2)[Eulogio "Amang" Rodriguez Institute of Science and Technology],
   [MEENG415/MEENG416],
   [Control Engineering],
   [Final Research Paper],
@@ -240,6 +240,8 @@ Gate movement must be coordinated with waterway pressure constraints. Rapid clos
 == 5.3 Operational constraints of reservoir hydropower
 
 Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope; it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
+
+#pagebreak()
 
 = 6. Conclusion and Recommendations
 
