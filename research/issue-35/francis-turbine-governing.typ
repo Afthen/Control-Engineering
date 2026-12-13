@@ -153,7 +153,7 @@ $L(s) = G_c(s) G_y(s) G_t(s) G_g(s).$
 
 The reference-to-speed closed-loop transfer function is
 
-$T_(omega r)(s) = (Delta Omega(s))/(Delta Omega_ref(s)) = L(s)/(1 + L(s)),$
+$T_(omega r)(s) = (Delta Omega(s))/(Delta Omega_r(s)) = L(s)/(1 + L(s)),$
 
 while the transfer function from an electrical-power disturbance to speed is
 
