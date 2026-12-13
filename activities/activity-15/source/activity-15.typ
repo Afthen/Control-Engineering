@@ -410,13 +410,12 @@ For maintenance decisions, these tests are most useful as part of a wider oil-an
 #pagebreak()
 *References*
 
-ASTM International. (2024a). #link("https://doi.org/10.1520/D0092-24")[*Standard test method for flash and fire points by Cleveland open cup tester*] (ASTM Standard No. D92-24). #link("https://store.astm.org/standards/d92")[ASTM publisher page]. <ref-astm-d92>
+ASTM International. (2024a). #link("https://doi.org/10.1520/D0092-24")[*Standard test method for flash and fire points by Cleveland open cup tester*] (ASTM Standard No. D92-24). https://doi.org/10.1520/D0092-24
 
-ASTM International. (2024b). #link("https://doi.org/10.1520/D0664-24")[*Standard test method for acid number of petroleum products by potentiometric titration*] (ASTM Standard No. D664-24). #link("https://store.astm.org/standards/d664")[ASTM publisher page]. <ref-astm-d664>
+ASTM International. (2024b). #link("https://doi.org/10.1520/D0664-24")[*Standard test method for acid number of petroleum products by potentiometric titration*] (ASTM Standard No. D664-24). https://doi.org/10.1520/D0664-24
 
-Mortier, R. M., Fox, M. F., & Orszulik, S. T. (Eds.). (2010). #link("https://doi.org/10.1007/978-1-4020-8662-5")[*Chemistry and technology of lubricants*] (3rd ed.). Springer.
+Mortier, R. M., Fox, M. F., & Orszulik, S. T. (Eds.). (2010). #link("https://doi.org/10.1007/978-1-4020-8662-5")[*Chemistry and technology of lubricants*] (3rd ed.). Springer. https://doi.org/10.1007/978-1-4020-8662-5
 
-Pirro, D. M., Webster, M., & Daschner, E. (2016). #link("https://www.routledge.com/Lubrication-Fundamentals-Third-Edition-Revised-and-Expanded/Pirro-Webster-Daschner/p/book/9781498752909")[*Lubrication fundamentals*] (3rd ed., revised and expanded). CRC Press.
+Pirro, D. M., Webster, M., & Daschner, E. (2016). #link("https://www.routledge.com/Lubrication-Fundamentals-Third-Edition-Revised-and-Expanded/Pirro-Webster-Daschner/p/book/9781498752909")[*Lubrication fundamentals*] (3rd ed., revised and expanded). CRC Press. https://www.routledge.com/Lubrication-Fundamentals-Third-Edition-Revised-and-Expanded/Pirro-Webster-Daschner/p/book/9781498752909
 
-Stachowiak, G. W., & Batchelor, A. W. (2013). #link("https://doi.org/10.1016/C2011-0-07515-4")[*Engineering tribology*] (4th ed.). Butterworth-Heinemann.
-
+Stachowiak, G. W., & Batchelor, A. W. (2013). #link("https://doi.org/10.1016/C2011-0-07515-4")[*Engineering tribology*] (4th ed.). Butterworth-Heinemann. https://doi.org/10.1016/C2011-0-07515-4
