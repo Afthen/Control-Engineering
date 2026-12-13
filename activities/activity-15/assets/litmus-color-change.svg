@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330">
+<rect width="900" height="330" fill="#fff"/>
+<g font-family="Arial,sans-serif" fill="#27364a" font-size="28" font-weight="600" text-anchor="middle">
+<text x="225" y="45">Acidic aqueous sample</text><text x="675" y="45">Alkaline aqueous sample</text>
+<text x="225" y="95">Blue litmus</text><text x="675" y="95">Red litmus</text>
+<text x="225" y="285">Turns red</text><text x="675" y="285">Turns blue</text>
+</g>
+<g stroke="#27364a" stroke-width="4"><rect x="160" y="115" width="130" height="125" rx="10" fill="#3478c8"/><rect x="610" y="115" width="130" height="125" rx="10" fill="#c84a4a"/></g>
+<g stroke="#27364a" stroke-width="4"><path d="M225 245 V265 M675 245 V265"/></g>
+<g fill="none" stroke="#27364a" stroke-width="3"><path d="M190 258 L225 275 L260 258 M640 258 L675 275 L710 258"/></g>
+<g fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle"><text x="225" y="185">BLUE</text><text x="675" y="185">RED</text></g>
+</svg>
