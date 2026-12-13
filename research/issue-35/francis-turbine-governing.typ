@@ -171,7 +171,7 @@ where $K_p$ and $K_i$ are the proportional and integral gains. This is not a cla
 
 For the islanded speed-control case, assume negative unity feedback and define the forward-path loop gain as
 
-$L(s) = G_c(s) G_y(s) G_t(s) G_g(s).$
+#align(center)[$L(s) = G_c(s) G_y(s) G_t(s) G_g(s).$]
 
 The reference-to-speed closed-loop transfer function is
 
