@@ -122,9 +122,11 @@ This research paper examines three lubricant properties: flash point, fire point
       [Normally observed first during gradual heating.], [Normally observed at a higher temperature during continued heating.],
     )
 
-  + *Why is the fire point generally higher than the flash point?*
+  + #block(breakable: false)[
+    *Why is the fire point generally higher than the flash point?*
 
     At flash point, the vapor-air mixture can ignite, but the rate of vapor production may not be enough to keep the flame supplied with fuel. Further heating increases vapor generation. At fire point, the vapor supply is sufficient to sustain burning for the required period.
+  ]
 
   + *Why are flash point and fire point important properties of lubricating oil?*
 
@@ -271,9 +273,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
     Oxidation during exposure to heat and oxygen can produce acidic compounds. Other possible contributors include combustion by-products, contamination, and changes in additives. A rising acid number should be investigated with oil-analysis trends and operating information rather than assigned to one cause without further evidence.
 
-  + *What is the purpose of using blue litmus paper?*
+  + #block(breakable: false)[
+    *What is the purpose of using blue litmus paper?*
 
     Blue litmus is used as a qualitative indicator for acidic behavior in an aqueous sample. It turns red when exposed to an acidic aqueous solution. It does not measure acid concentration and is not a substitute for an oil acid-number test.
+  ]
 
   + *What is the purpose of using red litmus paper?*
 
@@ -344,9 +348,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
     Fuel dilution is one possible explanation because gasoline and diesel fuel are more volatile than engine oil. A cleaning solvent or another volatile contaminant may also lower the result. The test should be repeated on a representative sample and followed by an appropriate contamination analysis; the flash-point change alone does not identify the contaminant (ASTM International, 2024a).
 
-  + *Why consider flash point and fire point when selecting oil for a high-temperature machine?*
+  + #block(breakable: false)[
+    *Why consider flash point and fire point when selecting oil for a high-temperature machine?*
 
     These values provide information about vapor ignition and sustained combustion under defined test conditions. They are relevant to selection and safety screening, but they do not replace checks of viscosity at operating temperature, oxidation stability, volatility, additive performance, material compatibility, and the machine manufacturer's requirements.
+  ]
 
   + *A lubricant turns blue litmus paper red. What does this indicate?*
 
