@@ -25,7 +25,7 @@
 #align(center)[
   #text(size: 15pt, weight: "bold")[APPLICATION OF CONTROL ENGINEERING PRINCIPLES IN RESERVOIR-BASED HYDROELECTRIC GENERATION]
   #v(0.4em)
-  #text(size: 13pt, weight: "bold")[Turbine Governing of a Francis Turbine–Generator Unit]
+  #text(size: 13pt, weight: "bold")[Control of a Francis Turbine–Generator Unit]
   #v(0.7em)
   MEENG415/MEENG416 — Control Engineering
   #v(0.2em)
@@ -57,7 +57,7 @@ The objectives of this research are to:
 
 The reservoir establishes an upstream water level. Water passes through an intake structure, trash rack, and usually a main inlet valve before entering the penstock. The penstock conveys pressurized water to the turbine spiral casing. In a Francis turbine, the stay vanes and adjustable wicket gates distribute and regulate the flow entering the runner. The runner extracts energy from the water through a combination of pressure and velocity changes. The rotating runner drives a shaft connected to a synchronous generator. Water leaves the runner through the draft tube and returns to the tailrace. The generator converts shaft power into electrical power for the plant bus and, when synchronized, the grid.
 
-A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives a normal applicable head range of approximately 20–500 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
+A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives a normal applicable head range of approximately 25–450 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
 
 #figure(
   block(width: 100%, inset: 9pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
