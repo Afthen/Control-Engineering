@@ -9,7 +9,7 @@ Typst source files, reference material, and reproducible builds for the Control 
 - [Open the complete PDF](build/pdf/experiment-10.pdf)
 - [Browse all page previews](build/previews/experiment-10/)
 
-[![Experiment 10 — first-page preview](build/previews/experiment-10/page-1.png)](build/pdf/experiment-10.pdf)
+[![Experiment 10 — first-page preview](build/previews/experiment-10/page-01.png)](build/pdf/experiment-10.pdf)
 
 The preview above opens the complete PDF when clicked. The PDF and page images are generated from the Typst source by GitHub Actions and are committed under `build/` so they can be viewed directly in the repository.
 
