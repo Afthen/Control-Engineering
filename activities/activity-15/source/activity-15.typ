@@ -162,12 +162,12 @@ This research paper examines three lubricant properties: flash point, fire point
           column-gutter: gutter-standard,
           [#box(width: 100%, fill: color-flash-bg, inset: inset-standard, radius: radius-standard)[
             *FLASH POINT*
-            #align(center)[#text(weight: "bold", fill: color-flash-text)[Brief flash]]
+            #align(center)[[*Brief flash*]]
             Vapor ignites momentarily; burning does not continue.
           ]],
           [#box(width: 100%, fill: color-fire-bg, inset: inset-standard, radius: radius-standard)[
             *FIRE POINT*
-            #align(center)[#text(weight: "bold", fill: color-fire-text)[Sustained flame]]
+            #align(center)[[*Sustained flame*]]
             Vapor generation supports continued burning.
           ]],
         )
