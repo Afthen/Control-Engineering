@@ -207,13 +207,13 @@ The two operating modes require different outer-loop interpretations. The diagra
     #node("Synchronous generator", "G_g(s); ΔP_m − ΔP_e drives rotor acceleration")
     #align(center)[↓]
     #node("Measured rotor speed / frequency", "↶ Negative speed feedback: measured Δω returns to the summing junction")
-    #align(center)[#text(size: 9pt, style: "italic")[Electrical load change ΔP_e enters at the generator power-balance summing point.]]
+    #align(center)[#text(style: "italic")[Electrical load change ΔP_e enters at the generator power-balance summing point.]]
   ],
   caption: [Simplified islanded speed-control loop. The generator swing dynamics are part of the controlled plant.]
 )
 
 #figure(
-  block(width: 100%, inset: 8pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
+  block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Grid-connected operation — primary frequency response*]
     #node("Power reference and droop summing junction", "Governor command includes −Δω_grid / R")
     #align(center)[↓]
@@ -224,7 +224,7 @@ The two operating modes require different outer-loop interpretations. The diagra
     #node("Mechanical-power response", "ΔP_m changes the unit's active-power contribution")
     #align(center)[↓]
     #node("Synchronous generator and interconnected grid", "Grid/network dynamics determine the frequency response")
-    #align(center)[↺ #text(size: 9pt, style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
+    #align(center)[↺ #text(style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
   ],
   caption: [Simplified grid-connected governor droop response. The network, not an individual unit, determines system frequency.]
 )
