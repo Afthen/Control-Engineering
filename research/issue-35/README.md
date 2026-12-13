@@ -36,3 +36,7 @@ The script compiles the Typst source, verifies that the PDF contains Roboto and 
 - The generator swing equation is used for the islanded frequency-response loop.
 - Grid-connected primary response is represented through permanent droop; system-frequency dynamics require an appropriate network equivalent.
 - Gate position/rate limits, hydraulic transients, long-penstock wave travel, and reservoir water availability remain operating constraints.
+
+## GitHub Actions build
+
+The dedicated workflow at `.github/workflows/build-francis-turbine-paper.yml` builds this paper on pushes to the candidate branch and on pull requests targeting `main`. It installs Typst, Roboto, and Poppler utilities, runs `build.sh`, and uploads the PDF, page previews, extracted text, and font report as an artifact. On a successful push to `research/issue-35-hydroelectric-governing`, it commits those generated outputs under `build/` to this candidate branch only. Pull-request builds do not write generated files. The workflow does not modify or replace the Experiment 10 build workflow.
