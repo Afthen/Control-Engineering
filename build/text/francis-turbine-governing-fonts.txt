@@ -1,8 +1,8 @@
 name                                 type              encoding         emb sub uni object ID
 ------------------------------------ ----------------- ---------------- --- --- --- ---------
-GJRUQE+Roboto-Bold                   CID TrueType      Identity-H       yes yes yes    346  0
-SCCYNN+Roboto-Regular                CID TrueType      Identity-H       yes yes yes    349  0
-GSMYOF+LibertinusSerif-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes    352  0
-YKSSRG+Roboto-Italic                 CID TrueType      Identity-H       yes yes yes    355  0
-NNOUUB+NewCMMath-Book-Identity-H     CID Type 0C       Identity-H       yes yes yes    358  0
-DTFMLN+DejaVuSans                    CID TrueType      Identity-H       yes yes yes    361  0
+PSDGQJ+Roboto-Bold                   CID TrueType      Identity-H       yes yes yes    348  0
+NEFJWF+Roboto-Regular                CID TrueType      Identity-H       yes yes yes    351  0
+GSMYOF+LibertinusSerif-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes    354  0
+YKSSRG+Roboto-Italic                 CID TrueType      Identity-H       yes yes yes    357  0
+NNOUUB+NewCMMath-Book-Identity-H     CID Type 0C       Identity-H       yes yes yes    360  0
+DTFMLN+DejaVuSansCondensed           CID TrueType      Identity-H       yes yes yes    363  0
