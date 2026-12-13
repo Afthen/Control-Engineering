@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
 <title id="title">Litmus paper color response</title><desc id="desc">Blue litmus turns red in an acidic aqueous sample; red litmus turns blue in an alkaline aqueous sample.</desc>
-<defs><style>text{font-family:Roboto,Arial,sans-serif;font-size:22.4px;fill:#243447}.head{font-weight:700}.sub{font-weight:600}.strip{stroke:#243447;stroke-width:1.5}.arrow{stroke:#526579;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
+<defs><style>text{font-family:Roboto,Arial,sans-serif;font-size:22.4px;font-stretch:50%;fill:#243447}.head{font-weight:700}.sub{font-weight:600}.strip{stroke:#243447;stroke-width:1.5}.arrow{stroke:#526579;stroke-width:2.5;fill:none;stroke-linecap:round;stroke-linejoin:round}</style></defs>
 <rect width="900" height="390" fill="#fff"/><text x="450" y="32" text-anchor="middle" class="head">LITMUS INDICATOR — AQUEOUS SAMPLES</text>
 <rect x="35" y="55" width="400" height="285" rx="12" fill="#f5f8fc" stroke="#cbd5df" stroke-width="2"/><rect x="465" y="55" width="400" height="285" rx="12" fill="#f5f8fc" stroke="#cbd5df" stroke-width="2"/>
 <text x="235" y="88" text-anchor="middle" class="head">ACIDIC SAMPLE</text><text x="665" y="88" text-anchor="middle" class="head">ALKALINE SAMPLE</text>
