@@ -173,29 +173,55 @@ This research paper examines flash point, fire point, and acidity. It explains t
       caption: [Conceptual comparison of momentary ignition and sustained combustion. This illustration is not a temperature scale.]
     )
 
-+ *Open-Cup Testing Method*
++ *Apparatus and Testing Methods*
+
+  The apparatus depends on the procedure. ASTM D92 specifies a Cleveland open-cup tester with a test cup, controlled heating arrangement, temperature-measuring device, and test-flame application device. The tripod, beaker, thermometer, matchstick, wire gauze, Bunsen burner, and test tube listed below are common instructional laboratory items; they are not all components of the standardized Cleveland apparatus. The standardized method and equipment instructions take precedence (ASTM International, 2024a).
+
+  + *Open-Cup Tester.* Holds the lubricant sample in an open vessel while it is heated and exposed to a test flame at prescribed intervals. The Cleveland tester is designed to provide controlled test conditions.
+
+  + *Tripod.* A three-legged support used in a basic demonstration setup to hold a vessel above a heat source. It is not a substitute for the heating assembly of a standardized tester.
+
+  + *Beaker.* A heat-resistant glass vessel used for holding, transferring, or preparing liquids during general laboratory work. It is not the test cup specified for ASTM D92.
+
+  + *Thermometer.* Measures sample temperature during heating. Its range, position, and calibration must be appropriate for the selected method.
+
+  + *Matchstick.* A simple ignition source that may be shown in an elementary demonstration. Standardized equipment uses the ignition application device specified by its method; a matchstick should not be substituted.
+
+  + *Wire Gauze.* A support that distributes heat and supports glassware in some basic burner demonstrations. It is not a required component of the Cleveland open-cup tester.
+
+  + *Bunsen Burner.* A laboratory gas burner used as a heat source in some elementary demonstrations. A standardized test uses the controlled heating arrangement of the specified apparatus, not an improvised burner setup.
+
+  + *Test Tube.* A small glass vessel used to contain or heat small quantities of material in general laboratory work. It is not the sample container used for the Cleveland open-cup test.
 
   + *What is the operating principle of an open-cup tester?*
 
-    A sample is heated in an open cup under controlled conditions. As its temperature rises, vapor forms above the liquid. A test flame is applied at prescribed intervals. The temperature at the first distinct flash is recorded as flash point. Heating continues until the vapor sustains combustion for the required period, which identifies the fire point (ASTM International, 2024a).
+    A sample is heated in an open cup under controlled conditions. As its temperature rises, vapor forms above the liquid. A test flame is applied at prescribed intervals. The temperature at the first distinct flash is recorded as flash point. Heating continues until vapor sustains combustion for the required period, identifying fire point when the method calls for it (ASTM International, 2024a).
 
   + #block(breakable: false)[
-    *How does the method determine flash point and fire point?*
+    *How does the apparatus determine flash point?*
 
-    The sample temperature is monitored while the test flame is applied as prescribed. The temperature at the first momentary flash is the flash point. With further heating, the temperature at which burning continues for the required observation period is the fire point. The exact procedure and reporting requirements depend on the selected test method.
+    The sample is heated at the rate specified by the method while its temperature is monitored. A test flame is passed over the cup at prescribed intervals. The temperature at the first distinct flash is recorded as flash point. The apparatus, sample preparation, heating rate, and flame application must follow the selected method.
   ]
+
+  + *How is the fire point determined?*
+
+    After flash point has been observed, heating continues under the method's specified conditions. Fire point is the temperature at which vapor ignites and sustains burning for the required observation period. ASTM D92 includes this determination, although ASTM notes that fire point is not commonly specified (ASTM International, 2024a).
 
   + *Why is a thermometer necessary?*
 
     A thermometer or temperature sensor measures the sample temperature used to report both points. An unsuitable range, incorrect position, or poor calibration can make the result unreliable.
 
-  + *Why must the sample be heated at a controlled rate?*
+  + *Why must the lubricant be heated gradually?*
 
-    A controlled heating rate keeps test conditions consistent and helps prevent temperature overshoot. Heating too quickly can cause the first flash to be missed. The heating rate and test-flame schedule are specified by the selected method.
+    Controlled heating keeps test conditions consistent and helps prevent temperature overshoot. Heating too quickly can cause the first flash to be missed. The required heating rate is specified by the selected method and must not be improvised.
 
-  + *What safety precautions are important when this test is performed?*
+  + *What is the purpose of the ignition source?*
 
-    The test involves hot oil and an ignition source, so it must only be performed by trained personnel using an approved laboratory procedure. Appropriate ventilation, protective equipment, fire protection, suitable apparatus, and safe handling and disposal practices are essential. The procedure must not be improvised.
+    The ignition source tests whether vapor above the heated sample can ignite. The first momentary flash identifies flash point; sustained burning, when measured by the method, identifies fire point. The source and its application must match the standardized procedure.
+
+  + *What precautions must be observed when conducting the test?*
+
+    The test involves hot oil and an ignition source. It must be performed only by trained personnel using the approved apparatus and written laboratory procedure. Maintain ventilation, wear suitable protective equipment, remove unnecessary combustible materials, provide appropriate fire protection, avoid leaning over the cup, and allow the apparatus to cool before handling. Do not improvise the heating or ignition arrangement. Follow laboratory emergency and disposal procedures.
 
 + *Acidity of Lubricants*
 
