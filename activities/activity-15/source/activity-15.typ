@@ -372,7 +372,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *Why is regular lubricant testing important in industrial maintenance programs?*
 
-    Regular sampling establishes a baseline and helps reveal changes before they become obvious during machine operation. Results can guide further investigation of contamination, viscosity change, oxidation, additive condition, or wear debris. They are most useful when samples are collected consistently and interpreted with operating history and equipment limits.
+    Regular sampling establishes a baseline and reveals changes before they become obvious during operation. Results guide investigation of contamination, viscosity change, oxidation, additive condition, and wear debris. Interpret consistent samples with operating history and equipment limits.
 
     #align(center)[
       #figure(
@@ -380,9 +380,9 @@ This research paper examines three lubricant properties: flash point, fire point
           #grid(
             columns: 3,
             column-gutter: gutter-standard,
-            [#image("../assets/industrial-gearbox.svg", width: 100%) *Industrial gearbox* Oil lubricates gear teeth and bearings.],
-            [#image("../assets/industrial-turbine.svg", width: 100%) *Industrial turbine* Oil circulates through bearing systems.],
-            [#image("../assets/industrial-compressor.svg", width: 100%) *Industrial compressor* Oil lubricates bearings and selected drive elements.],
+            [#image("../assets/industrial-gearbox.svg", width: 100%) *Industrial gearbox*],
+            [#image("../assets/industrial-turbine.svg", width: 100%) *Industrial turbine*],
+            [#image("../assets/industrial-compressor.svg", width: 100%) *Industrial compressor*],
           )
         ],
         caption: [Examples of industrial machinery that use lubricating oil. Actual lubrication arrangements vary by machine design.]
