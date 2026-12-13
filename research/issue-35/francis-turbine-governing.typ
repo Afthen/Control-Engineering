@@ -22,12 +22,12 @@
 #set align(center)
 *M.E. Research Paper*
 
-*APPLICATION OF CONTROL ENGINEERING PRINCIPLES IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
+*APPLICATION OF CONTROL ENGINEERING PRINCIPLES*\n#linebreak()\n*IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
 
 *Control of a Francis Turbine–Generator Unit*
 
 #table(
-  columns: 3,
+  columns: (1fr, 2fr, 1fr),
   align: (left + top),
   stroke: 1pt,
   inset: 1em,
@@ -261,7 +261,6 @@ Reservoir-based hydroelectric generation is therefore a controllable renewable r
 
 = References
 
-[
 #set par(spacing: 0.3em, leading: 0.4em)
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Koritarov, V., Guzowski, L., Feltes, J., Kazachkov, Y., Lam, B., Grande-Moran, C., Thomann, G., Eng, L., Trouille, B., & Donalek, P. (2013). *Review of existing hydroelectric turbine-governor simulation models* (ANL/DIS-13/05). Argonne National Laboratory. #link("https://www.osti.gov/biblio/1098022")[https://www.osti.gov/biblio/1098022]
@@ -281,5 +280,4 @@ Institute of Electrical and Electronics Engineers. (2011). *IEEE guide for the a
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Wang, E., Yuan, L., Zeng, F., Liu, X., Liu, J., Sun, L., & Zhuang, M. (2024). Load frequency optimal control of the hydropower-photovoltaic hybrid microgrid system based on the off-policy integral reinforcement learning algorithm. *Frontiers in Energy Research, 12*, 1464722. #link("https://doi.org/10.3389/fenrg.2024.1464722")[https://doi.org/10.3389/fenrg.2024.1464722]
-]
 ]
