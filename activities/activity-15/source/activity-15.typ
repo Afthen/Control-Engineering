@@ -405,6 +405,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
     ASTM D92 provides a controlled method for measuring flash and fire points. ASTM D664 provides a method for measuring acid number. The results describe different properties and should be interpreted alongside other tests, such as viscosity, water content, contamination, oxidation, and wear-debris analysis. Neither standard replaces equipment-specific limits or the manufacturer's lubricant requirements.
 
+#pagebreak()
 *Conclusion*
 
 Flash point and fire point describe different responses of a heated oil sample to an ignition source. Flash point is associated with a momentary flash, while fire point is associated with sustained burning under the test conditions. These values can help screen lubricant volatility and investigate possible volatile contamination, but they do not establish the complete fire risk of a machine.
