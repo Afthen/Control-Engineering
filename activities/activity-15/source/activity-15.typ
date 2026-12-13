@@ -144,9 +144,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
     Under the same test method, a higher flash point means that the sample must reach a higher temperature before it produces ignitable vapor. This can provide a greater margin against vapor ignition. However, flash point alone cannot establish whether an oil is suitable for high-temperature service. Viscosity at operating temperature, oxidation stability, volatility, additive performance, material compatibility, and the equipment manufacturer's requirements must also be considered (Pirro et al., 2016).
 
-  + *What are the possible consequences of using a lubricant with a low flash point?*
+  + #block(breakable: false)[
+    *What are the possible consequences of using a lubricant with a low flash point?*
 
     A low flash point can indicate a reduced margin against vapor ignition and may point to volatile contamination. If the cause is fuel dilution, the oil may also have reduced viscosity and provide a weaker lubricating film. The actual hazard depends on the complete system, including temperature, ventilation, containment, and possible ignition sources.
+  ]
 
   + *Why determine flash point and fire point in industrial machinery?*
 
@@ -279,9 +281,11 @@ This research paper examines three lubricant properties: flash point, fire point
     Blue litmus is used as a qualitative indicator for acidic behavior in an aqueous sample. It turns red when exposed to an acidic aqueous solution. It does not measure acid concentration and is not a substitute for an oil acid-number test.
   ]
 
-  + *What is the purpose of using red litmus paper?*
+  + #block(breakable: false)[
+    *What is the purpose of using red litmus paper?*
 
     Red litmus is used as a qualitative indicator for alkaline behavior in an aqueous sample. It turns blue when exposed to an alkaline aqueous solution. Direct contact with lubricating oil does not provide a dependable measurement of its acidity or alkalinity.
+  ]
 
   + #block(breakable: false)[
     *What happens when blue litmus is exposed to an acidic substance?*
@@ -383,11 +387,13 @@ This research paper examines three lubricant properties: flash point, fire point
 
 + *Standards and Technical References*
 
-  + *ASTM D92-24 — Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester*
+  + #block(breakable: false)[
+    *ASTM D92-24 — Standard Test Method for Flash and Fire Points by Cleveland Open Cup Tester*
 
     ASTM D92-24 describes manual and automated Cleveland open-cup procedures for determining the flash point and fire point of petroleum products. Its stated scope covers products with flash points above 79 °C and below 400 °C, except fuel oils. The standard explains that flash point is one measure of a sample's tendency to form a flammable mixture with air under controlled laboratory conditions. It may also help identify volatile contamination, such as gasoline in engine oil (ASTM International, 2024a).
-
-    ASTM cautions that the test does not, by itself, assess fire risk under actual operating or fire conditions. It also notes that fire point is not commonly specified and that precision for fire-point results was not determined in the current interlaboratory program. These limitations should be considered when interpreting results (ASTM International, 2024a).
+    
+        ASTM cautions that the test does not, by itself, assess fire risk under actual operating or fire conditions. It also notes that fire point is not commonly specified and that precision for fire-point results was not determined in the current interlaboratory program. These limitations should be considered when interpreting results (ASTM International, 2024a).
+  ]
 
   + *ASTM D664-24 — Standard Test Method for Acid Number of Petroleum Products by Potentiometric Titration*
 
