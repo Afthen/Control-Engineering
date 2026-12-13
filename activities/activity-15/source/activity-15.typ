@@ -20,7 +20,7 @@
 )
 
 #set text(
-  font: "Roboto",
+  font: "Roboto Condensed",
   stretch: 50%,
   size: 12pt,
 )
