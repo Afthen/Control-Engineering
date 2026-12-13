@@ -160,7 +160,13 @@ A simple proportional-integral controller may be represented as
 
 $G_c(s) = K_p + K_i/s,$
 
-where $K_p$ and $K_i$ are proportional and integral gains. A practical hydro governor may include droop compensation, derivative filtering, transient compensation, deadband, gate limits, anti-windup, and additional feedback paths. The PIDGOV family of models documented by Koritarov et al. (2013) includes electro-hydraulic controller terms, gate servo dynamics, water time constant, turbine damping, and gate-position or electrical-power feedback. The simplified PI expression here is therefore a teaching model, not a claim that every plant uses this exact controller.
+where $K_p$ and $K_i$ are proportional and integral gains. For a normalized islanded speed loop with negative unity feedback, the open-loop product is $L(s) = G_c(s) G_y(s) G_t(s) G_g(s)$ and the reference-to-speed closed-loop transfer function is
+
+$T(s) = L(s)/(1 + L(s)).$
+
+The characteristic equation is $1 + L(s) = 0$. In this linear model, closed-loop stability requires every characteristic root (closed-loop pole) to lie in the left half of the complex $s$-plane. The pole locations depend on the controller gains and the actuator, water-column, turbine, and generator parameters. This criterion is a local small-signal result; it does not prove safe nonlinear operation during large load rejection, gate saturation, or water-hammer events.
+
+A practical hydro governor may include droop compensation, derivative filtering, transient compensation, deadband, gate limits, anti-windup, and additional feedback paths. The PIDGOV family of models documented by Koritarov et al. (2013) includes electro-hydraulic controller terms, gate servo dynamics, water time constant, turbine damping, and gate-position or electrical-power feedback. The simplified PI expression here is therefore a teaching model, not a claim that every plant uses this exact controller.
 
 For an islanded unit, the conceptual loop is formed by the controller, actuator, turbine, and generator, with speed feedback and electrical load as a disturbance. For a grid-connected unit, the same turbine and actuator dynamics remain, but the primary-control input includes frequency deviation through permanent droop, while the grid and other generators determine the system frequency response. A plant-level power reference may be added as a separate input.
 
@@ -174,7 +180,7 @@ The following signal path summarizes the simplified model. The outer feedback is
       columns: (1fr, auto, 1fr, auto, 1fr),
       column-gutter: 0.35em,
       align: center + horizon,
-      node("Reference / error", "Δω_ref − Δω/R or power reference"),
+      node("Reference / error", "Islanded: Δω_ref − Δω; grid: ΔP_ref − Δω/R"),
       [→],
       node("Controller", "G_c(s)"),
       [→],
