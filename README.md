@@ -1,56 +1,30 @@
 # Assignment Workspace
 
-A subject-organized home for coursework, laboratory assignments, research papers, source documents, and reproducible outputs.
+Subject-organized coursework, laboratory assignments, research, source documents, and reproducible outputs.
 
 ## Subjects
+- [Control Engineering](subjects/control-engineering/README.md) — Activities 04–06 and Final Requirement.
+- [ME Lab 2](subjects/me-lab-2/README.md) — Experiment 10.
 
-- [Control Engineering](subjects/control-engineering/README.md) — assignments, experiments, reusable worksheet layout, and the Francis turbine-governing research paper.
+## ME Lab 2 — Experiment 10
+- [PDF](build/me-lab-2/assignments/experiment-10/pdf/experiment-10.pdf)
+- [Previews](build/me-lab-2/assignments/experiment-10/previews/)
+- [Typst source](subjects/me-lab-2/assignments/experiment-10/source/experiment-10.typ)
+- [Figures](subjects/me-lab-2/assignments/experiment-10/assets/)
 
-## Quick access
+[![Experiment 10 preview](build/me-lab-2/assignments/experiment-10/previews/page-01.png)](build/me-lab-2/assignments/experiment-10/pdf/experiment-10.pdf)
 
-**Latest Control Engineering submission — Experiment No. 10**
-
-- [PDF](build/control-engineering/assignments/experiment-10/pdf/experiment-10.pdf)
-- [Page previews](build/control-engineering/assignments/experiment-10/previews/)
-- [Typst source](subjects/control-engineering/assignments/experiment-10/source/experiment-10.typ)
-- [Figures and diagrams](subjects/control-engineering/assignments/experiment-10/assets/)
-
-[![Experiment 10 first-page preview](build/control-engineering/assignments/experiment-10/previews/page-01.png)](build/control-engineering/assignments/experiment-10/pdf/experiment-10.pdf)
-
-## Repository structure
-
+## Structure
 ```text
-.
-├── subjects/
-│   ├── README.md
-│   └── control-engineering/
-│       ├── assignments/
-│       │   ├── activity-04/
-│       │   ├── activity-05/
-│       │   ├── activity-06/
-│       │   └── experiment-10/
-│       ├── research/
-│       │   └── francis-turbine-governing/
-│       └── templates/
-├── shared/
-│   └── assets/fonts/
-├── _template/
-├── build/
-│   └── control-engineering/
-├── .github/workflows/
-├── CORE_RULES.md
-└── README.md
+subjects/
+  control-engineering/assignments/activity-04..06/
+  control-engineering/research/final-requirement/
+  me-lab-2/assignments/experiment-10/
+shared/assets/fonts/
+_template/
+build/{control-engineering,me-lab-2}/
+.github/workflows/
+CORE_RULES.md
 ```
 
-## Working conventions
-
-- Keep each subject's editable sources, supplied originals, and supporting assets together.
-- Keep one authoritative source per document. Generated PDFs, previews, and QA reports belong under `build/<subject>/`.
-- Put reusable subject-specific layouts in that subject's `templates/` directory. Put genuinely cross-subject resources in `shared/`.
-- Use [the subject starter guide](_template/README.md) when adding another subject or assignment.
-- Preserve supplied originals under each assignment's `originals/` directory; do not edit them in place.
-- GitHub Actions validates and publishes the rendered outputs. See each workflow for its exact triggers and build scope.
-
-## Rules
-
-`CORE_RULES.md` remains at the repository root and governs all repository work. No Texeno workflow is used; GitHub is the source of truth.
+Keep authoritative sources, supplied originals, and supporting assets with their subject. Generated PDFs, previews, and QA reports belong under `build/<subject>/`. GitHub Actions validates and publishes rendered outputs. `CORE_RULES.md` governs repository work. GitHub is the sole source of truth; Texeno is not used.
