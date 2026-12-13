@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - research/issue-35-hydroelectric-governing
+      - research/issue-35-typst-default-metrics
     paths:
       - "research/issue-35/**"
       - ".github/workflows/build-francis-turbine-paper.yml"
@@ -32,9 +33,7 @@ jobs:
       - name: Install fonts and PDF tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes fonts-roboto-unhinted poppler-utils
-          sudo rm -f /usr/share/fonts/truetype/roboto/unhinted/RobotoCondensed-*.ttf
-          sudo fc-cache --force
+          sudo apt-get install --yes poppler-utils
 
       - name: Set up Typst
         uses: typst-community/setup-typst@v4
@@ -43,14 +42,15 @@ jobs:
         run: bash research/issue-35/build.sh
 
       - name: Commit generated PDF and QA outputs to the candidate branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/research/issue-35-hydroelectric-governing'
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f build/pdf/francis-turbine-governing.pdf build/previews/francis-turbine-governing build/text/francis-turbine-governing.txt build/text/francis-turbine-governing-fonts.txt
           if ! git diff --cached --quiet; then
             git commit -m "build: commit rendered Francis turbine paper and QA outputs"
-            git push origin HEAD:research/issue-35-hydroelectric-governing
+            git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 
       - name: Upload PDF, page previews, and QA reports

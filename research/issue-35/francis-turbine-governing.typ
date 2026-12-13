@@ -1,42 +1,54 @@
+// Document-wide typography and layout metrics follow Experiment 10.
+#let stroke-standard = 1pt
+#let inset-standard = 1em
+#let radius-standard = 0.5em
+#let gutter-standard = 1em
+
 #set page(paper: "a4", margin: 2cm)
-#set text(font: "Roboto", stretch: 50%, size: 12pt, lang: "en")
-#set par(justify: true, leading: 0.55em, spacing: 0.75em)
+#set text(stretch: 50%, size: 12pt, lang: "en")
+#set par(justify: true)
 #set heading(numbering: none, outlined: true)
-#show heading: set text(weight: "bold")
-#show heading: set block(above: 1em, below: 0.5em)
-#set list(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
-#set enum(indent: 1.2em, body-indent: 0.45em, spacing: 0.35em)
-#set figure(gap: 0.5em)
+#show heading: set text(size: 12pt, weight: "bold")
+#set list(indent: 1.2em, body-indent: 0.45em, spacing: 1em)
+#set enum(indent: 1.2em, body-indent: 0.45em, spacing: 1em)
+#set figure(gap: 1em)
 
 #let node(title, detail) = block(
   width: 100%,
-  inset: 8pt,
-  radius: 4pt,
-  stroke: 0.8pt + rgb("#526579"),
+  above: 0.2em,
+  below: 0.2em,
+  inset: inset-standard,
+  radius: radius-standard,
+  stroke: stroke-standard,
   fill: rgb("#f3f6f8"),
 )[
   #align(center)[*#title*]
   #align(center)[#detail]
 ]
 
-#set align(center)
-*M.E. Research Paper*
-
-*APPLICATION OF CONTROL ENGINEERING PRINCIPLES* #linebreak() *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
-
-*Control of a Francis Turbine–Generator Unit*
+#align(center)[
+  *APPLICATION OF CONTROL ENGINEERING PRINCIPLES*
+  
+  *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
+  
+  *Control of a Francis Turbine–Generator Unit*
+  
+  MEENG415/MEENG416 — Control Engineering
+  
+  Final Research Paper
+]
 
 #table(
-  columns: (1fr, 2fr),
+  columns: 3,
   align: (left + top),
   stroke: 1pt,
   inset: 1em,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
-  [MEENG415/MEENG416],
+  [BSME 4A],
   [Control Engineering],
   [Final Research Paper],
-  [December 13, 2026],
+  [December 11, 2026],
 )
 
 #set align(left)
@@ -71,9 +83,9 @@ The reservoir establishes an upstream water level. Water passes through an intak
 A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives an indicative applicable head range of 20–500 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
 
 #figure(
-  block(width: 100%, inset: 9pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
+  block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Simplified energy-conversion path*]
-        #node("Reservoir", "Stored water at elevation; finite energy inventory")
+    #node("Reservoir", "Stored water at elevation; finite energy inventory")
     #align(center)[↓]
     #node("Intake and penstock", "Water conveyance; head losses and water-column inertia")
     #align(center)[↓]
@@ -123,19 +135,19 @@ A transfer function relates the Laplace transform of an output deviation to an i
 
 A simplified actuator model is a first-order lag:
 
-$G_y(s) = (Delta Y(s))/(U(s)) = 1/(T_y s + 1),$
+#align(center)[$ G_y(s) = frac(Delta Y(s), U(s)) = frac(1, T_y s + 1), $]
 
 where $U(s)$ is the governor's normalized command, $Delta Y(s)$ is the wicket-gate position deviation, and $T_y$ is an effective servomotor/actuator time constant. This approximation ignores explicit rate and position saturation; a practical implementation must include those limits.
 
 For a rigid-water-column approximation, the classical linearized penstock/turbine relationship used in hydro-governor simulation is
 
-$G_t(s) = (Delta P_m(s))/(Delta Y(s)) = (1 - T_(w, "lin") s)/(1 + (T_(w, "lin")/2)s),$
+#align(center)[$ G_t(s) = frac(Delta P_m(s), Delta Y(s)) = frac(1 - T_(w, "lin") s, 1 + (T_(w, "lin")/2)s), $]
 
 where $Delta P_m$ is the per-unit mechanical-power deviation and $T_(w, "lin")$ is the water starting-time constant linearized at the selected operating point. The numerator has a right-half-plane zero, so the simplified model is non-minimum-phase: immediately after a gate movement, the water-column response can initially oppose the eventual steady-state power change. This inverse response is a consequence of water inertia and is one reason hydro governors cannot be tuned as though the turbine were a static gain (Koritarov et al., 2013).
 
 For the rigid-water-column approximation, the operating-point water starting time can be estimated as
 
-$T_(w, "lin") approx (L Q_0)/(g_v A H_0),$
+#align(center)[$ T_(w, "lin") approx frac(L Q_0, g_v A H_0), $]
 
 where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll case, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w, "lin")$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w, "lin") = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
 
@@ -143,31 +155,31 @@ This lumped model is not sufficient for every waterway. The pressure-wave travel
 
 For the rotating unit, a per-unit swing equation is
 
-$2 H (d Delta omega)/(d t) = Delta P_m - Delta P_e - D Delta omega,$
+#align(center)[$ 2 H frac(d Delta omega, d t) = Delta P_m - Delta P_e - D Delta omega, $]
 
 or, in the Laplace domain,
 
-$G_g(s) = (Delta Omega(s))/(Delta P_m(s) - Delta P_e(s)) = 1/(2 H s + D),$
+#align(center)[$ G_g(s) = frac(Delta Omega(s), Delta P_m(s) - Delta P_e(s)) = frac(1, 2 H s + D), $]
 
 where $H$ is the combined turbine-generator inertia constant in seconds on the selected machine base, $D$ is an equivalent damping/load-frequency coefficient, $Delta P_e$ is the electrical power delivered by the generator to the network or islanded load, and $Delta omega$ is per-unit rotor-speed deviation. A positive increase in electrical demand appears as an increase in the electrical-power term opposing mechanical input. The equation uses the common per-unit swing-equation convention; the precise damping representation depends on the generator and load model.
 
 A proportional-integral controller is used here as a teaching representation:
 
-$G_c(s) = K_p + K_i/s,$
+#align(center)[$ G_c(s) = K_p + frac(K_i, s), $]
 
 where $K_p$ and $K_i$ are the proportional and integral gains. This is not a claim that every hydro plant uses a PI controller; published hydro-governor models include different combinations of droop, lead-lag compensation, filtering, PID action, feedback, and nonlinear limits (Koritarov et al., 2013).
 
 For the islanded speed-control case, assume negative unity feedback and define the forward-path loop gain as
 
-$L(s) = G_c(s) G_y(s) G_t(s) G_g(s).$
+#align(center)[$ L(s) = G_c(s) G_y(s) G_t(s) G_g(s). $]
 
 The reference-to-speed closed-loop transfer function is
 
-$T_(omega r)(s) = (Delta Omega(s))/(Delta Omega_r(s)) = L(s)/(1 + L(s)),$
+#align(center)[$ T_(omega r)(s) = frac(Delta Omega(s), Delta Omega_r(s)) = frac(L(s), 1 + L(s)), $]
 
 while the transfer function from an electrical-power disturbance to speed is
 
-$T_(omega P_e)(s) = (Delta Omega(s))/(Delta P_e(s)) = -G_g(s)/(1 + L(s)).$
+#align(center)[$ T_(omega P_e)(s) = frac(Delta Omega(s), Delta P_e(s)) = -frac(G_g(s), 1 + L(s)). $]
 
 The characteristic equation is $1 + L(s) = 0$. For this local linear model, asymptotic closed-loop stability requires every characteristic root (closed-loop pole) to lie in the left half of the complex $s$-plane. Pole locations depend on controller gains and the actuator, water-column, turbine, and generator parameters. This criterion does not prove safe nonlinear operation during large load rejection, gate saturation, or water-hammer events.
 
@@ -182,7 +194,7 @@ For an islanded unit, the conceptual loop is formed by the controller, actuator,
 The two operating modes require different outer-loop interpretations. The diagrams below separate the islanded generator-speed loop from grid-connected droop response rather than treating them as one interchangeable feedback system.
 
 #figure(
-  block(width: 100%, inset: 8pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
+  block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Islanded operation — speed/frequency regulation*]
     #node("Speed reference and summing junction", "Error: Δω_ref − measured Δω")
     #align(center)[↓]
@@ -201,7 +213,7 @@ The two operating modes require different outer-loop interpretations. The diagra
 )
 
 #figure(
-  block(width: 100%, inset: 8pt, stroke: 0.8pt + rgb("#7b8794"), radius: 5pt)[
+  block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Grid-connected operation — primary frequency response*]
     #node("Power reference and droop summing junction", "Governor command includes −Δω_grid / R")
     #align(center)[↓]
@@ -241,8 +253,6 @@ Gate movement must be coordinated with waterway pressure constraints. Rapid clos
 
 Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope; it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
 
-#pagebreak()
-
 = 6. Conclusion and Recommendations
 
 The Francis turbine-governor system is a clear mechanical-engineering application of feedback control. The reservoir and waterway supply hydraulic energy; the wicket gates regulate flow to the runner; the runner and shaft transmit torque to the synchronous generator; and the electro-hydraulic governor adjusts gate position using measured speed, frequency, or power-related feedback. The plant's response is shaped by fluid inertia, turbine characteristics, actuator lag, generator inertia, and electrical loading.
@@ -261,11 +271,10 @@ The following recommendations are made:
 
 Reservoir-based hydroelectric generation is therefore a controllable renewable resource, but its sustainable and reliable operation depends on both sound control engineering and responsible water-resource management.
 
-#pagebreak()
-
 = References
 
-#set par(spacing: 0.3em, leading: 0.4em)
+#set par(spacing: 1em)
+
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
 Koritarov, V., Guzowski, L., Feltes, J., Kazachkov, Y., Lam, B., Grande-Moran, C., Thomann, G., Eng, L., Trouille, B., & Donalek, P. (2013). *Review of existing hydroelectric turbine-governor simulation models* (ANL/DIS-13/05). Argonne National Laboratory. #link("https://www.osti.gov/biblio/1098022")[https://www.osti.gov/biblio/1098022]
 ]

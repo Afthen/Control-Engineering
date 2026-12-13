@@ -30,12 +30,12 @@ pdfinfo "$PDF"
 pdftotext -layout "$PDF" "$TEXT"
 pdffonts "$PDF" > "$FONTS"
 
-grep -qi 'Roboto' "$FONTS" || {
-  echo "The rendered PDF does not contain a Roboto font." >&2
+grep -qi 'LibertinusSerif' "$FONTS" || {
+  echo "The rendered PDF does not contain Typst's default Libertinus Serif font." >&2
   exit 1
 }
-if grep -qi 'RobotoCondensed' "$FONTS"; then
-  echo "The rendered PDF unexpectedly uses Roboto Condensed." >&2
+if grep -Eqi 'Roboto|Arial|Helvetica' "$FONTS"; then
+  echo "The rendered PDF unexpectedly uses a non-default font." >&2
   exit 1
 fi
 
@@ -46,8 +46,11 @@ for section in Introduction Objectives 'System Description' 'Control Engineering
   }
 done
 
-grep -Fq '10.1016/j.ymssp.2011.05.012' "$TEXT"
-grep -Fq '10.3389/fenrg.2024.1464722' "$TEXT"
+NORMALIZED_TEXT="$(mktemp)"
+trap 'rm -f "$NORMALIZED_TEXT"' EXIT
+tr -d '[:space:]' < "$TEXT" > "$NORMALIZED_TEXT"
+grep -Fq '10.1016/j.ymssp.2011.05.012' "$NORMALIZED_TEXT"
+grep -Fq '10.3389/fenrg.2024.1464722' "$NORMALIZED_TEXT"
 
 rm -f "$PREVIEWS"/page-*.png
 pdftoppm -png -r 120 "$PDF" "$PREVIEWS/page"
