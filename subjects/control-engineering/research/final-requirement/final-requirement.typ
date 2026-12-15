@@ -4,8 +4,21 @@
 #let radius-standard = 0.5em
 #let gutter-standard = 1em
 
-#set page(paper: "a4", margin: 2cm)
-#set text(stretch: 50%, size: 12pt, lang: "en")
+#set page(
+  paper: "a4",
+  margin: 2cm,
+  background: place(
+    top + left,
+    dx: 1cm,
+    dy: 1cm,
+    rect(
+      width: 100% - 2cm,
+      height: 100% - 2cm,
+      stroke: 1pt,
+    )
+  )
+)
+#set text(font: "Roboto", stretch: 50%, size: 12pt, lang: "en")
 #set par(justify: true)
 #set heading(numbering: none, outlined: true)
 #show heading: set text(size: 12pt, weight: "bold")
@@ -27,11 +40,9 @@
 ]
 
 #align(center)[
-  *APPLICATION OF CONTROL ENGINEERING PRINCIPLES*
+  *Application of Control Engineering Principles in Mechanical Engineering Systems*
   
-  *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
-  
-  *Control of a Francis Turbine–Generator Unit*
+  *Case Study: Electro-Hydraulic Governing of a Francis Turbine–Generator Unit*
   
   MEENG415/MEENG416 — Control Engineering
   
@@ -42,7 +53,7 @@
   columns: 3,
   align: (left + top),
   stroke: 1pt,
-  inset: 1em,
+  inset: 0.5em,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
   [BSME 4A],
