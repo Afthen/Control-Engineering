@@ -3,6 +3,7 @@ name: Build Final Requirement research paper
 on:
   push:
     branches:
+      - main
       - research/issue-35-hydroelectric-governing
       - research/issue-35-typst-default-metrics
     paths:
@@ -51,7 +52,7 @@ jobs:
         run: bash subjects/control-engineering/research/final-requirement/build.sh
 
       - name: Commit generated PDF and QA outputs to the candidate branch
-        if: github.event_name == 'push' && (github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
