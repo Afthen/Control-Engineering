@@ -282,6 +282,7 @@ The following recommendations are made:
 
 Reservoir-based hydroelectric generation is therefore a controllable renewable resource, but its sustainable and reliable operation depends on both sound control engineering and responsible water-resource management.
 
+#pagebreak()
 = References
 
 #set par(spacing: 1em)
