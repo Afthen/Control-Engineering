@@ -109,5 +109,14 @@ jobs:
           git add build/me-lab-2/assignments/experiment-10/pdf/experiment-10.pdf build/me-lab-2/assignments/experiment-10/previews/
           if ! git diff --cached --quiet; then
             git commit -m "Build ME Lab 2 — Experiment 10 PDF and page previews"
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase origin main
+              if git push origin main; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "Could not publish Experiment 10 outputs after three attempts." >&2
+                exit 1
+              fi
+            done
           fi
