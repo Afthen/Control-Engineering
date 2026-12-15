@@ -21,6 +21,7 @@ done
 test -s "$SOURCE"
 mkdir -p "$OUTPUT_DIR/pdf" "$PREVIEWS" "$OUTPUT_DIR/text"
 rm -f "$OUTPUT_DIR/pdf/francis-turbine-governing.pdf"
+rm -f "$OUTPUT_DIR/text/francis-turbine-governing.txt" "$OUTPUT_DIR/text/francis-turbine-governing-fonts.txt"
 rm -f "$PREVIEWS"/page-*.png
 
 printf '%s\n' "Typst version:"
