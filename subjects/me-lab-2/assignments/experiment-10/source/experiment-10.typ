@@ -16,7 +16,17 @@
 
 #set page(
   paper: "a4",
-  margin: 2cm
+  margin: 2cm,
+  background: place(
+    top + left,
+    dx: 1cm,
+    dy: 1cm,
+    rect(
+      width: 100% - 2cm,
+      height: 100% - 2cm,
+      stroke: 1pt,
+    )
+  )
 )
 
 #set text(
@@ -26,6 +36,8 @@
 )
 
 #set align(center)
+
+*Activity 15*
 
 *M.E. Laboratory 2*
 
@@ -38,7 +50,7 @@
   inset: inset-standard,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
-  [Experiment No. 10],
+  [Activity 15],
   [BSME 4A],
   [Control Engineering],
   [December 11, 2026],
