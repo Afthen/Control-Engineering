@@ -43,7 +43,6 @@ jobs:
           sudo fc-cache -f
           test "$(fc-match -f '%{family}' 'Roboto:style=Regular')" = "Roboto"
           test "$(fc-match -f '%{family}' 'Roboto:style=Bold')" = "Roboto"
-          typst fonts | grep -Fx 'Roboto'
 
       - name: Set up Typst
         uses: typst-community/setup-typst@v4
