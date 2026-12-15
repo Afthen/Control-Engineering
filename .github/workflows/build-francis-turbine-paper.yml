@@ -3,6 +3,7 @@ name: Build Final Requirement research paper
 on:
   push:
     branches:
+      - main
       - research/issue-35-hydroelectric-governing
       - research/issue-35-typst-default-metrics
     paths:
@@ -37,7 +38,11 @@ jobs:
       - name: Install fonts and PDF tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes poppler-utils
+          sudo apt-get install --yes poppler-utils fonts-roboto-unhinted
+          sudo find /usr/share/fonts -type f -iname '*RobotoCondensed*' -delete
+          sudo fc-cache -f
+          test "$(fc-match -f '%{family}' 'Roboto:style=Regular')" = "Roboto"
+          test "$(fc-match -f '%{family}' 'Roboto:style=Bold')" = "Roboto"
 
       - name: Set up Typst
         uses: typst-community/setup-typst@v4
@@ -46,15 +51,23 @@ jobs:
         run: bash subjects/control-engineering/research/final-requirement/build.sh
 
       - name: Commit generated PDF and QA outputs to the candidate branch
-        if: github.event_name == 'push' && (github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
+        if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/research/issue-35-hydroelectric-governing' || github.ref == 'refs/heads/research/issue-35-typst-default-metrics')
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f build/control-engineering/research/final-requirement/pdf/final-requirement.pdf build/control-engineering/research/final-requirement/previews build/control-engineering/research/final-requirement/text/final-requirement.txt build/control-engineering/research/final-requirement/text/final-requirement-fonts.txt
+          git add -A -- build/control-engineering/research/final-requirement
           if ! git diff --cached --quiet; then
             git commit -m "build: commit rendered Francis turbine paper and QA outputs"
-            git pull --rebase origin "$GITHUB_REF_NAME"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+            for attempt in 1 2 3; do
+              git pull --rebase origin "$GITHUB_REF_NAME"
+              if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "Could not publish rendered research outputs after three attempts." >&2
+                exit 1
+              fi
+            done
           fi
 
       - name: Upload PDF, page previews, and QA reports

@@ -4,8 +4,21 @@
 #let radius-standard = 0.5em
 #let gutter-standard = 1em
 
-#set page(paper: "a4", margin: 2cm)
-#set text(stretch: 50%, size: 12pt, lang: "en")
+#set page(
+  paper: "a4",
+  margin: 2cm,
+  background: place(
+    top + left,
+    dx: 1cm,
+    dy: 1cm,
+    rect(
+      width: 100% - 2cm,
+      height: 100% - 2cm,
+      stroke: 1pt,
+    )
+  )
+)
+#set text(font: "Roboto", stretch: 50%, size: 12pt, lang: "en")
 #set par(justify: true)
 #set heading(numbering: none, outlined: true)
 #show heading: set text(size: 12pt, weight: "bold")
@@ -27,11 +40,9 @@
 ]
 
 #align(center)[
-  *APPLICATION OF CONTROL ENGINEERING PRINCIPLES*
+  *Application of Control Engineering Principles in Mechanical Engineering Systems*
   
-  *IN RESERVOIR-BASED HYDROELECTRIC GENERATION*
-  
-  *Control of a Francis Turbine–Generator Unit*
+  *Case Study: Electro-Hydraulic Governing of a Francis Turbine–Generator Unit*
   
   MEENG415/MEENG416 — Control Engineering
   
@@ -42,7 +53,7 @@
   columns: 3,
   align: (left + top),
   stroke: 1pt,
-  inset: 1em,
+  inset: 0.5em,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
   [BSME 4A],
@@ -149,7 +160,7 @@ For the rigid-water-column approximation, the operating-point water starting tim
 
 #align(center)[$ T_(w, "lin") approx frac(L Q_0, g_v A H_0), $]
 
-where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll case, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w, "lin")$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w, "lin") = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
+where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll casing, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w, "lin")$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w, "lin") = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
 
 This lumped model is not sufficient for every waterway. The pressure-wave travel time is approximately $T_e = L/a$, where $a$ is the pressure-wave velocity. When wave travel time approaches roughly one-quarter of the water starting time, reflected pressure waves become significant and the classical lumped $T_w$ model should not be used alone; penstock elasticity, water compressibility, and surge-tank dynamics may need explicit representation (Koritarov et al., 2013; IEEE, 2011).
 
@@ -271,6 +282,7 @@ The following recommendations are made:
 
 Reservoir-based hydroelectric generation is therefore a controllable renewable resource, but its sustainable and reliable operation depends on both sound control engineering and responsible water-resource management.
 
+#pagebreak()
 = References
 
 #set par(spacing: 1em)

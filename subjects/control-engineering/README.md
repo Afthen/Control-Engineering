@@ -9,9 +9,9 @@
 
 ## Final Requirement
 - [Research overview](research/final-requirement/README.md)
-- [Typst source](research/final-requirement/francis-turbine-governing.typ)
+- [Typst source](research/final-requirement/final-requirement.typ)
 - [Build script](research/final-requirement/build.sh)
-- [PDF](../../build/control-engineering/research/final-requirement/pdf/francis-turbine-governing.pdf)
+- [PDF](../../build/control-engineering/research/final-requirement/pdf/final-requirement.pdf)
 - [Previews](../../build/control-engineering/research/final-requirement/previews/)
 
 ## Templates

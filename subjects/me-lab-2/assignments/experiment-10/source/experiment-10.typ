@@ -16,7 +16,17 @@
 
 #set page(
   paper: "a4",
-  margin: 2cm
+  margin: 2cm,
+  background: place(
+    top + left,
+    dx: 1cm,
+    dy: 1cm,
+    rect(
+      width: 100% - 2cm,
+      height: 100% - 2cm,
+      stroke: 1pt,
+    )
+  )
 )
 
 #set text(
@@ -26,6 +36,8 @@
 )
 
 #set align(center)
+
+*Activity 15*
 
 *M.E. Laboratory 2*
 
@@ -38,7 +50,7 @@
   inset: inset-standard,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
-  [Experiment No. 10],
+  [Activity 15],
   [BSME 4A],
   [Control Engineering],
   [December 11, 2026],
@@ -91,7 +103,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *Base number (BN).* A test result indicating a lubricant's ability to neutralize acid under a specified method. It is relevant to oils formulated with an alkaline reserve, such as many engine oils. It is not simply the inverse of acid number.
 
-  + *Oxidation of lubricating oil.* A chemical reaction between oil constituents and oxygen. In service, oxidation can produce acidic compounds and deposits and can change the oil's viscosity and other properties (#link(<ref-mortier>)[Mortier et al., 2010]).
+  + *Oxidation of lubricating oil.* A chemical reaction between oil constituents and oxygen. In service, oxidation can produce acidic compounds and deposits and can change the oil's viscosity and other properties (#link(<ref-mortier>)[Mortier et al., 2010;] #link(<ref-soleimani>)[Soleimani et al., 2014]).
 
   + *Oil degradation.* A change in a lubricant's properties during storage or service. Oxidation, thermal stress, contamination, additive depletion, and mechanical shear are possible causes.
 
@@ -303,7 +315,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *How does oxidation contribute to oil acidity?*
 
-    Oxidation changes oil molecules through reactions with oxygen. Some products are acidic, so acid number may rise as oxidation progresses. Oxidation can also produce varnish and sludge and alter viscosity. The rate depends on factors such as temperature, oxygen exposure, time, and catalytic metals (#link(<ref-mortier>)[Mortier et al., 2010;] #link(<ref-pirro>)[Pirro et al., 2016]).
+    Oxidation changes oil molecules through reactions with oxygen. Some products are acidic, so acid number may rise as oxidation progresses. Oxidation can also produce varnish and sludge and alter viscosity. The rate depends on factors such as temperature, oxygen exposure, time, and catalytic metals (#link(<ref-mortier>)[Mortier et al., 2010;] #link(<ref-pirro>)[Pirro et al., 2016;] #link(<ref-soleimani>)[Soleimani et al., 2014]).
 
   + *How can acidic lubricants affect machine components?*
 
@@ -445,5 +457,7 @@ ASTM International. (2024b). #link("https://doi.org/10.1520/D0664-24")[*Standard
 Mortier, R. M., Fox, M. F., & Orszulik, S. T. (Eds.). (2010). #link("https://doi.org/10.1007/978-1-4020-8662-5")[*Chemistry and technology of lubricants*] (3rd ed.). Springer. https://doi.org/10.1007/978-1-4020-8662-5 <ref-mortier>
 
 Pirro, D. M., Webster, M., & Daschner, E. (2016). #link("https://www.routledge.com/Lubrication-Fundamentals-Third-Edition-Revised-and-Expanded/Pirro-Webster-Daschner/p/book/9781498752909")[*Lubrication fundamentals*] (3rd ed., revised and expanded). CRC Press. https://www.routledge.com/Lubrication-Fundamentals-Third-Edition-Revised-and-Expanded/Pirro-Webster-Daschner/p/book/9781498752909 <ref-pirro>
+
+Soleimani, M., Sophocleous, M., Wang, L., Atkinson, J., Hosier, I. L., Vaughan, A. S., Taylor, R. I., & Wood, R. J. K. (2014). #link("https://doi.org/10.1016/j.snb.2014.03.076")[*Base oil oxidation detection using novel chemical sensors and impedance spectroscopy measurements*]. *Sensors and Actuators B: Chemical, 199*, 247–258. https://doi.org/10.1016/j.snb.2014.03.076 <ref-soleimani>
 
 Stachowiak, G. W., & Batchelor, A. W. (2013). #link("https://doi.org/10.1016/C2011-0-07515-4")[*Engineering tribology*] (4th ed.). Butterworth-Heinemann. https://doi.org/10.1016/C2011-0-07515-4 <ref-stachowiak>
