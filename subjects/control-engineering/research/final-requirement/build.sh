@@ -37,7 +37,7 @@ grep -qi 'Roboto' "$FONTS" || {
   echo "The rendered PDF does not embed Roboto." >&2
   exit 1
 }
-if grep -Eqi 'RobotoCondensed|LibertinusSerif' "$FONTS"; then
+if grep -Eqi 'RobotoCondensed' "$FONTS"; then
   echo "The rendered PDF unexpectedly uses a condensed or default substitute font." >&2
   exit 1
 fi

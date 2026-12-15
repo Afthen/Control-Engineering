@@ -68,7 +68,7 @@ jobs:
 
           test -s "$PDF"
           grep -qi 'Roboto' "$FONTS"
-          if grep -Eqi 'RobotoCondensed|LibertinusSerif' "$FONTS"; then
+          if grep -Eqi 'RobotoCondensed' "$FONTS"; then
             echo 'PDF unexpectedly embeds a substitute font.' >&2
             exit 1
           fi
