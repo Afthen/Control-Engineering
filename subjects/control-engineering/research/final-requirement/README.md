@@ -1,33 +1,33 @@
 # Final Requirement research paper
 
-This directory contains the source and reproducible build procedure for the individual Control Engineering research paper required by [assignment issue #35](https://github.com/Afthen/Control-Engineering/issues/35).
+This is the individual MEENG415/MEENG416 Control Engineering research paper for [assignment issue #35](https://github.com/Afthen/Control-Engineering/issues/35).
 
 ## Scope
 
-The paper studies the electro-hydraulic turbine-governing system of a conventional reservoir-based hydroelectric generating unit with a Francis reaction turbine and synchronous generator. It emphasizes the mechanical plant (waterway, water inertia, wicket gates, hydraulic servomotor, turbine runner, shaft, and generator) and the control-engineering concepts required by the assignment.
+The paper uses the assignment's exact title, **Application of Control Engineering Principles in Mechanical Engineering Systems**, and develops a focused case study of the electro-hydraulic governing system of a conventional reservoir-based Francis hydroelectric generating unit.
 
-The mathematical model is a simplified, local linearization. It is not a plant-specific governor design or a substitute for a validated nonlinear model. Islanded speed regulation and grid-connected droop response are presented as distinct operating modes.
+The mathematical model is a simplified local linearization, not a plant-specific governor design. Islanded speed regulation and grid-connected droop response are treated as distinct operating modes. No plant-specific performance data or parameters are invented.
 
 ## Source and outputs
 
-- Source: `final-requirement.typ`
-- Build script: `build.sh`
-- PDF output: `build/control-engineering/research/final-requirement/pdf/final-requirement.pdf`
-- Page previews: `build/control-engineering/research/final-requirement/previews/`
-- Extracted text: `build/control-engineering/research/final-requirement/text/final-requirement.txt`
-- Embedded-font report: `build/control-engineering/research/final-requirement/text/final-requirement-fonts.txt`
+- Typst source: \`final-requirement.typ\`
+- Reproducible build: \`build.sh\`
+- PDF: \`build/control-engineering/research/final-requirement/pdf/final-requirement.pdf\`
+- Page previews: \`build/control-engineering/research/final-requirement/previews/\`
+- Extracted text: \`build/control-engineering/research/final-requirement/text/final-requirement.txt\`
+- Embedded-font report: \`build/control-engineering/research/final-requirement/text/final-requirement-fonts.txt\`
 
-## Reproducible build
+## Formatting and build
 
-The build requires Typst, Poppler utilities (`pdfinfo`, `pdftoppm`, `pdftotext`, and `pdffonts`), and Typst's built-in Libertinus Serif default font.
+The document uses A4 paper, 2 cm page margins, a 1 cm inset page border, Roboto at 12 pt with 50% stretch, and a filled six-cell identity/course/date table. Ordinary text uses one size; emphasis and structural hierarchy use bold and paragraph organization.
 
-From the repository root:
+The build requires Typst, Poppler utilities, and the Roboto font. From the repository root:
 
-```bash
+\`\`\`bash
 bash subjects/control-engineering/research/final-requirement/build.sh
-```
+\`\`\`
 
-The script compiles the Typst source, verifies that the PDF uses Typst's default Libertinus Serif font, checks the required assignment sections and key DOI strings in extracted text, renders every PDF page to PNG, and checks that the preview count matches the PDF page count.
+The build compiles the source, verifies the embedded font, checks required assignment sections and citation identifiers, renders every page, and verifies that the preview count matches the PDF page count.
 
 ## Technical model boundaries
 
@@ -37,6 +37,6 @@ The script compiles the Typst source, verifies that the PDF uses Typst's default
 - Grid-connected primary response is represented through permanent droop; system-frequency dynamics require an appropriate network equivalent.
 - Gate position/rate limits, hydraulic transients, long-penstock wave travel, and reservoir water availability remain operating constraints.
 
-## GitHub Actions build
+## GitHub Actions
 
-The dedicated workflow at `.github/workflows/build-francis-turbine-paper.yml` builds this paper on pushes to the candidate branch and on pull requests targeting `main`. It installs Typst and Poppler utilities, runs `build.sh`, and uploads the PDF, page previews, extracted text, and font report as an artifact. On a successful push to `research/issue-35-hydroelectric-governing`, it commits those generated outputs under `build/control-engineering/` to this candidate branch only. Pull-request builds do not write generated files. The workflow does not modify or replace the Experiment 10 build workflow.
+The dedicated workflow \`.github/workflows/build-francis-turbine-paper.yml\` builds the paper on pushes to its candidate branches, on pull requests targeting \`main\`, and by manual dispatch. It installs Roboto and Poppler, runs \`build.sh\`, and uploads the PDF, previews, extracted text, and font report. Generated outputs are published to the candidate branch after a successful push build. The Experiment 10 workflow remains separate.
