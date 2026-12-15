@@ -1,7 +1,0 @@
-name                                 type              encoding         emb sub uni object ID
------------------------------------- ----------------- ---------------- --- --- --- ---------
-DFGVSC+LibertinusSerif-Bold-Identity-H CID Type 0C       Identity-H       yes yes yes    340  0
-AATKOY+LibertinusSerif-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes    343  0
-XPNJNA+LibertinusSerif-Italic-Identity-H CID Type 0C       Identity-H       yes yes yes    346  0
-KYLYFM+NewCMMath-Book-Identity-H     CID Type 0C       Identity-H       yes yes yes    349  0
-DTFMLN+DejaVuSansCondensed           CID TrueType      Identity-H       yes yes yes    352  0
