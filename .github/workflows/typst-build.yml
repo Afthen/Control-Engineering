@@ -56,12 +56,28 @@ jobs:
           PDF="build/me-lab-2/assignments/experiment-10/pdf/experiment-10.pdf"
           PREVIEWS="build/me-lab-2/assignments/experiment-10/previews"
 
-          mkdir -p "$(dirname "$PDF")" "$PREVIEWS"
+          TEXT="build/me-lab-2/assignments/experiment-10/text/experiment-10.txt"
+          FONTS="build/me-lab-2/assignments/experiment-10/text/experiment-10-fonts.txt"
+          mkdir -p "$(dirname "$PDF")" "$PREVIEWS" "$(dirname "$TEXT")"
+          rm -f "$PREVIEWS"/page-*.png
           typst compile --root . "$SOURCE" "$PDF"
           pdfinfo "$PDF"
+          pdftotext -layout "$PDF" "$TEXT"
+          pdffonts "$PDF" > "$FONTS"
           pdftoppm -png -r 120 "$PDF" "$PREVIEWS/page"
 
           test -s "$PDF"
+          grep -qi 'Roboto' "$FONTS"
+          if grep -Eqi 'RobotoCondensed|LibertinusSerif' "$FONTS"; then
+            echo 'PDF unexpectedly embeds a substitute font.' >&2
+            exit 1
+          fi
+          for required in 'Activity 15' 'EXPERIMENT NO. 10' 'Definition of Terms' 'Flash Point and Fire Point' 'Apparatus and Testing Methods' 'Acidity of Lubricants' 'Engineering Applications and Analysis' 'Standards and Technical References' 'Conclusion' 'References' 'ASTM D92-24' 'ASTM D664-24'; do
+            grep -Fqi "$required" "$TEXT" || {
+              echo "Required assignment content missing from PDF: $required" >&2
+              exit 1
+            }
+          done
           test -s "$PREVIEWS/page-01.png"
           PAGE_COUNT="$(pdfinfo "$PDF" | awk '/^Pages:/ {print $2}')"
           PREVIEW_COUNT="$(find "$PREVIEWS" -maxdepth 1 -type f -name 'page-*.png' | wc -l)"
@@ -79,6 +95,7 @@ jobs:
           path: |
             build/me-lab-2/assignments/experiment-10/pdf/experiment-10.pdf
             build/me-lab-2/assignments/experiment-10/previews/
+            build/me-lab-2/assignments/experiment-10/text/
           if-no-files-found: error
           retention-days: 30
 
