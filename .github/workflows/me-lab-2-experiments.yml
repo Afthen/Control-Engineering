@@ -52,21 +52,19 @@ jobs:
       - name: Install PDF inspection tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes poppler-utils unzip
+          sudo apt-get install --yes poppler-utils
 
       - name: Install Roboto Flex variable font
         shell: bash
         run: |
           set -euo pipefail
-          archive_url="https://github.com/googlefonts/roboto-flex/releases/download/3.200/roboto-flex-fonts.zip"
-          curl --fail --location --silent --show-error "$archive_url" --output /tmp/roboto-flex-fonts.zip
-          mkdir -p /tmp/roboto-flex /home/runner/.local/share/fonts
-          unzip -q /tmp/roboto-flex-fonts.zip -d /tmp/roboto-flex
-          font_file="$(find /tmp/roboto-flex -type f -name 'RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf' -print -quit)"
-          test -n "$font_file"
-          install -m 644 "$font_file" /home/runner/.local/share/fonts/RobotoFlex-Variable.ttf
-          fc-cache --force /home/runner/.local/share/fonts
-
+          font_url="https://raw.githubusercontent.com/google/fonts/main/ofl/robotoflex/RobotoFlex%5BGRAD%2Copsz%2Cslnt%2Cwdth%2Cwght%5D.ttf"
+          font_dir="/home/runner/.local/share/fonts"
+          mkdir -p "$font_dir"
+          curl --fail --location --silent --show-error "$font_url" --output "$font_dir/RobotoFlex-Variable.ttf"
+          test -s "$font_dir/RobotoFlex-Variable.ttf"
+          fc-cache --force "$font_dir"
+          fc-scan --format 'Family: %{family}\\nStyle: %{style}\\n' "$font_dir/RobotoFlex-Variable.ttf"
       - name: Verify Roboto Flex width axis and build all reports
         shell: bash
         run: |
