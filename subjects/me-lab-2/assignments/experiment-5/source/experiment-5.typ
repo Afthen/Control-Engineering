@@ -156,11 +156,11 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 #pagebreak()
 
-*VIII. CONCLUSION*
+*VII. CONCLUSION*
 
 The devices studied illustrate the main energy-conversion paths used in mechanical engineering. Combustion devices convert fuel energy into heat; motors convert electrical energy into shaft work; generators convert shaft work into electricity; turbines and engines convert steam or fuel energy into mechanical power; and pumps, compressors, and blowers transfer mechanical work to fluids. Their capacities must be expressed in terms of the useful output, such as shaft power, electrical output, steam production, or fluid flow and pressure. Friction, electrical resistance, turbulence, leakage, and heat transfer reduce the useful output in every real machine.
 
-*IX. REFERENCES*
+*VIII. REFERENCES*
 
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
