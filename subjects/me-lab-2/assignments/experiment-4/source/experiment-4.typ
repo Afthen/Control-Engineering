@@ -11,6 +11,10 @@
 3. Record the normal operating pressures and air and coil temperatures of the trainer.
 4. Diagnose simulated faults by comparing pressure, temperature, and protection-switch indications with the normal operating baseline.
 
+
+
+*Submission basis.* The trainer was not operated for this submission. Accordingly, no normal-condition baseline or simulated-fault readings are available, and no fault is presented as having been observed. The refrigeration-cycle explanation and fault discussion are analytical: they describe the expected effects and the measurements that an operator would use to assess each condition. Any specified switch settings are equipment reference values, not readings taken during a test.
+
 *II. EQUIPMENT AND TECHNICAL OVERVIEW*
 
 The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, February 2021. It is a bench-mounted vapour-compression refrigeration system using R134a refrigerant. The unit has a nominal overall size of 940 mm x 530 mm x 365 mm. The electrical supply and protection arrangement must be checked against the nameplate and the trainer manual before use.
