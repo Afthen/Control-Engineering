@@ -38,6 +38,17 @@
     *#title*
   ]
 
+  table(
+    columns: 3,
+    align: (left + top),
+    [Malgapo, Mark Justin],
+    [Eulogio "Amang" Rodriguez Institute of Science and Technology],
+    [#experiment],
+    [BSME 4A],
+    [Control Engineering],
+    [December 11, 2026],
+  )
+
   set align(left)
   doc
 }
