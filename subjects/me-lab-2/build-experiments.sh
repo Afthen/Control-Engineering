@@ -26,7 +26,7 @@ for n in 1 2 3 4 5 6 7; do
   metadata="${output}/text/${id}-pdfinfo.txt"
 
   test -s "$source" || { echo "Missing source: $source" >&2; exit 1; }
-  if grep -Eq '\\]\\(https?://' "$source"; then
+  if grep -Fq '](' "$source"; then
     echo "$id contains Markdown-style links; use native Typst link syntax." >&2
     exit 1
   fi
