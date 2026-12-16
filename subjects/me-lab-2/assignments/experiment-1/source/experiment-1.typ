@@ -40,7 +40,7 @@ Therefore,
 
 $ x = 2 C_v sqrt(y h) $
 
-A plot of $x$ against $\sqrt{yh}$ should be approximately linear. If its best-fit gradient is $m$, then
+A plot of $x$ against $sqrt(y * h)$ should be approximately linear. If its best-fit gradient is $m$, then
 
 $ C_v = m / 2 $
 
@@ -65,7 +65,7 @@ Use SI units throughout the calculation. The horizontal and vertical coordinates
 7. Use the first point near the orifice as the coordinate reference, with $y=0$ at the initial jet centreline. Record all measured $x$ and $y$ values.
 8. Repeat the measurements at a second steady reservoir head.
 9. Repeat the complete measurement for the second orifice.
-10. Calculate $\sqrt{yh}$, plot $x$ against $\sqrt{yh}$, obtain the best-fit gradient, and calculate $C_v=m/2$ for each test condition.
+10. Calculate $sqrt(y * h)$, plot $x$ against $sqrt(y * h)$, obtain the best-fit gradient, and calculate $C_v=m/2$ for each test condition.
 
 *V. DATA SHEET*
 
@@ -73,7 +73,7 @@ Record the head and diameter for each orifice separately. Do not combine reading
 
 #table(
   columns: 7,
-  [Orifice], [Head \(h\) (m)], [Diameter \(d\) (m)], [Point], [\(x\) (m)], [\(y\) (m)], [\(\sqrt{yh}\) (m)],
+  [Orifice], [Head $h$ (m)], [Diameter $d$ (m)], [Point], [$x$ (m)], [$y$ (m)], [$sqrt(y * h)$ (m)],
   [1], [], [], [1], [0.05], [], [],
   [1], [], [], [2], [0.10], [], [],
   [1], [], [], [3], [0.15], [], [],
@@ -106,7 +106,7 @@ $ z = sqrt(y h) $
 
 $ C_v = x / (2 z) $
 
-For the graphical method, fit a straight line to $x$ versus $z=\sqrt{yh}$:
+For the graphical method, fit a straight line to $x$ versus $z=sqrt(y * h)$:
 
 $ x = m z + b \qquad C_v = m/2 $
 
