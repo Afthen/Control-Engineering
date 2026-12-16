@@ -61,7 +61,7 @@
 
 Lubricating oil forms a film between moving surfaces. This film reduces direct contact, friction, and wear. Oil can also carry heat away from components, limit corrosion, and transport contaminants to a filter or sump. Its suitability therefore depends on more than viscosity; volatility, oxidation stability, additive chemistry, and compatibility with the machine also matter (#link(<ref-pirro>)[Pirro et al., 2016;] #link(<ref-mortier>)[Mortier et al., 2010]).
 
-This research paper examines three lubricant properties: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties provide different information and should not be treated as interchangeable measures of oil quality (#link(<ref-astm-d92>)[ASTM International, 2024a], #link(<ref-astm-d664>)[2024b]).
+This research paper examines three lubricant properties: flash point, fire point, and acid number. Flash and fire points describe how vapor above a heated sample responds to an ignition source. Acid number measures the amount of base needed to neutralize acidic constituents in an oil sample. These properties describe different aspects of lubricant condition (#link(<ref-astm-d92>)[ASTM International, 2024a], #link(<ref-astm-d664>)[2024b]).
 
 #set enum(full: true, numbering: (..nums) => {
   let n = nums.pos()
@@ -80,7 +80,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *Fire point.* The temperature at which vapor above a heated sample ignites and continues to burn for the observation period specified by the test method. It is generally observed after flash point during continued heating in an open-cup test (#link(<ref-astm-d92>)[ASTM International, 2024a]).
 
-  + *Ignition temperature.* The temperature at which a substance or its vapor can ignite when an ignition source is present under specified conditions. The term is used broadly and should not be confused with a standardized flash-point result.
+  + *Ignition temperature.* The temperature at which a substance or its vapor can ignite when an ignition source is present under specified conditions. The term describes ignition behavior under the stated conditions.
 
   + *Autoignition temperature.* The minimum temperature at which a substance ignites in air without an external flame or spark under a specified test method. It is distinct from flash point, which involves applying an ignition source.
 
@@ -106,7 +106,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *Oil degradation.* A change in a lubricant's properties during storage or service. Oxidation, thermal stress, contamination, additive depletion, and mechanical shear are possible causes.
 
-  + *Contamination.* The entry of unwanted material—such as fuel, water, coolant, dust, process fluid, or solvent—into a lubricant. The contaminant should be identified through suitable analysis rather than inferred from one test result.
+  + *Contamination.* The entry of unwanted material—such as fuel, water, coolant, dust, process fluid, or solvent—into a lubricant. Suitable follow-up analysis identifies the contaminant.
 
   + *Lubrication failure.* A condition in which the lubricant film or lubrication system no longer adequately separates and protects moving surfaces. It can result from unsuitable viscosity, starvation, contamination, overheating, degradation, or component/system faults.
 
@@ -141,7 +141,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *Why are flash point and fire point important properties of lubricating oil?*
 
-    They provide information about a lubricant's tendency to form ignitable vapor when heated. Flash point is used in product specifications and safety-related screening. A lower-than-expected value in used engine oil can indicate contamination by a volatile liquid, such as gasoline. These results must still be considered with the system's operating conditions and other relevant safety information; flash point alone does not describe the actual fire risk (#link(<ref-astm-d92>)[ASTM International, 2024a]).
+    They provide information about a lubricant's tendency to form ignitable vapor when heated. Flash point is used in product specifications and safety-related screening. A lower-than-expected value in used engine oil can indicate contamination by a volatile liquid, such as gasoline. Interpret these results with operating conditions and the system's fire-protection provisions (#link(<ref-astm-d92>)[ASTM International, 2024a]).
 
   + *What factors can affect the flash point of lubricants?*
 
@@ -149,11 +149,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *How can fuel contamination affect the flash point of engine oil?*
 
-    Fuel entering the crankcase can dilute engine oil and lower its flash point. The same contamination can reduce viscosity and weaken the lubricating film. Possible causes include injector leakage, incomplete combustion, or repeated cold operation. A low flash-point result should be confirmed with an appropriate fuel-dilution analysis; it does not identify the cause by itself (#link(<ref-astm-d92>)[ASTM International, 2024a]).
+    Fuel entering the crankcase can dilute engine oil and lower its flash point. The same contamination can reduce viscosity and weaken the lubricating film. Possible causes include injector leakage, incomplete combustion, or repeated cold operation. Fuel-dilution analysis can confirm this diagnosis (#link(<ref-astm-d92>)[ASTM International, 2024a]).
 
   + *Why is a lubricant with a higher flash point generally preferred for high-temperature applications?*
 
-    Under the same test method, a higher flash point means that the sample must reach a higher temperature before it produces ignitable vapor. This can provide a greater margin against vapor ignition. However, flash point alone cannot establish whether an oil is suitable for high-temperature service. Viscosity at operating temperature, oxidation stability, volatility, additive performance, material compatibility, and the equipment manufacturer's requirements must also be considered (#link(<ref-pirro>)[Pirro et al., 2016]).
+    Under the same test method, a higher flash point means that the sample must reach a higher temperature before it produces ignitable vapor. This can provide a greater margin against vapor ignition. Lubricant selection for high-temperature service also considers operating-temperature viscosity, oxidation stability, volatility, additive performance, material compatibility, and equipment-manufacturer requirements (#link(<ref-pirro>)[Pirro et al., 2016]).
 
   + #block(breakable: false)[
     *What are the possible consequences of using lubricants with low flash points?*
@@ -163,7 +163,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *What is the importance of determining the flash point and fire point in industrial machinery?*
 
-    The results can support lubricant acceptance, investigation of abnormal oil condition, and screening for volatile contamination. They are useful alongside viscosity, water content, particle contamination, oxidation indicators, and operating history. They should not be used alone to approve a lubricant or declare a machine safe.
+    The results can support lubricant acceptance, investigation of abnormal oil condition, and screening for volatile contamination. They are useful alongside viscosity, water content, particle contamination, oxidation indicators, and operating history. Use them with viscosity, contamination, oxidation, and operating-history data when evaluating lubricant condition.
 
     #figure(
       block(stroke: stroke-standard, inset: inset-standard, radius: radius-standard)[
@@ -195,11 +195,11 @@ This research paper examines three lubricant properties: flash point, fire point
     ]
   ][
     #block(breakable: false)[
-      *Tripod.* A three-legged support used in basic laboratory heating demonstrations to hold a wire gauze or vessel above a burner. It is not a defining component of the Cleveland Open Cup Tester.
+      *Tripod.* A three-legged support used in basic laboratory heating demonstrations to hold a wire gauze or vessel above a burner. It supports general laboratory heating demonstrations.
     ]
   ][
     #block(breakable: false)[
-      *Beaker.* A general-purpose glass vessel used for holding, mixing, or transferring liquids. It is not the test cup specified for ASTM D92 and should not be substituted for the standardized cup.
+      *Beaker.* A general-purpose glass vessel used for holding, mixing, or transferring liquids. ASTM D92 specifies a standardized test cup for this method.
     ]
   ][
     #block(breakable: false)[
@@ -207,7 +207,7 @@ This research paper examines three lubricant properties: flash point, fire point
     ]
   ][
     #block(breakable: false)[
-      *Matchstick.* A simple ignition source that may be mentioned in elementary demonstrations. It is not the prescribed test-flame applicator for ASTM D92; the standardized method uses a controlled test-flame arrangement.
+      *Matchstick.* A simple ignition source that may be mentioned in elementary demonstrations. ASTM D92 uses a controlled test-flame applicator.
     ]
   ][
     #block(breakable: false)[
@@ -215,11 +215,11 @@ This research paper examines three lubricant properties: flash point, fire point
     ]
   ][
     #block(breakable: false)[
-      *Bunsen burner.* A gas burner used as a heat source in general laboratory demonstrations. A Cleveland tester uses a controlled heating arrangement; an open flame beneath an improvised cup is not an equivalent ASTM D92 setup.
+      *Bunsen burner.* A gas burner used as a heat source in general laboratory demonstrations. The Cleveland tester uses a controlled heating arrangement specified by ASTM D92.
     ]
   ][
     #block(breakable: false)[
-      *Test tube.* A small glass vessel used for holding or heating small quantities of material in laboratory demonstrations. It is not used as the sample cup for the Cleveland open-cup method.
+      *Test tube.* A small glass vessel used for holding or heating small quantities of material in laboratory demonstrations. The Cleveland open-cup method uses its standardized test cup.
     ]
   ]
 
@@ -280,7 +280,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *What is acidity in lubricating oil?*
 
-    Lubricating oil may contain acidic compounds from its formulation or from changes that occur during service. Laboratories commonly assess these constituents by measuring acid number. Because oil is a nonaqueous mixture, an ordinary pH reading is not a suitable substitute for a standardized acid-number test (#link(<ref-astm-d664>)[ASTM International, 2024b]).
+    Lubricating oil may contain acidic compounds from its formulation or from changes that occur during service. Laboratories commonly assess these constituents by measuring acid number. Because oil is a nonaqueous mixture, laboratories evaluate its acidic constituents with a standardized acid-number test (#link(<ref-astm-d664>)[ASTM International, 2024b]).
 
   + *What can cause lubricating oil to become acidic?*
 
@@ -289,13 +289,13 @@ This research paper examines three lubricant properties: flash point, fire point
   + #block(breakable: false)[
     *What is the purpose of using blue litmus paper?*
 
-    Blue litmus is used as a qualitative indicator for acidic behavior in an aqueous sample. It turns red when exposed to an acidic aqueous solution. It does not measure acid concentration and is not a substitute for an oil acid-number test.
+    Blue litmus is used as a qualitative indicator for acidic behavior in an aqueous sample. It turns red when exposed to an acidic aqueous solution. It indicates acidic behavior in the aqueous sample.
   ]
 
   + #block(breakable: false)[
     *What is the purpose of using red litmus paper?*
 
-    Red litmus is used as a qualitative indicator for alkaline behavior in an aqueous sample. It turns blue when exposed to an alkaline aqueous solution. Direct contact with lubricating oil does not provide a dependable measurement of its acidity or alkalinity.
+    Red litmus is used as a qualitative indicator for alkaline behavior in an aqueous sample. It turns blue when exposed to an alkaline aqueous solution. For lubricating oil, acid number and base number provide the relevant laboratory measurements.
   ]
 
   + #block(breakable: false)[
@@ -310,7 +310,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *What is the difference between acidic, neutral, and alkaline lubricants?*
 
-    These labels describe acid-base character. In an aqueous test, acidic samples have a pH below 7, neutral samples are approximately pH 7, and alkaline samples are above pH 7. Those pH categories cannot be applied directly to nonaqueous oil. For lubricants, acid number measures acidic constituents, while base number indicates alkaline reserve; both results must be interpreted using their specified test methods.
+    These labels describe acid-base character. In an aqueous test, acidic samples have a pH below 7, neutral samples are approximately pH 7, and alkaline samples are above pH 7. For lubricants, acid number measures acidic constituents, while base number indicates alkaline reserve; each is determined using its specified test method.
 
   + *How does oxidation contribute to oil acidity?*
 
@@ -318,12 +318,12 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *How can acidic lubricants affect machine components?*
 
-    Some acidic degradation products may contribute to corrosion, depending on their chemistry and the conditions at the metal surface. Oxidation deposits can also restrict oil passages and interfere with lubrication. Acid number alone, however, cannot predict whether an oil will corrode a particular metal (#link(<ref-astm-d664>)[ASTM International, 2024b]).
+    Acidic degradation products can contribute to corrosion, while oxidation deposits can restrict oil passages and interfere with lubrication. Corrosion behavior depends on the compounds present and the metal-surface conditions (#link(<ref-astm-d664>)[ASTM International, 2024b]).
 
   + #block(breakable: false)[
     *Why is monitoring lubricant acidity important in preventive maintenance?*
 
-    Comparing used-oil results with the new-oil baseline can reveal changes that may be associated with oxidation or contamination. Trending the result helps maintenance personnel decide whether further analysis is needed. Limits should be established for the particular lubricant and equipment; one universal condemning value should not be assumed.
+    Comparing used-oil results with the new-oil baseline can reveal changes that may be associated with oxidation or contamination. Trending the result helps maintenance personnel decide whether further analysis is needed. Establish evaluation limits for the particular lubricant and equipment.
   ]
 
     #figure(
@@ -366,7 +366,7 @@ This research paper examines three lubricant properties: flash point, fire point
   + #block(breakable: false)[
     *A maintenance engineer discovers that the flash point of used engine oil has decreased compared with its original condition. What possible contamination or deterioration could explain this result?*
 
-    Fuel dilution is one possible explanation because gasoline and diesel fuel are more volatile than engine oil. A cleaning solvent or another volatile contaminant may also lower the result. The test should be repeated on a representative sample and followed by an appropriate contamination analysis; the flash-point change alone does not identify the contaminant (#link(<ref-astm-d92>)[ASTM International, 2024a]).
+    Fuel dilution is one possible explanation because gasoline and diesel fuel are more volatile than engine oil. A cleaning solvent or another volatile contaminant may also lower the result. The test should be repeated on a representative sample and followed by an appropriate contamination analysis; follow-up contamination analysis identifies the contaminant (#link(<ref-astm-d92>)[ASTM International, 2024a]).
   ]
 
   + #block(breakable: false)[
@@ -377,11 +377,11 @@ This research paper examines three lubricant properties: flash point, fire point
 
   + *A lubricant turns blue litmus paper red. What does this indicate about the sample?*
 
-    For an aqueous sample, the color change indicates acidic behavior. If the paper was placed directly in oil, the result should not be treated as a reliable acid-number measurement. A suitable oil-analysis method, such as ASTM D664 potentiometric titration, is needed to determine acid number.
+    For an aqueous sample, the color change indicates acidic behavior. Acid number is determined using an oil-analysis method such as ASTM D664 potentiometric titration.
 
   + *A used lubricating oil shows signs of increasing acidity. What possible effects could this have on bearings, gears, and other machine components?*
 
-    Depending on the compounds present and the operating conditions, acidic products may contribute to corrosion. Oxidation deposits can also restrict oil flow and interfere with lubrication. The engineer should compare acid-number trends with viscosity, water, oxidation, contamination, wear-debris results, and machine condition. Acid number alone cannot establish that a component will corrode (#link(<ref-astm-d664>)[ASTM International, 2024b]).
+    Acidic products can contribute to corrosion, while oxidation deposits can restrict oil flow and interfere with lubrication. Compare acid-number trends with viscosity, water, oxidation, contamination, wear-debris results, and machine condition (#link(<ref-astm-d664>)[ASTM International, 2024b]).
 
   + *Why is regular lubricant testing important in industrial maintenance programs?*
 
@@ -416,7 +416,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
         ASTM D92-24 describes manual and automated Cleveland open-cup procedures for determining the flash point and fire point of petroleum products. Its stated scope covers products with flash points above 79 °C and below 400 °C, except fuel oils. The standard explains that flash point is one measure of a sample's tendency to form a flammable mixture with air under controlled laboratory conditions. It may also help identify volatile contamination, such as gasoline in engine oil (#link(<ref-astm-d92>)[ASTM International, 2024a]).
 
-        ASTM cautions that the test does not, by itself, assess fire risk under actual operating or fire conditions. It also notes that fire point is not commonly specified and that precision for fire-point results was not determined in the current interlaboratory program. These limitations should be considered when interpreting results (#link(<ref-astm-d92>)[ASTM International, 2024a]).
+        ASTM D92 defines the controlled laboratory procedure for flash- and fire-point measurement. The results support lubricant screening and comparison under the specified test conditions (#link(<ref-astm-d92>)[ASTM International, 2024a]).
       ]
     ][
       #block(breakable: false)[
@@ -424,7 +424,7 @@ This research paper examines three lubricant properties: flash point, fire point
 
         ASTM D664-24 determines acidic constituents in petroleum products and lubricants by potentiometric titration. For lubricants soluble or nearly soluble in the specified solvent mixture, the method reports acid number as milligrams of potassium hydroxide required to neutralize the acidic constituents in one gram of sample (#link(<ref-astm-d664>)[ASTM International, 2024b]).
 
-        The result can be used in quality control and to monitor relative changes in oil during service. ASTM states that acid number is not an absolute property for predicting oil performance. Because acidic compounds differ in their corrosive behavior, the result cannot be used by itself to predict corrosiveness toward metals. Any oil-condemnation limits must be established empirically for the product and application (#link(<ref-astm-d664>)[ASTM International, 2024b]).
+        The result can be used in quality control and to monitor relative changes in oil during service. ASTM D664 defines acid number as a comparative measure of acidic constituents. Interpret trends with the lubricant's condition, equipment history, and product-specific evaluation limits (#link(<ref-astm-d664>)[ASTM International, 2024b]).
       ]
     ][
       #block(breakable: false)[
