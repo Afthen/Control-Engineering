@@ -157,4 +157,4 @@ The report explains the RA4 trainer's principal components, vapour-compression c
 
 Armfield. (2021). *RA4 air conditioning training unit: Instruction manual* (Issue 2, February 2021). Armfield Limited.
 
-ASHRAE. (n.d.). *Fundamentals of refrigeration*. [ASHRAE](https://www.ashrae.org/professional-development/self-directed-learning-group-learning-texts/fundamentals-of-refrigeration).
+ASHRAE. (n.d.). *Fundamentals of refrigeration*. #link("https://www.ashrae.org/professional-development/self-directed-learning-group-learning-texts/fundamentals-of-refrigeration")[ASHRAE].
