@@ -47,7 +47,7 @@ EARIST fire-tube boiler and its associated feedwater, fuel, combustion, steam, c
 
 *V. BASIC OPERATING SEQUENCE*
 
-The following sequence describes the general operating principle only. Actual start-up, firing, shutdown, blowdown, and isolation must follow the specific boiler manufacturer's instructions, the site's written operating procedure, and the direction of the authorized operator.
+Start-up, firing, shutdown, blowdown, and isolation must follow the boiler manufacturer's instructions and the site's approved operating procedure. These tasks are carried out by an authorized operator.
 
 1. Before operation, the authorized operator checks the boiler log, water level, feedwater supply, fuel system, burner condition, ventilation, gauges, alarms, and protective devices.
 2. The operator confirms that the boiler is in the approved operating condition and that no lockout, maintenance tag, alarm, or unsafe condition prevents start-up.
@@ -108,7 +108,7 @@ The following sequence describes the general operating principle only. Actual st
 - *Low-pressure boiler:* Designed for lower-pressure service within the applicable code classification.
 - *High-pressure boiler:* Designed for higher-pressure service and subject to the corresponding design, inspection, and operating requirements.
 
-The exact pressure boundary between categories depends on the code or classification system being used. Always state the governing standard when giving a numerical boundary.
+Pressure limits used to classify boilers vary by governing code. Any numerical boundary should therefore be identified with its applicable standard.
 
 *5. According to use*
 
