@@ -13,8 +13,6 @@
 
 
 
-*Submission basis.* This report is a reference-based technical study. The listed devices are explained using established operating principles and published technical information; no equipment inspection, operation, or performance measurement is claimed. Where a specific model rating is required, it must be taken from that model's nameplate or manufacturer documentation rather than inferred from a generic device description.
-
 *II. INTRODUCTION AND ENERGY CONCEPTS*
 
 Energy is the capacity of a system to produce a change or perform work. In engineering equipment, energy is transferred or converted between chemical, thermal, mechanical, electrical, pressure, and radiant forms. Energy is conserved: a machine does not create energy, but converts energy supplied to it into a useful output and other forms such as heat, sound, and vibration.
@@ -25,7 +23,7 @@ Machine capacity depends on the model, design, and operating conditions. It must
 
 *III. DEVICES COVERED*
 
-The assignment lists the following devices for study. Because the equipment was not physically inspected for this submission, no specific model, manufacturer, nameplate rating, or operating condition is assigned to any item.
+The assignment lists the following devices for study. Their construction, operating principles, energy inputs, useful outputs, and applications are discussed in the sections that follow.
 
 1. Matches.
 2. Blowtorch.
@@ -142,7 +140,7 @@ This discussion is a reference-based explanation of the equipment. It does not c
 
 *VII. CONCLUSION*
 
-The report describes the construction, operating principles, energy inputs, useful outputs, and applications of the fifteen listed devices. It distinguishes the major energy-conversion paths and explains why real machines have losses between input and useful output. Since the equipment was not inspected or operated for this submission, no physical observations or nameplate readings are claimed. Specific equipment ratings should be included only when supported by a verified nameplate or manufacturer source.
+The fifteen devices illustrate several forms of energy conversion, including the conversion of thermal, electrical, chemical, and mechanical energy into useful work or output. Their operating principles show how design and operating conditions affect efficiency, while unavoidable mechanical, thermal, and electrical losses reduce the useful output of real machines.
 
 *VIII. REFERENCES*
 
