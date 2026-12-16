@@ -19,6 +19,7 @@
   )
 )
 #set text(stretch: 50%, size: 12pt, lang: "en")
+#show math.equation: set text(stretch: 100%)
 #set par(justify: true)
 #set heading(numbering: none, outlined: true)
 #show heading: set text(size: 12pt, weight: "bold")
@@ -96,16 +97,16 @@ A Francis turbine is a reaction turbine and is commonly selected for medium-head
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Simplified energy-conversion path*]
-    #node("Reservoir", "Stored water at elevation; finite energy inventory")
+    #node("Reservoir", "Stored water at elevation")
     #align(center)[↓]
-    #node("Intake and penstock", "Water conveyance; head losses and water-column inertia")
+    #node("Intake and penstock", "Water conveyed under pressure")
     #align(center)[↓]
     #node("Francis turbine", "Wicket gates regulate flow; runner develops shaft torque")
     #align(center)[↓]
     #node("Shaft and synchronous generator", "Mechanical power converted to electrical power")
     #align(center)[↓]
-    #node("Switchyard and grid / local load", "Electrical output delivered subject to synchronization and dispatch")
-    #align(center)[#text(style: "italic")[Water exits through the draft tube to the tailrace; this return path is omitted from the energy-conversion chain.]]
+    #node("Switchyard and grid / local load", "Electrical power delivered to the grid or local load")
+    #align(center)[#text(style: "italic")[Water exits through the draft tube to the tailrace.]]
   ],
   caption: [Functional path of a conventional reservoir-based Francis hydroelectric unit.]
 )
@@ -118,19 +119,19 @@ where $rho$ is water density, $g$ is gravitational acceleration, $Q$ is volumetr
 
 $P_e = rho g Q H_n eta_t eta_g,$
 
-where $eta_t$ and $eta_g$ are turbine and generator efficiencies. These expressions are steady-state energy relationships; they do not by themselves describe transient governor behavior. During a disturbance, flow and head cannot change instantaneously because the water column has inertia and the conduit has hydraulic compliance. Detailed Francis-turbine models may also include penstock elasticity, water compressibility, surge-tank dynamics, and distributor-actuator position control (Pennacchi et al., 2012).
+where $eta_t$ and $eta_g$ are turbine and generator efficiencies. These expressions describe steady-state energy conversion. Transient response is shaped by water-column inertia, conduit compliance, penstock elasticity, water compressibility, surge-tank dynamics, and distributor-actuator motion (Pennacchi et al., 2012).
 
 == 3.2 Turbine-governing equipment
 
 A modern electro-hydraulic governor typically contains a speed or frequency measurement channel, a controller, a hydraulic power unit, a pilot or proportional valve, a servomotor, and mechanical linkages to the wicket gates. The controller compares a reference with the measured variable and calculates a gate-position command. The hydraulic servo supplies the force needed to move the guide-vane mechanism against hydraulic loading. Gate-position feedback may be used in an inner actuator loop, while speed/frequency or power feedback closes the outer governing loop. UNIDO/INSHP (2019) describes microcomputer-based governor control with parallel PID structure and auxiliary functions such as frequency tracking for synchronization, fault detection, manual/automatic transfer, and partial fault tolerance.
 
-The guide vanes are not simply an on/off valve. Their opening is constrained by minimum and maximum positions, opening and closing rates, turbine operating maps, cavitation limits, vibration zones, and water-hammer considerations. A fast gate movement may improve the immediate response but can create unacceptable pressure transients in the waterway. The governor therefore operates within rate and position limits rather than commanding arbitrary changes.
+The guide vanes regulate flow continuously within defined position and rate ranges. Their operating limits account for turbine maps, cavitation, vibration, and water-hammer pressure. Governor tuning balances response speed with pressure transients and mechanical loading.
 
 = 4. Control Engineering Principles
 
 == 4.1 Open-loop and closed-loop control
 
-In open-loop operation, a gate command is issued without correcting it from the measured speed, frequency, or power response. For example, an operator could command a predetermined wicket-gate opening based on an expected load. This may be adequate for a limited manual procedure or a steady operating point, but it cannot automatically reject an unexpected load change, head variation, or modeling error. The resulting speed and power depend on the actual hydraulic and electrical conditions.
+In open-loop operation, a predetermined gate command is issued without feedback from measured speed, frequency, or power. The resulting output follows the actual hydraulic and electrical conditions, so unexpected load changes, head variations, and model errors are not automatically corrected.
 
 In closed-loop governing, the controller continuously compares the measured output with a reference. The error drives the controller and hydraulic actuator, which changes gate opening and turbine torque. The resulting speed, frequency, or power is measured again. This feedback compensates for disturbances and variations in the plant, provided that sensors, actuator authority, tuning, and operating limits are adequate.
 
@@ -142,13 +143,13 @@ For a grid-connected synchronous unit, the electrical network fixes the steady s
 
 == 4.3 Simplified transfer-function model
 
-A transfer function relates the Laplace transform of an output deviation to an input deviation under zero initial conditions. For control design, hydro-turbine models are commonly linearized around a steady operating point. Their parameters therefore describe small deviations near that operating condition; they should not be treated as globally valid nonlinear equations. Koritarov et al. (2013) emphasize that linear hydro models are suitable for small-signal studies and that water-column time constants vary with loading. A new operating point may require updated model parameters.
+A transfer function relates the Laplace transform of an output deviation to an input deviation under zero initial conditions. Hydro-turbine models are linearized around a steady operating point and describe small-signal behavior near that point. Water-column time constants vary with loading, so model parameters are updated when the operating point changes (Koritarov et al., 2013).
 
 A simplified actuator model is a first-order lag:
 
 #align(center)[$ G_y(s) = frac(Delta Y(s), U(s)) = frac(1, T_y s + 1), $]
 
-where $U(s)$ is the governor's normalized command, $Delta Y(s)$ is the wicket-gate position deviation, and $T_y$ is an effective servomotor/actuator time constant. This approximation ignores explicit rate and position saturation; a practical implementation must include those limits.
+where $U(s)$ is the governor's normalized command, $Delta Y(s)$ is the wicket-gate position deviation, and $T_y$ is the effective servomotor time constant. The physical actuator applies gate-position and gate-rate limits.
 
 For a rigid-water-column approximation, the classical linearized penstock/turbine relationship used in hydro-governor simulation is
 
@@ -162,7 +163,7 @@ For the rigid-water-column approximation, the operating-point water starting tim
 
 where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll casing, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w, "lin")$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w, "lin") = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
 
-This lumped model is not sufficient for every waterway. The pressure-wave travel time is approximately $T_e = L/a$, where $a$ is the pressure-wave velocity. When wave travel time approaches roughly one-quarter of the water starting time, reflected pressure waves become significant and the classical lumped $T_w$ model should not be used alone; penstock elasticity, water compressibility, and surge-tank dynamics may need explicit representation (Koritarov et al., 2013; IEEE, 2011).
+The pressure-wave travel time is approximately $T_e = L/a$, where $a$ is the pressure-wave velocity. When this travel time approaches one-quarter of the water starting time, reflected pressure waves become significant. The model then includes penstock elasticity, water compressibility, and surge-tank dynamics (Koritarov et al., 2013; IEEE, 2011).
 
 For the rotating unit, a per-unit swing equation is
 
@@ -178,7 +179,7 @@ A proportional-integral controller is used here as a teaching representation:
 
 #align(center)[$ G_c(s) = K_p + frac(K_i, s), $]
 
-where $K_p$ and $K_i$ are the proportional and integral gains. This is not a claim that every hydro plant uses a PI controller; published hydro-governor models include different combinations of droop, lead-lag compensation, filtering, PID action, feedback, and nonlinear limits (Koritarov et al., 2013).
+where $K_p$ and $K_i$ are the proportional and integral gains. Hydro-governor implementations combine droop, lead-lag compensation, filtering, PID action, feedback, and nonlinear limits according to the plant design (Koritarov et al., 2013).
 
 For the islanded speed-control case, assume negative unity feedback and define the forward-path loop gain as
 
@@ -192,33 +193,33 @@ while the transfer function from an electrical-power disturbance to speed is
 
 #align(center)[$ T_(omega P_e)(s) = frac(Delta Omega(s), Delta P_e(s)) = -frac(G_g(s), 1 + L(s)). $]
 
-The characteristic equation is $1 + L(s) = 0$. For this local linear model, asymptotic closed-loop stability requires every characteristic root (closed-loop pole) to lie in the left half of the complex $s$-plane. Pole locations depend on controller gains and the actuator, water-column, turbine, and generator parameters. This criterion does not prove safe nonlinear operation during large load rejection, gate saturation, or water-hammer events.
+The characteristic equation is $1 + L(s) = 0$. The local linear model is asymptotically stable when every characteristic root (closed-loop pole) lies in the left half of the complex $s$-plane. Pole locations depend on controller gains and the actuator, water-column, turbine, and generator parameters; nonlinear disturbance analysis addresses large load rejection, gate saturation, and water-hammer events.
 
-The generator swing block $G_g(s)$ belongs to the islanded frequency-response model above. It must not be carried unchanged into a strong-grid model as though the unit independently sets grid frequency. In grid-connected primary control, a simplified droop command is $Delta P_c(s) = Delta P_r(s) - Delta omega_g(s)/R$, where $R$ is permanent speed droop and $Delta omega_g$ is the measured per-unit grid-frequency deviation. The grid/network determines the frequency response; the governor changes the unit's mechanical-power contribution. A detailed grid-connected stability model must include an appropriate network or equivalent-system model.
+The generator swing block $G_g(s)$ describes the islanded frequency-response model. For grid-connected primary control, the droop command is $Delta P_c(s) = Delta P_r(s) - Delta omega_g(s)/R$, where $R$ is permanent speed droop and $Delta omega_g$ is the measured per-unit grid-frequency deviation. The governor changes the unit's mechanical-power contribution, while the interconnected network determines system frequency. Grid-connected stability analysis therefore includes the network or an equivalent-system model.
 
-A practical hydro governor may include droop compensation, derivative filtering, transient compensation, deadband, gate limits, anti-windup, and additional feedback paths. The PIDGOV family of models documented by Koritarov et al. (2013) includes electro-hydraulic controller terms, gate servo dynamics, water time constant, turbine damping, and gate-position or electrical-power feedback. The simplified PI expression here is therefore a teaching model, not a claim that every plant uses this exact controller.
+A practical hydro governor combines droop compensation, derivative filtering, transient compensation, deadband, gate limits, anti-windup, and feedback paths as required by the plant. The PIDGOV family documented by Koritarov et al. (2013) represents electro-hydraulic controller terms, gate-servo dynamics, water time constant, turbine damping, and gate-position or electrical-power feedback. The PI controller above provides the basis for the simplified loop model.
 
 For an islanded unit, the conceptual loop is formed by the controller, actuator, turbine, and generator, with speed feedback and electrical load as a disturbance. For a grid-connected unit, the same turbine and actuator dynamics remain, but the primary-control input includes frequency deviation through permanent droop, while the grid and other generators determine the system frequency response. A plant-level power reference may be added as a separate input.
 
 == 4.4 Block-diagram representation
 
-The two operating modes require different outer-loop interpretations. The diagrams below separate the islanded generator-speed loop from grid-connected droop response rather than treating them as one interchangeable feedback system.
+The diagrams show the islanded generator-speed loop and the grid-connected droop-response loop separately.
 
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Islanded operation — speed/frequency regulation*]
     #node("Speed reference and summing junction", "Error: Δω_ref − measured Δω")
     #align(center)[↓]
-    #node("PI governor controller", "G_c(s); controller output is subject to limits")
+    #node("PI governor controller", "G_c(s); calculates the gate command")
     #align(center)[↓]
-    #node("Hydraulic servo and wicket gates", "G_y(s); position and rate limits")
+    #node("Hydraulic servo and wicket gates", "G_y(s); positions the guide vanes")
     #align(center)[↓]
     #node("Penstock and Francis turbine", "G_t(s); water inertia and inverse response")
     #align(center)[↓]
     #node("Synchronous generator", "G_g(s); ΔP_m − ΔP_e drives rotor acceleration")
     #align(center)[↓]
     #node("Measured rotor speed / frequency", "↶ Negative speed feedback: measured Δω returns to the summing junction")
-    #align(center)[#text(style: "italic")[Electrical load change ΔP_e enters at the generator power-balance summing point.]]
+    #align(center)[#text(style: "italic")[Electrical load changes affect the generator power balance.]]
   ],
   caption: [Simplified islanded speed-control loop. The generator swing dynamics are part of the controlled plant.]
 )
@@ -228,13 +229,13 @@ The two operating modes require different outer-loop interpretations. The diagra
     #align(center)[*Grid-connected operation — primary frequency response*]
     #node("Power reference and droop summing junction", "Governor command includes −Δω_grid / R")
     #align(center)[↓]
-    #node("Governor controller and hydraulic servo", "Control compensation and gate-rate / position limits")
+    #node("Governor controller and hydraulic servo", "Control compensation and gate actuation")
     #align(center)[↓]
     #node("Wicket gates and Francis turbine", "Water flow is adjusted to change turbine torque")
     #align(center)[↓]
     #node("Mechanical-power response", "ΔP_m changes the unit's active-power contribution")
     #align(center)[↓]
-    #node("Synchronous generator and interconnected grid", "Grid/network dynamics determine the frequency response")
+    #node("Synchronous generator and interconnected grid", "Mechanical power supports the interconnected system")
     #align(center)[↺ #text(style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
   ],
   caption: [Simplified grid-connected governor droop response. The network, not an individual unit, determines system frequency.]
@@ -246,13 +247,13 @@ A stable governing system produces bounded responses that settle after a bounded
 
 Stability depends on the combined dynamics of the controller, actuator, water column, turbine, generator inertia, and electrical network. Increasing controller gain may reduce the initial error but can also increase overshoot and oscillation. Integral action can eliminate steady-state error in an islanded speed-control loop, but excessive integral gain may cause slow oscillations or windup when the gate reaches a limit. Derivative action can add damping but amplifies measurement noise unless filtered. Droop provides a proportional relationship between frequency deviation and power response and supports stable sharing among multiple grid-connected generating units.
 
-The water-column transfer function contains a non-minimum-phase zero, while the actuator and generator add lag. The lumped water-column approximation also omits reflected pressure waves; for a long waterway, the wave travel time must be compared with the water starting time. These features limit how aggressively the governor can be tuned. More detailed Francis-turbine studies model penstock elasticity, water compressibility, surge tanks, and servo-actuator loops; Pennacchi et al. (2012) validated a detailed numerical model against measurements from a 75 MW Francis unit. Such work demonstrates why a simple transfer-function model is useful for explaining principles but insufficient for final plant-specific tuning. Stability should be assessed using an identified plant model, operating-point data, time-domain disturbance tests, and appropriate small-signal or nonlinear analysis.
+The water-column transfer function contains a non-minimum-phase zero, while the actuator and generator add lag. For long waterways, reflected pressure waves are evaluated by comparing wave travel time with water starting time. These dynamics shape governor tuning. Detailed Francis-turbine studies include penstock elasticity, water compressibility, surge tanks, and servo-actuator loops; Pennacchi et al. (2012) validated such a model against measurements from a 75 MW Francis unit. Plant-specific stability assessment uses identified operating-point data, time-domain disturbance tests, and small-signal or nonlinear analysis.
 
 = 5. Practical Application
 
 == 5.1 Performance and efficiency
 
-The governor allows the unit to follow dispatch commands and respond to load or grid-frequency changes by adjusting the guide-vane opening. In an islanded system, this supports frequency regulation. In a grid-connected system, droop response contributes to primary frequency control, while slower supervisory control can schedule active power. Proper control keeps the turbine near an efficient operating region while respecting head, flow, and power limits. It does not guarantee operation at peak efficiency under every condition: the best operating point shifts with net head, discharge, tailwater level, and turbine characteristics.
+The governor allows the unit to follow dispatch commands and respond to load or grid-frequency changes by adjusting the guide-vane opening. In an islanded system, this supports frequency regulation. In a grid-connected system, droop response contributes to primary frequency control, while slower supervisory control can schedule active power. Proper control keeps the turbine near its efficient operating region while respecting head, flow, and power limits. The optimum operating point shifts with net head, discharge, tailwater level, and turbine characteristics.
 
 == 5.2 Reliability and protection
 
@@ -270,7 +271,7 @@ The Francis turbine-governor system is a clear mechanical-engineering applicatio
 
 Closed-loop governing is essential for automatic disturbance rejection. In islanded operation, the governor regulates unit speed and frequency. In grid-connected operation, the grid constrains synchronous speed, while droop control changes mechanical power in response to frequency deviations and plant-level controls adjust the power reference. These operating modes must be distinguished when describing the control objective.
 
-The simplified transfer functions in this paper explain the principal dynamics but are local linear approximations. The hydraulic turbine's inverse response, actuator limits, changing head, nonlinear turbine characteristics, and waterway pressure transients make tuning a coupled engineering problem. A real plant requires validated operating-point data and a model appropriate to its penstock, surge tank, turbine, generator, and grid connection.
+The transfer functions explain the principal dynamics through local linear approximations. The hydraulic turbine's inverse response, actuator limits, changing head, nonlinear turbine characteristics, and waterway pressure transients make tuning a coupled engineering problem. Plant-specific analysis uses validated operating-point data and a model representing its penstock, surge tank, turbine, generator, and grid connection.
 
 The following recommendations are made:
 
