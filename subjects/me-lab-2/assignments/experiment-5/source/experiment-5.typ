@@ -134,10 +134,6 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 5. The energy input to a real machine exceeds its useful output because some energy is dissipated through friction, electrical resistance, fluid turbulence, leakage, vibration, sound, and heat transfer to the surroundings. The first law of thermodynamics requires the energy balance to account for these losses and other energy transfers.
 
-6. The laboratory equipment cannot be identified as physically inspected for this submission, and no nameplate readings are available. Specific model ratings must therefore be supplied from verified manufacturer documentation or an actual nameplate record. Generic capacity descriptions in this report must not be treated as ratings of the particular laboratory equipment.
-
-This discussion is a reference-based explanation of the equipment. It does not claim that the listed devices were operated or measured during a laboratory session.
-
 *VII. CONCLUSION*
 
 The fifteen devices illustrate several forms of energy conversion, including the conversion of thermal, electrical, chemical, and mechanical energy into useful work or output. Their operating principles show how design and operating conditions affect efficiency, while unavoidable mechanical, thermal, and electrical losses reduce the useful output of real machines.
