@@ -68,20 +68,6 @@ The trainer demonstrates the four principal processes of a vapour-compression re
 3. *Expansion:* The TXV meters the liquid refrigerant through a restriction, reducing its pressure and temperature.
 4. *Heat absorption and evaporation:* The low-pressure refrigerant absorbs heat from the air in the evaporator and returns to the compressor as vapor.
 
-For an idealized steady cycle, the energy balance is
-
-$ dot(Q)_H = dot(Q)_L + dot(W)_C $
-
-where $dot(Q)_H$ is heat rejected at the condenser, $dot(Q)_L$ is heat absorbed at the evaporator, and $dot(W)_C$ is compressor input. The refrigeration coefficient of performance is
-
-$ "COP"_R = dot(Q)_L / dot(W)_C $
-
-The air-side temperature drop across the evaporator is
-
-$ Delta T_("evap") = T_("air,in") - T_("air,out") $
-
-A larger temperature drop alone does not establish a higher refrigeration capacity. Airflow rate and the air-side heat capacity rate must also be known.
-
 *IV. PROCEDURE*
 
 *A. Normal operation and baseline*
@@ -107,7 +93,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 #table(
   columns: 9,
-  table.header([Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [$Delta T_("evap")$ (deg C)], [Switch status L/M/H]),
+  table.header([Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [Switch status L/M/H]),
   [], [0], [], [], [], [], [], [], [],
   [], [5], [], [], [], [], [], [], [],
 )
@@ -134,7 +120,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 The trainer's three simulated faults are:
 
-1. *Blocked condenser outlet / high-pressure line restriction.* A restriction in the compressor discharge path impedes refrigerant flow and changes the high-side and low-side operating pressures. Compare gauge response and protection-switch indications with the baseline.
+1. *Blocked condenser / restriction at the compressor outlet high-pressure line.* A solenoid restricts refrigerant flow at the compressor outlet high-pressure line. Observe the high- and low-pressure gauges and the medium-, high-, and low-pressure switch indications.
 2. *TXV restriction.* Reduced refrigerant metering can starve the evaporator. Examine the low-side pressure, temperature response, and evaporator air-temperature difference. Do not diagnose the fault from one reading alone.
 3. *Condenser-fan isolation.* Reduced condenser airflow weakens heat rejection and can cause the high-side pressure and condenser temperature to rise. Observe the high-pressure protection response.
 
