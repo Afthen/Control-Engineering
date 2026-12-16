@@ -151,6 +151,8 @@ The assignment's fault labels are functional descriptions. Confirm the actual tr
 5. Test the RCD using the manufacturer's specified procedure and interval. The trainer brief specifies a monthly test using the TEST button.
 6. If the unit has been transported on its side or tilted, allow the manual's specified one-hour settling period before starting it.
 
+#pagebreak()
+
 *VIII. CONCLUSION*
 
 The report explains the RA4 trainer's principal components, vapour-compression cycle, operating variables, and diagnostic approach. The expected fault responses can be interpreted by comparing low-side and high-side pressures, temperatures, and protection-switch indications with a verified normal baseline. Since the trainer was not operated, no baseline readings, simulated-fault observations, or confirmed diagnoses are reported. The work is therefore a technical and analytical study rather than a record of completed fault testing.
