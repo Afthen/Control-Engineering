@@ -124,11 +124,9 @@ Use $g=9.81 "m"/"s"^2$, unless the laboratory specifies a locally measured value
 
 3. A constant head is required so that the driving pressure head remains approximately unchanged during each timed-volume measurement. If the head falls significantly while the volume is collected, the discharge also changes and the ratio $V/t$ becomes an average over a changing condition rather than a value at one defined head.
 
-4. The coefficients for the two orifices cannot be compared because no measurements were collected. In an actual test, compare the calculated coefficients together with their measurement uncertainty and repeatability. A small difference within the uncertainty range would not establish a meaningful performance difference.
+4. Differences between discharge coefficients should be interpreted together with measurement uncertainty and repeatability. A small difference within the uncertainty range does not establish a meaningful performance difference.
 
 5. The orifice area is $A_o=pi d^2/4$, so its relative uncertainty is approximately twice the relative uncertainty in diameter. For example, a 1 percent diameter uncertainty produces approximately a 2 percent area uncertainty. Since $C_d$ is inversely proportional to area when the measured discharge and head are fixed, an overestimated diameter produces an underestimated coefficient.
-
-The discussion above explains the expected physical relationships. It does not represent measured results from a completed test.
 
 *VIII. CONCLUSION*
 
