@@ -79,7 +79,7 @@ EARIST fire-tube boiler and its associated feedwater, fuel, combustion, steam, c
   #grid(columns: (1fr, 1fr), gutter: 6pt,
     [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Stack connection]]],
     [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Rear access cover]]],
-    [#box(width: 100%, height: 74pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Rear tube sheet#linebreak()○  ○  ○  ○#linebreak()○  ○  ○  ○#linebreak()○  ○  ○  ○]]],
+    [#box(width: 100%, height: 74pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Rear tube sheet#linebreak()o  o  o  o#linebreak()o  o  o  o#linebreak()o  o  o  o]]],
     [#box(width: 100%, height: 74pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Flue-gas passage#linebreak()Rear smoke box#linebreak()Inspection access]]],
     [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Drain connection]]],
     [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Flue-gas outlet]]],
