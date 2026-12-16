@@ -208,7 +208,7 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Islanded operation — speed/frequency regulation*]
-    #node("Speed reference and summing junction", [Error: $e(s) = Delta omega_ref(s) - Delta omega(s)$])
+    #node("Speed reference and summing junction", [Error: $e(s) = Delta omega_r(s) - Delta omega(s)$])
     #align(center)[↓]
     #node("PI governor controller", [$G_c(s)$; calculates the gate command])
     #align(center)[↓]
