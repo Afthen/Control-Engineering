@@ -16,7 +16,7 @@
     )
   )
   set text(
-    font: "Libertinus Serif",
+    font: "Roboto",
     stretch: 50%,
     size: 12pt,
   )
