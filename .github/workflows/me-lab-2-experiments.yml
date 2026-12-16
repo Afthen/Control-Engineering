@@ -44,6 +44,9 @@ jobs:
   build-experiments-1-7:
     name: Compile, render, and QA Experiments 1-7
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
