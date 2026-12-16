@@ -11,6 +11,10 @@
 3. Compare the experimental heating surface with the reference or rated value.
 4. Calculate the equivalent evaporation and theoretical heating surface associated with a 100 boiler-horsepower fire-tube boiler.
 
+
+
+*Submission basis.* The boiler inspection and dimensional survey were not conducted for this submission. No tube counts, diameters, exposed lengths, crown-sheet dimensions, or measured reference comparison are claimed. The report provides the calculation method and completes the independent theoretical 100-BHP problem using the stated assignment guideline. The actual boiler heating-surface result and percent difference remain undetermined because the required dimensions and verified reference value are unavailable.
+
 *II. THEORY*
 
 The boiler heating surface is the heat-transfer area through which heat passes from the hot gas or furnace side to the water or steam side. For boiler heating-surface measurement, the surface is measured on the side receiving heat. The measured area therefore depends on the geometry and on which surfaces are exposed to the hot gases.
