@@ -125,7 +125,7 @@ The slope should be negative because elapsed time increases as the head decrease
 
 $ C_d = (A_R/A_o) sqrt(2/g) / abs(m) $
 
-Use $g=9.81\ "m"/"s"^2$, unless otherwise specified. Show the regression equation, gradient, intercept, and coefficient of determination. Do not use a positive slope without explaining the axis order.
+Use $g=9.81 "m"/"s"^2$, unless otherwise specified. Show the regression equation, gradient, intercept, and coefficient of determination. Do not use a positive slope without explaining the axis order.
 
 #pagebreak()
 
