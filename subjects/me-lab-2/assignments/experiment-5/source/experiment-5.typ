@@ -109,7 +109,7 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 #table(
   columns: 3,
-  [Device], [Input energy], [Principal useful output],
+  table.header([Device], [Input energy], [Principal useful output]),
   [Matches, blowtorch, oxy-acetylene set, Bunsen burner], [Chemical], [Thermal energy and light],
   [Steam boiler], [Fuel chemical energy or electrical energy], [Steam thermal and pressure energy],
   [AC/DC motor], [Electrical], [Mechanical shaft power],
@@ -121,6 +121,8 @@ A generator consists of a prime mover, magnetic field system, armature or stator
   [Steam pump], [Steam thermal and pressure energy], [Liquid pressure and flow],
   [AC/DC generator], [Mechanical], [Electrical],
 )
+
+#pagebreak()
 
 *VI. DISCUSSION*
 
