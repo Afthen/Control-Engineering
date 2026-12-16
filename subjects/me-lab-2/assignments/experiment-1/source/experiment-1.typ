@@ -127,11 +127,17 @@ Report the gradient, intercept, coefficient of determination if available, and c
 
 *VII. DISCUSSION*
 
-1. Explain why the actual jet velocity is lower than the ideal velocity predicted by Bernoulli's equation.
-2. Describe how an error in measuring the reservoir head affects the calculated coefficient of velocity.
-3. Explain why the jet trajectory is approximately parabolic and identify the assumptions used in the derivation.
-4. Compare the coefficients obtained for the two orifices. Relate any difference to the orifice geometry, measurement resolution, and flow stability.
-5. Identify the main sources of uncertainty, including head fluctuation, needle positioning, parallax, coordinate reference, and reading resolution.
+1. The actual jet velocity is lower than the ideal velocity because the ideal Bernoulli model neglects viscosity, turbulence, and other energy losses. Flow contraction at the orifice and nonuniform velocity distribution also affect the jet. The coefficient of velocity accounts for the difference between the actual jet speed and the ideal speed.
+
+2. The coefficient is calculated from $C_v=x/(2 sqrt(yh))$. For fixed measured coordinates, an overestimated head makes the calculated coefficient smaller, while an underestimated head makes it larger. For small measurement errors, the relative sensitivity to head is approximately one-half: a 2 percent head error produces about a 1 percent coefficient error in the opposite direction.
+
+3. The jet trajectory is approximately parabolic because the horizontal velocity is treated as constant while the vertical motion is uniformly accelerated by gravity. The derivation assumes a horizontal jet at the orifice, negligible air resistance, constant gravitational acceleration, and sufficiently steady flow. The jet's initial vertical velocity is taken as zero.
+
+4. No comparison between the two orifices can be made because neither orifice was tested and no coefficients were measured. In an actual test, differences could result from edge geometry, contraction, surface condition, diameter, head stability, and measurement resolution. A numerical ranking would require measured trajectory data for both orifices.
+
+5. Important uncertainty sources include fluctuating reservoir head, uncertainty in locating the orifice centreline, needle placement relative to the jet, parallax when reading the scale, inconsistent coordinate origins, and limited scale resolution. These affect $x$, $y$, and $h$, and therefore affect the calculated coefficient and regression slope.
+
+The discussion above is theoretical. It does not represent observations from a completed laboratory test.
 
 *VIII. CONCLUSION*
 
