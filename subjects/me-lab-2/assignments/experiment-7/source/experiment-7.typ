@@ -45,18 +45,14 @@ EARIST fire-tube boiler and its associated feedwater, fuel, combustion, steam, c
 19. *Manhole and handholes.* Provide access for inspection and cleaning when the boiler is safely shut down and prepared.
 20. *Insulation and refractory.* Reduce heat loss and protect the boiler structure from high temperatures.
 
-*V. BASIC OPERATING SEQUENCE*
+*V. PROCEDURE*
 
-Start-up, firing, shutdown, blowdown, and isolation must follow the boiler manufacturer's instructions and the site's approved operating procedure. These tasks are carried out by an authorized operator.
-
-1. Before operation, the authorized operator checks the boiler log, water level, feedwater supply, fuel system, burner condition, ventilation, gauges, alarms, and protective devices.
-2. The operator confirms that the boiler is in the approved operating condition and that no lockout, maintenance tag, alarm, or unsafe condition prevents start-up.
-3. The burner control system carries out its required pre-start checks and ignition sequence.
-4. The boiler heats the water and produces steam. The pressure controller regulates firing to maintain the required operating pressure.
-5. As steam demand changes, the controller adjusts firing or cycles the burner within the manufacturer's operating limits.
-6. The operator monitors pressure, water level, flame condition, feedwater, fuel supply, and alarms throughout operation.
-7. Shutdown is performed using the approved sequence. The steam, fuel, and feedwater systems are placed in the required condition without defeating protective controls.
-8. Before inspection or maintenance, the boiler is isolated from all energy and fluid sources, depressurized, cooled, drained where required, and verified safe under the site's isolation procedure.
+1. Check the fuel-oil and feedwater systems.
+2. Switch on the main switch located at the side of the main control panel.
+3. Allow the boiler to operate until the desired steam pressure is reached. At maximum pressure, the unit stops. When pressure falls to the preset level, the pressure controller starts the boiler again to meet the steam requirement.
+4. Open the main steam valve slowly.
+5. To stop the unit, move the main switch to the STOP position.
+6. Close the main steam valve, fuel-supply valve, and water-supply valve.
 
 *VI. SET-UP OF APPARATUS*
 
