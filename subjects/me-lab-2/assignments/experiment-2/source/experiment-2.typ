@@ -116,7 +116,7 @@ Plot $Q$ on the vertical axis against $u=sqrt(h)$ on the horizontal axis. Determ
 
 $ C_d = S/(A_o sqrt(2g)) $
 
-Use $g=9.81\ "m"/"s"^2$, unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
+Use $g=9.81 "m"/"s"^2$, unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
 
 *VII. DISCUSSION*
 
