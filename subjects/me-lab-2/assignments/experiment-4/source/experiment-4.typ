@@ -51,6 +51,8 @@ The trainer demonstrates the four principal processes of a vapour-compression re
       [#align(center)[→]],
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*2. CONDENSER* \ Heat is rejected to ambient air; vapor condenses to liquid.]],
       [#align(center)[↑]],
+      [],
+      [#align(center)[↓]],
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*4. EVAPORATOR* \ Refrigerant absorbs heat from the air and evaporates.]],
       [#align(center)[←]],
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*3. EXPANSION VALVE* \ Pressure and temperature decrease as refrigerant is metered.]],
