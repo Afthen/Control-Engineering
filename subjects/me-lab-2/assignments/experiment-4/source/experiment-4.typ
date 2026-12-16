@@ -151,7 +151,7 @@ The assignment's fault labels are functional descriptions. Confirm the actual tr
 
 *VIII. CONCLUSION*
 
-Summarize the normal operating baseline and the measured response to each simulated fault. Identify which pressure, temperature, and indicator changes supported each diagnosis. State whether the objectives were achieved using the recorded data. Do not report expected values as measured results.
+The report explains the RA4 trainer's principal components, vapour-compression cycle, operating variables, and diagnostic approach. The expected fault responses can be interpreted by comparing low-side and high-side pressures, temperatures, and protection-switch indications with a verified normal baseline. Since the trainer was not operated, no baseline readings, simulated-fault observations, or confirmed diagnoses are reported. The work is therefore a technical and analytical study rather than a record of completed fault testing.
 
 *IX. REFERENCES*
 
