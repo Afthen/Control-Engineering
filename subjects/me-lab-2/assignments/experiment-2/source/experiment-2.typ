@@ -134,7 +134,7 @@ The discussion above explains the expected physical relationships. It does not r
 
 *VIII. CONCLUSION*
 
-Report the coefficient of discharge for each orifice, the range of heads tested, and the quality of the linear relationship. Do not insert assumed measurements or coefficients.
+The constant-head discharge model and the method for determining the coefficient of discharge have been presented. The coefficient can be obtained from the gradient of discharge plotted against the square root of head, using the measured orifice area. Because the experiment was not conducted, no measured discharge, coefficient, or comparison between orifices can be reported. The theoretical method is established, but the experimental determination remains unavailable.
 
 *IX. REFERENCES*
 
