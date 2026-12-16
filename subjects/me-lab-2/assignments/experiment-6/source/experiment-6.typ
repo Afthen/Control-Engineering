@@ -61,7 +61,7 @@ where $h_s$ is the specific enthalpy of steam at the stated condition and $h_("f
 
 $ "BHP"_("developed") = E_("eq")/34.5 $
 
-For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately $0.91\ "m"^2$ per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
+For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately 0.91 square metres per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
 
 *III. APPARATUS*
 
