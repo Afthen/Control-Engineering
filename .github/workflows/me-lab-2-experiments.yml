@@ -122,6 +122,6 @@ jobs:
             echo "## Built PDF previews"
             echo
             for n in 1 2 3 4 5 6 7; do
-              echo "- [Experiment ${n} PDF]("${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/blob/${HEAD_REF}/build/me-lab-2/published/experiment-${n}.pdf)"
+              printf '%s\n' "- [Experiment ${n} PDF](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/blob/${HEAD_REF}/build/me-lab-2/published/experiment-${n}.pdf)"
             done
           } >> "${GITHUB_STEP_SUMMARY}"
