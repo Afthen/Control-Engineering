@@ -40,7 +40,7 @@ Therefore,
 
 $ C_d = S / (A_o sqrt(2g)) $
 
-Use consistent SI units: $V$ in $\text{m}^3$, $t$ in seconds, $d$ in metres, and $h$ in metres. The resulting discharge is in $\text{m}^3/\text{s}$.
+Use consistent SI units: $V$ in $"m"^3$, $t$ in seconds, $d$ in metres, and $h$ in metres. The resulting discharge is in $"m"^3/"s"$.
 
 *III. APPARATUS*
 
@@ -66,7 +66,7 @@ Use consistent SI units: $V$ in $\text{m}^3$, $t$ in seconds, $d$ in metres, and
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($\text{m}^3$)], [$t$ (s)], [$Q=V/t$ ($\text{m}^3/\text{s}$)],
+  [Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($"m"^3$)], [$t$ (s)], [$Q=V/t$ ($"m"^3/"s"$)],
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -93,7 +93,7 @@ Use consistent SI units: $V$ in $\text{m}^3$, $t$ in seconds, $d$ in metres, and
 
 #table(
   columns: 4,
-  [Orifice], [Area $A_o$ ($\text{m}^2$)], [Gradient $S$], [Coefficient $C_d$],
+  [Orifice], [Area $A_o$ ($"m"^2$)], [Gradient $S$], [Coefficient $C_d$],
   [1], [], [], [],
   [2], [], [], [],
 )
@@ -112,7 +112,7 @@ Plot $Q$ on the vertical axis against $u=sqrt(h)$ on the horizontal axis. Determ
 
 $ C_d = S/(A_o sqrt(2g)) $
 
-Use $g=9.81\ \text{m}/\text{s}^2$, unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
+Use $g=9.81\ "m"/"s"^2$, unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
 
 *VII. DISCUSSION*
 
