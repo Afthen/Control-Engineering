@@ -141,8 +141,7 @@ Use $g=9.81 "m"/"s"^2$, unless otherwise specified. Show the regression equation
 
 *VIII. CONCLUSION*
 
-The falling-head model follows from conservation of volume and the orifice discharge equation. Its integrated form gives a linear relationship between elapsed time and the square root of head, which can be used to determine the coefficient of discharge. This model provides a complementary approach to the constant-head method discussed in Experiment 2.
-
+During a falling-head test, the discharge decreases as the reservoir level drops because the pressure head driving the flow becomes smaller. Applying conservation of volume to the reservoir and the orifice equation produces a linear relation between elapsed time and $sqrt(h)$. Its negative gradient reflects the opposite movement of the two quantities: time increases while head decreases. The magnitude of this gradient is used with the reservoir and orifice areas to calculate $C_d$. Unlike the constant-head method, which obtains discharge from collected volume over a measured time, the falling-head method determines it from the rate at which the reservoir level changes. Its result is therefore particularly dependent on the effective reservoir area and accurate head readings.
 *IX. REFERENCES*
 
 Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
