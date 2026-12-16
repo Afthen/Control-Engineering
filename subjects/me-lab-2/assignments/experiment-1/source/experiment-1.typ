@@ -108,7 +108,7 @@ $ C_v = x / (2 z) $
 
 For the graphical method, fit a straight line to $x$ versus $z=sqrt(y * h)$:
 
-$ x = m z + b \qquad C_v = m/2 $
+$ x = m z \qquad C_v = m/2 $
 
 Report the best-fit gradient and the corresponding coefficient of velocity for each orifice.
 
