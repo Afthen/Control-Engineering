@@ -31,8 +31,8 @@ The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, Febru
 #table(
   columns: 3,
   [Device], [Specified action], [Function],
-  [Low-pressure switch], [Opens at \(5 \pm 4\) psi; closes at \(20 \pm 7\) psi], [Low-pressure protection and fault indication],
-  [Medium-pressure switch], [Operates at \(190 \pm 15\) psi; closes at \(250 \pm 15\) psi], [Condenser-fan control],
+  [Low-pressure switch], [Opens at $5 \pm 4$ psi; closes at $20 \pm 7$ psi], [Low-pressure protection and fault indication],
+  [Medium-pressure switch], [Operates at $190 \pm 15$ psi; closes at $250 \pm 15$ psi], [Condenser-fan control],
   [High-pressure switch], [Opens at 335 psi; closes at 230 psi], [Compressor protection against excessive pressure],
 )
 
@@ -68,7 +68,7 @@ For an idealized steady cycle, the energy balance is
 
 $ dot(Q)_H = dot(Q)_L + dot(W)_C $
 
-where \(\dot Q_H\) is heat rejected at the condenser, \(\dot Q_L\) is heat absorbed at the evaporator, and \(\dot W_C\) is compressor input. The refrigeration coefficient of performance is
+where $\dot Q_H$ is heat rejected at the condenser, $\dot Q_L$ is heat absorbed at the evaporator, and $\dot W_C$ is compressor input. The refrigeration coefficient of performance is
 
 $ COP_R = dot(Q)_L / dot(W)_C $
 
@@ -103,7 +103,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 #table(
   columns: 9,
-  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (°C)], [Air in (°C)], [Air out (°C)], [\(\Delta T_{evap}\) (°C)], [Switch status L/M/H],
+  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (°C)], [Air in (°C)], [Air out (°C)], [$\Delta T_{evap}$ (°C)], [Switch status L/M/H],
   [], [0], [], [], [], [], [], [], [],
   [], [5], [], [], [], [], [], [], [],
 )
