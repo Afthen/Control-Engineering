@@ -1,6 +1,6 @@
 name                                 type              encoding         emb sub uni object ID
 ------------------------------------ ----------------- ---------------- --- --- --- ---------
-DSIXFU+LibertinusSerif-Bold-Identity-H CID Type 0C       Identity-H       yes yes yes    349  0
-UQWSBS+LibertinusSerif-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes    352  0
+ZRABZT+LibertinusSerif-Bold-Identity-H CID Type 0C       Identity-H       yes yes yes    349  0
+QIUWPV+LibertinusSerif-Regular-Identity-H CID Type 0C       Identity-H       yes yes yes    352  0
 JZCLDU+LibertinusSerif-Italic-Identity-H CID Type 0C       Identity-H       yes yes yes    355  0
 QQKGDN+NewCMMath-Book-Identity-H     CID Type 0C       Identity-H       yes yes yes    358  0
