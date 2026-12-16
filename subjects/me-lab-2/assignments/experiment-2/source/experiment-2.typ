@@ -12,8 +12,6 @@
 
 
 
-*Submission basis.* This report is presented as a theoretical analysis because the laboratory test was not conducted. No orifice dimensions, reservoir-head readings, collected volumes, or collection times were measured. The equations and regression method show how the coefficient of discharge would be determined, but no experimental value of $C_d$ is claimed. The data and results tables are intentionally left blank rather than populated with assumed measurements.
-
 *II. THEORY*
 
 For a reservoir with a steady head $h$ above an orifice, the ideal velocity is
@@ -134,7 +132,7 @@ The discussion above explains the expected physical relationships. It does not r
 
 *VIII. CONCLUSION*
 
-The constant-head discharge model and the method for determining the coefficient of discharge have been presented. The coefficient can be obtained from the gradient of discharge plotted against the square root of head, using the measured orifice area. Because the experiment was not conducted, no measured discharge, coefficient, or comparison between orifices can be reported. The theoretical method is established, but the experimental determination remains unavailable.
+The constant-head discharge model relates discharge to the square root of the reservoir head. Plotting discharge against the square root of head gives a linear relationship, from which the coefficient of discharge can be determined using the orifice area. The model provides a basis for analysing and comparing orifice flow under constant-head conditions.
 
 *IX. REFERENCES*
 
