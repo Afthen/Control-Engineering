@@ -71,7 +71,7 @@ Use SI units throughout the calculation. The horizontal and vertical coordinates
 
 *V. DATA SHEET*
 
-Record the head and diameter for each orifice separately. The horizontal positions from 0.05 m to 0.40 m are the nominal measurement stations specified in the assignment. They are reference positions only, not recorded experimental readings; confirm the actual orifice-to-needle distances on the apparatus. Leave the measured vertical coordinates, heads, diameters, and derived values blank. Do not combine readings taken at different heads in one regression unless the head value is included in the calculation for every point.
+Record the head and diameter for each orifice separately. The horizontal positions from 0.05 m to 0.40 m are the nominal measurement stations specified in the assignment. Do not combine readings taken at different heads in one regression unless the head value is included in the calculation for every point.
 
 #table(
   columns: 7,
