@@ -70,7 +70,7 @@ Use consistent SI units: $V$ in $"m"^3$, $t$ in seconds, $d$ in metres, and $h$ 
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($"m"^3$)], [$t$ (s)], [$Q=V/t$ ($"m"^3/"s"$)],
+  table.header([Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($"m"^3$)], [$t$ (s)], [$Q=V/t$ ($"m"^3/"s"$)]),
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -97,7 +97,7 @@ Use consistent SI units: $V$ in $"m"^3$, $t$ in seconds, $d$ in metres, and $h$ 
 
 #table(
   columns: 4,
-  [Orifice], [Area $A_o$ ($"m"^2$)], [Gradient $S$], [Coefficient $C_d$],
+  table.header([Orifice], [Area $A_o$ ($"m"^2$)], [Gradient $S$], [Coefficient $C_d$]),
   [1], [], [], [],
   [2], [], [], [],
 )
