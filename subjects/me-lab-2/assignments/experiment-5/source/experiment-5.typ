@@ -124,12 +124,19 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 *VI. DISCUSSION*
 
-1. Compare a motor and a generator. Explain why their energy-conversion directions are opposite.
-2. Compare a steam turbine and a steam engine in terms of the way steam transfers energy to the moving parts.
-3. Explain why a boiler is an energy converter and not an energy source.
-4. Distinguish the rated capacity of a motor, generator, boiler, compressor, and blower. Identify the appropriate unit for each.
-5. Explain why the energy input to a real machine is greater than its useful output.
-6. Identify the equipment observed in the laboratory and compare its actual nameplate rating with the capacity information available from its manufacturer.
+1. A motor converts electrical energy into mechanical shaft work, while a generator converts mechanical shaft work into electrical energy. Their energy-conversion directions are opposite. Both operate through electromagnetic interaction, and a reversible electrical machine can often operate as either a motor or a generator when its operating conditions are changed.
+
+2. A steam turbine transfers energy continuously as steam expands through stationary nozzles and moving blade rows. The change in steam momentum and enthalpy produces torque on the rotor. A reciprocating steam engine uses steam pressure to move a piston back and forth, then uses a connecting rod and crankshaft to produce rotary motion. The turbine is a rotary-flow machine, while the steam engine is a reciprocating machine.
+
+3. A boiler is an energy converter because it does not create energy. It receives energy from fuel combustion, electricity, or another heat source and transfers that energy to water to produce steam. The energy originates from the supplied fuel or electricity.
+
+4. Capacity ratings depend on the useful output of each machine. Motors are commonly rated in kW or horsepower of shaft output; generators in kW or kVA; boilers by steam production rate, heat output, or boiler horsepower; compressors by delivered flow rate, discharge pressure, and motor power; and blowers by airflow, pressure rise, and power. The actual rating and units must be taken from the equipment nameplate or manufacturer data.
+
+5. The energy input to a real machine exceeds its useful output because some energy is dissipated through friction, electrical resistance, fluid turbulence, leakage, vibration, sound, and heat transfer to the surroundings. The first law of thermodynamics requires the energy balance to account for these losses and other energy transfers.
+
+6. The laboratory equipment cannot be identified as physically inspected for this submission, and no nameplate readings are available. Specific model ratings must therefore be supplied from verified manufacturer documentation or an actual nameplate record. Generic capacity descriptions in this report must not be treated as ratings of the particular laboratory equipment.
+
+This discussion is a reference-based explanation of the equipment. It does not claim that the listed devices were operated or measured during a laboratory session.
 
 *VII. CONCLUSION*
 
