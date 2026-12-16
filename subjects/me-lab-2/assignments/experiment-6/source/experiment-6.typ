@@ -185,8 +185,8 @@ The report establishes the formulas required to calculate the heating surface of
 
 *X. REFERENCES*
 
-Armfield. (2019). *Fluid mechanics series: F1-10 hydraulics bench* (technical datasheet). [Armfield Fluid Mechanics Series](https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf).
+Armfield. (2019). *Fluid mechanics series: F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
 
-National Board of Boiler and Pressure Vessel Inspectors. (n.d.). *Boiler basics and boiler horsepower*. [National Board](https://www.nationalboard.org/).\n\nAmerican Society of Mechanical Engineers. (2023). *ASME Boiler and Pressure Vessel Code, Section I: Rules for construction of power boilers*. ASME.
+National Board of Boiler and Pressure Vessel Inspectors. (n.d.). *Boiler basics and boiler horsepower*. #link("https://www.nationalboard.org/")[National Board].\n\nAmerican Society of Mechanical Engineers. (2023). *ASME Boiler and Pressure Vessel Code, Section I: Rules for construction of power boilers*. ASME.
 
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
