@@ -10,6 +10,10 @@
 2. Examine the relationship between elapsed time and the square root of the instantaneous head.
 3. Compare the result with the constant-head method and discuss the limitations of the falling-head approximation.
 
+
+
+*Submission basis.* This report is presented as a theoretical analysis because the laboratory test was not conducted. No reservoir dimensions, orifice dimensions, falling-head readings, or elapsed times were measured. The integrated falling-head model and calculation method are provided, but no experimental value of $C_d$ is claimed. The data and results tables are intentionally left blank rather than populated with assumed measurements.
+
 *II. THEORY*
 
 For a circular orifice of area $A_o$, the discharge under an instantaneous head $h$ is
