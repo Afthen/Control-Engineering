@@ -167,11 +167,17 @@ The equivalent steaming capacity is $3,450\ "lb/h"$. Using the assignment's $0.9
 
 *VIII. DISCUSSION*
 
-1. Explain why heating surface is measured on the side receiving heat.
-2. Explain how tube diameter, exposed length, and tube count affect the total heating surface.
-3. Discuss why an incorrect pass count or the use of an inside diameter in place of the required heat-side diameter changes the calculated area.
-4. Compare the measured area with the reference value and identify the largest likely measurement uncertainties.
-5. Explain why the theoretical heating-surface guideline does not replace a manufacturer's boiler rating.
+1. Heating surface is measured on the side receiving heat because that is the surface through which heat enters the boiler's working fluid from the hot gases. Consistent measurement on the heat-receiving side provides a common basis for comparing boiler designs and estimating heat-transfer capacity.
+
+2. For a cylindrical tube, the lateral surface area is $A=pi D L N$. Increasing the heat-side diameter, exposed length, or number of tubes increases the total heating surface in direct proportion, provided the other dimensions remain unchanged.
+
+3. An incorrect pass count omits or double-counts heating surfaces. Using the wrong diameter also changes the calculated circumference and therefore the area. The diameter must correspond to the surface on the side receiving heat, as required by the assignment's measurement convention.
+
+4. The measured area cannot be compared with a reference value because no dimensional survey was conducted and no verified reference heating-surface value is available in the report. Likely sources of uncertainty in a future survey include inaccessible tube lengths, caliper alignment, uncertainty over which diameter is required, incorrect tube counts, and assumptions about the exposed crown-sheet geometry.
+
+5. The theoretical heating-surface guideline is a general design comparison, not a certified rating. Actual boiler capacity also depends on heat-transfer conditions, combustion, circulation, fouling, materials, operating pressure, and the manufacturer's design. The manufacturer's rated data and applicable inspection documentation take precedence over a simplified area-per-horsepower estimate.
+
+The actual boiler heating surface and percent difference remain undetermined. No measured dimensions or inspection findings are implied by this discussion.
 
 *IX. CONCLUSION AND RECOMMENDATION*
 
