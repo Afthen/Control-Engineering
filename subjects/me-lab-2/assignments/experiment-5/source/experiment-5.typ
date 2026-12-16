@@ -19,7 +19,7 @@ Energy is the capacity of a system to produce a change or perform work. In engin
 
 In thermodynamics, *internal energy* is a property of a system associated with its microscopic molecular and atomic states. It is not interchangeable with power or machine output. For this experiment, the phrase energy developed by a machine is interpreted as the principal energy form produced or transferred by the device.
 
-Machine capacity depends on the model, design, and operating conditions. It must be obtained from the nameplate, manufacturer data, or measured output. No single capacity value applies to every example listed below.
+Machine capacity is model-specific. The nameplate and manufacturer specifications give the rated input or output; measured performance may differ with the operating load and condition.
 
 *III. DEVICES COVERED*
 
@@ -136,7 +136,7 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 *VII. CONCLUSION*
 
-The fifteen devices illustrate several forms of energy conversion, including the conversion of thermal, electrical, chemical, and mechanical energy into useful work or output. Their operating principles show how design and operating conditions affect efficiency, while unavoidable mechanical, thermal, and electrical losses reduce the useful output of real machines.
+The devices covered in this study convert supplied energy into heat, light, motion, fluid flow, or electrical power. Their differences lie in the energy source and the mechanism used to produce the output. In every case, some input energy is dissipated through friction, electrical resistance, heat transfer, sound, and vibration, so useful output is always lower than total input.
 
 *VIII. REFERENCES*
 
