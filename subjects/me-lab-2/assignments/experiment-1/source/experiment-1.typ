@@ -125,10 +125,9 @@ Report the best-fit gradient and the corresponding coefficient of velocity for e
 
 *VII. CONCLUSION*
 
-The jet follows a parabolic path after leaving the orifice. Combining horizontal and vertical motion gives $x=2C_v sqrt(y h)$, so the graph of $x$ against $sqrt(y h)$ has gradient $2C_v$. The coefficient compares actual jet speed with the ideal Bernoulli velocity and is expected to be below unity because of viscous losses and jet contraction. Consistent head and coordinate measurements are essential when comparing the two orifices.
+The jet follows a parabolic path after leaving the orifice. The graph of $x$ against $sqrt(y h)$ has gradient $2C_v$. The coefficient compares actual jet speed with the ideal Bernoulli velocity and is expected to be below unity because of viscous losses and jet contraction.
 
 *VIII. REFERENCES*
 
 Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
 
-White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
