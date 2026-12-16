@@ -43,11 +43,11 @@ Plot time $t$ against $sqrt(h)$ and determine the slope. The coefficient of disc
 
 *V. DATA SHEET*
 
-Record $A_R$ and $A_o$ for each test. Use metres for all lengths and square metres for areas.
+Record the initial head $h_1$, reservoir area $A_R$, and orifice diameter for each test. Use metres for all lengths and square metres for areas.
 
 #table(
-  columns: 7,
-  table.header([Orifice], [Reading], [$d$ (m)], [$A_R$ ($"m"^2$)], [$h$ (m)], [$t$ (s)], [$sqrt(h)$ ($"m"^{0.5}$)]),
+  columns: 8,
+  table.header([Orifice], [Reading], [$d$ (m)], [$A_R$ ($"m"^2$)], [$h_1$ (m)], [$h$ (m)], [$t$ (s)], [$sqrt(h)$ ($"m"^{0.5}$)]),
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
