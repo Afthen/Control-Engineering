@@ -28,6 +28,9 @@ The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, Febru
 7. *Pressure switches and gauges.* The low-, medium-, and high-pressure devices monitor system conditions and operate protection or fan-control functions.
 8. *Temperature displays and indicators.* The displays indicate condenser-coil temperature, evaporator air-in temperature, and evaporator air-out temperature. LEDs indicate compressor demand, compressor operation, and pressure-switch or fault status.
 
+
+#pagebreak()
+
 *Specified protection-switch values from the trainer brief*
 
 #table(
