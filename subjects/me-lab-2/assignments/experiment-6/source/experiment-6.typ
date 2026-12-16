@@ -17,12 +17,6 @@
 
 The boiler heating surface is the heat-transfer area through which heat passes from the hot gas or furnace side to the water or steam side. For boiler heating-surface measurement, the surface is measured on the side receiving heat. The measured area therefore depends on the geometry and on which surfaces are exposed to the hot gases.
 
-For a cylindrical furnace or tube, the lateral heating surface is
-
-$ A = pi D L N $
-
-where $D$ is the diameter measured on the heat-receiving side, $L$ is the exposed length, and $N$ is the number of similar tubes or surfaces.
-
 For the furnace pass:
 
 $ A_F = pi D_m L N_1 $
@@ -50,20 +44,6 @@ $ "HS" = A_F + A_2 + A_3 + A_("cs") $
 All dimensions in a calculation must use the same unit. If diameters and lengths are measured in inches, the resulting area is in square inches. Convert to square feet by dividing by 144:
 
 $ "HS"_("ft^2") = "HS"_("in^2")/144 $
-
-A conventional boiler horsepower represents the evaporation of 34.5 lb of water per hour from and at 212 deg F. Its equivalent heat rate is approximately 33,475 Btu/h. The equivalent evaporation is
-
-$ E_("eq") = E_("actual") F_E $
-
-where $F_E$ is the factor of evaporation. On a heat-content basis,
-
-$ F_E = (h_s - h_("fw"))/970.3 $
-
-where $h_s$ is the specific enthalpy of steam at the stated condition and $h_("fw")$ is the feedwater enthalpy, both in Btu/lb. The developed boiler horsepower is
-
-$ "BHP"_("developed") = E_("eq")/34.5 $
-
-For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately 0.91 square metres per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
 
 *III. APPARATUS*
 
@@ -135,13 +115,13 @@ $ percent " difference" = abs("HS"_("exp")-"HS"_("ref"))/"HS"_("ref") times 100p
 
 Steaming capacity at the conventional equivalent-evaporation basis:
 
-$ E_("eq") = 100 times 34.5 = 3450 " lb/h" $
+The conventional equivalent steaming capacity for a 100-BHP boiler is 3,450 lb/h.
 
 Theoretical heating surface using the assignment's fire-tube guideline:
 
 $ "HS"_("theoretical") = 100 times 0.91 = 91 " m"^2 $
 
-$ 91 " m"^2 times 10.7639 = 979.5 " ft"^2 $
+The theoretical heating surface is 91 m².
 
 The steaming capacity above is equivalent evaporation from and at 212 deg F. Actual steam production depends on feedwater temperature and steam pressure and must be calculated using the factor of evaporation.
 
