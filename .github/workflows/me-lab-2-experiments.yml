@@ -33,6 +33,8 @@ on:
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
 
 concurrency:
   group: me-lab-2-experiments-1-7-${{ github.ref }}
@@ -91,3 +93,49 @@ jobs:
             build/me-lab-2/assignments/experiment-7/text/*.txt
           if-no-files-found: error
           retention-days: 30
+
+      - name: Prepare browser-viewable PDF site
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p site/previews
+          {
+            printf '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ME Lab 2 - Experiments 1-7</title><style>body{font:16px system-ui,sans-serif;max-width:900px;margin:3rem auto;padding:0 1rem;line-height:1.5}li{margin:.8rem 0}a{color:#0969da}small{color:#57606a}</style></head><body>\n'
+            printf '<h1>ME Lab 2 - Experiments 1-7</h1>\n<p>Individual browser-viewable PDF reports.</p>\n<ol>\n'
+            for n in 1 2 3 4 5 6 7; do
+              id="experiment-${n}"
+              mkdir -p "site/previews/${id}"
+              cp "build/me-lab-2/assignments/${id}/pdf/${id}.pdf" "site/${id}.pdf"
+              cp build/me-lab-2/assignments/"${id}"/previews/page-*.png "site/previews/${id}/"
+              printf '<li><a href="%s.pdf">Experiment %s PDF</a> <small>(%s pages)</small> · <a href="previews/%s/page-1.png">first-page preview</a></li>\n' "${id}" "${n}" "$(pdfinfo "site/${id}.pdf" | awk '/^Pages:/ {print $2}')" "${id}"
+            done
+            printf '</ol>\n</body></html>\n'
+          } > site/index.html
+
+      - name: Upload GitHub Pages artifact
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy browser-viewable PDFs to GitHub Pages
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Publish PDF preview links in workflow summary
+        if: steps.deployment.outcome == 'success'
+        shell: bash
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          {
+            echo "## ME Lab 2 - Experiments 1-7"
+            echo
+            for n in 1 2 3 4 5 6 7; do
+              echo "- [Experiment ${n} PDF]("${PAGE_URL}experiment-${n}.pdf)"
+            done
+            echo
+            echo "[Open all reports]("${PAGE_URL}")"
+          } >> "$GITHUB_STEP_SUMMARY"
