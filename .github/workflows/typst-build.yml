@@ -63,7 +63,7 @@ jobs:
             echo 'PDF unexpectedly embeds Roboto instead of Typst default.' >&2
             exit 1
           fi
-          for required in 'Activity 15' 'EXPERIMENT NO. 10' 'Definition of Terms' 'Flash Point and Fire Point' 'Apparatus and Testing Methods' 'Acidity of Lubricants' 'Engineering Applications and Analysis' 'Standards and Technical References' 'Conclusion' 'References' 'ASTM D92-24' 'ASTM D664-24' '10.1016/j.snb.2014.03.076'; do
+          for required in 'Experiment 10' 'EXPERIMENT NO. 10' 'Definition of Terms' 'Flash Point and Fire Point' 'Apparatus and Testing Methods' 'Acidity of Lubricants' 'Engineering Applications and Analysis' 'Standards and Technical References' 'Conclusion' 'References' 'ASTM D92-24' 'ASTM D664-24' '10.1016/j.snb.2014.03.076'; do
             grep -Fqi "$required" "$TEXT" || {
               echo "Required assignment content missing from PDF: $required" >&2
               exit 1
