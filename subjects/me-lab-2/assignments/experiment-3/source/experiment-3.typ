@@ -143,7 +143,7 @@ The discussion above is based on the governing model. It does not represent obse
 
 *VIII. CONCLUSION*
 
-Report the calculated coefficient for each orifice and compare the results with the constant-head test. State whether the observed trend supports the integrated falling-head model over the tested range.
+The falling-head model has been derived from conservation of volume and the orifice discharge equation. The resulting linear relationship between elapsed time and the square root of head provides a method for determining the coefficient of discharge. Because the experiment was not conducted, no measured coefficient or comparison with Experiment 2 can be reported. The theoretical analysis is complete, but experimental validation remains unavailable.
 
 *IX. REFERENCES*
 
