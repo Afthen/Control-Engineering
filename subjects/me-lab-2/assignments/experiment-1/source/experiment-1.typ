@@ -10,6 +10,10 @@
 2. Relate the measured jet trajectory to the theoretical velocity predicted by Bernoulli's equation.
 3. Compare the results obtained from the two orifices and identify likely sources of experimental uncertainty.
 
+
+
+*Submission basis.* This report is presented as a theoretical analysis because the laboratory test was not conducted. No jet coordinates, reservoir-head readings, or orifice measurements were collected. The equations, derivation, and discussion explain how the coefficient of velocity would be determined, but no experimental value of $C_v$ is claimed. The data and results tables are intentionally left blank rather than populated with assumed measurements.
+
 *II. THEORY*
 
 For a large reservoir discharging through a small orifice, the velocity predicted by Bernoulli's equation is
