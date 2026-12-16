@@ -136,7 +136,7 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 *VII. CONCLUSION*
 
-The devices covered in this study convert supplied energy into heat, light, motion, fluid flow, or electrical power. Their differences lie in the energy source and the mechanism used to produce the output. In every case, some input energy is dissipated through friction, electrical resistance, heat transfer, sound, and vibration, so useful output is always lower than total input.
+The devices studied illustrate the main energy-conversion paths used in mechanical engineering. Combustion devices convert fuel energy into heat; motors convert electrical energy into shaft work; generators convert shaft work into electricity; turbines and engines convert steam or fuel energy into mechanical power; and pumps, compressors, and blowers transfer mechanical work to fluids. Their capacities must be expressed in terms of the useful output, such as shaft power, electrical output, steam production, or fluid flow and pressure. Friction, electrical resistance, turbulence, leakage, and heat transfer reduce the useful output in every real machine.
 
 *VIII. REFERENCES*
 
