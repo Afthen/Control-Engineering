@@ -153,7 +153,7 @@ Use the RA4 manual to identify which fault each switch introduces before interpr
 
 *VIII. CONCLUSION*
 
-The RA4 trainer demonstrates the relationship between the principal components of a vapour-compression refrigeration system and the system's operating pressures and temperatures. Pressure, temperature, and protection-switch indications provide the basis for locating faults in the refrigeration cycle. A baseline makes it possible to distinguish a change caused by the fault from the trainer's normal operating behaviour.
+The RA4 follows the vapour-compression cycle: the compressor raises refrigerant pressure, the condenser rejects heat, the TXV reduces pressure and meters flow, and the evaporator absorbs heat from the air. Each fault changes this cycle in a different way. A restriction affects refrigerant flow and the pressure balance, a restricted TXV can starve the evaporator, and loss of condenser airflow reduces heat rejection and raises the high-side temperature and pressure. Comparing low- and high-side pressures, coil and air temperatures, and switch indications with the normal baseline provides a more reliable diagnosis than relying on a single gauge or temperature reading.
 
 *IX. REFERENCES*
 
