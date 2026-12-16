@@ -137,8 +137,7 @@ Report the gradient, intercept, coefficient of determination if available, and c
 
 *VIII. CONCLUSION*
 
-The relationship between jet trajectory and coefficient of velocity is linear when $x$ is plotted against $sqrt(y h)$. Under the stated assumptions, the coefficient of velocity is obtained from the gradient using $C_v=m/2$. The analysis also shows how the trajectory can be used to compare the behaviour of orifices.
-
+The jet leaves the orifice with an approximately horizontal velocity and follows a parabolic path under gravity. Combining the horizontal and vertical motion gives $x=2C_v sqrt(yh)$, so the graph of horizontal distance against $sqrt(yh)$ is a straight line with gradient $2C_v$. The coefficient therefore describes how closely the actual jet speed approaches the ideal value predicted by Bernoulli's equation. A value below unity is expected because viscosity, turbulence, and contraction at the orifice reduce the velocity. Comparing the gradients for the two openings shows how their geometry affects the issuing jet. The calculation is especially sensitive to the chosen head and to the location of the jet centreline, so consistent reference points are essential when comparing the orifices.
 *IX. REFERENCES*
 
 Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
