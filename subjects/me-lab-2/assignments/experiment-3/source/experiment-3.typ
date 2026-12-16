@@ -75,7 +75,7 @@ Record $A_R$ and $A_o$ for each test. Use metres for all lengths and square metr
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [$d$ (m)], [$A_R$ ($"m"^2$)], [$h$ (m)], [$t$ (s)], [$sqrt(h)$ ($"m"^{0.5}$)],
+  table.header([Orifice], [Reading], [$d$ (m)], [$A_R$ ($"m"^2$)], [$h$ (m)], [$t$ (s)], [$sqrt(h)$ ($"m"^{0.5}$)]),
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -102,7 +102,7 @@ Record $A_R$ and $A_o$ for each test. Use metres for all lengths and square metr
 
 #table(
   columns: 4,
-  [Orifice], [Gradient $m$ (s/$"m"^{0.5}$)], [Area $A_o$ ($"m"^2$)], [$C_d$],
+  table.header([Orifice], [Gradient $m$ (s/$"m"^{0.5}$)], [Area $A_o$ ($"m"^2$)], [$C_d$]),
   [1], [], [], [],
   [2], [], [], [],
 )
@@ -126,6 +126,8 @@ The slope should be negative because elapsed time increases as the head decrease
 $ C_d = (A_R/A_o) sqrt(2/g) / abs(m) $
 
 Use $g=9.81\ "m"/"s"^2$, unless otherwise specified. Show the regression equation, gradient, intercept, and coefficient of determination. Do not use a positive slope without explaining the axis order.
+
+#pagebreak()
 
 *VII. DISCUSSION*
 
