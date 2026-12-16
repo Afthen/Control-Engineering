@@ -11,6 +11,10 @@
 3. Relate the output of each device to its practical application and rated capacity.
 4. Distinguish stored internal energy from energy transfer and conversion in an operating machine.
 
+
+
+*Submission basis.* This report is a reference-based technical study. The listed devices are explained using established operating principles and published technical information; no equipment inspection, operation, or performance measurement is claimed. Where a specific model rating is required, it must be taken from that model's nameplate or manufacturer documentation rather than inferred from a generic device description.
+
 *II. INTRODUCTION AND ENERGY CONCEPTS*
 
 Energy is the capacity of a system to produce a change or perform work. In engineering equipment, energy is transferred or converted between chemical, thermal, mechanical, electrical, pressure, and radiant forms. Energy is conserved: a machine does not create energy, but converts energy supplied to it into a useful output and other forms such as heat, sound, and vibration.
