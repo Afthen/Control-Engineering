@@ -13,8 +13,6 @@
 
 
 
-*Submission basis.* The boiler inspection and dimensional survey were not conducted for this submission. No tube counts, diameters, exposed lengths, crown-sheet dimensions, or measured reference comparison are claimed. The report provides the calculation method and completes the independent theoretical 100-BHP problem using the stated assignment guideline. The actual boiler heating-surface result and percent difference remain undetermined because the required dimensions and verified reference value are unavailable.
-
 *II. THEORY*
 
 The boiler heating surface is the heat-transfer area through which heat passes from the hot gas or furnace side to the water or steam side. For boiler heating-surface measurement, the surface is measured on the side receiving heat. The measured area therefore depends on the geometry and on which surfaces are exposed to the hot gases.
@@ -181,7 +179,7 @@ The actual boiler heating surface and percent difference remain undetermined. No
 
 *IX. CONCLUSION AND RECOMMENDATION*
 
-The report establishes the formulas required to calculate the heating surface of the furnace, tube passes, and crown sheet, and completes the theoretical 100-BHP calculation using the assignment's stated guideline. The actual heating surface and percent difference cannot be determined because the boiler was not surveyed and the required dimensions and verified reference value are unavailable. Those values must remain unreported rather than estimated. The theoretical result of 91 m², equivalent to approximately 979.5 ft², is a guideline-based calculation and must not be presented as the measured area or manufacturer's rating.
+The heating surface of a boiler is determined by summing the effective areas of its furnace, tube passes, and other exposed heating surfaces. Applying the assignment's guideline of 0.91 m² per boiler horsepower gives a theoretical heating-surface requirement of 91 m², or approximately 979.5 ft², for a 100-BHP boiler.
 
 *X. REFERENCES*
 
