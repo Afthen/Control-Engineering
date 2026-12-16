@@ -105,7 +105,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 #table(
   columns: 9,
-  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [$Delta T_{evap}$ (deg C)], [Switch status L/M/H],
+  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [$Delta T_("evap")$ (deg C)], [Switch status L/M/H],
   [], [0], [], [], [], [], [], [], [],
   [], [5], [], [], [], [], [], [], [],
 )
