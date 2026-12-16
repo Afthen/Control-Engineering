@@ -147,13 +147,13 @@ A transfer function relates the Laplace transform of an output deviation to an i
 
 A simplified actuator model is a first-order lag:
 
-#align(center)[$ G_y(s) = frac(Delta Y(s), U(s)) = frac(1, T_y s + 1), $]
+#align(center)[$ G_(y)(s) = frac(Delta Y(s), U(s)) = frac(1, T_y s + 1), $]
 
 where $U(s)$ is the governor's normalized command, $Delta Y(s)$ is the wicket-gate position deviation, and $T_y$ is the effective servomotor time constant. The physical actuator applies gate-position and gate-rate limits.
 
 For a rigid-water-column approximation, the classical linearized penstock/turbine relationship used in hydro-governor simulation is
 
-#align(center)[$ G_t(s) = frac(Delta P_m(s), Delta Y(s)) = frac(1 - T_(w, "lin") s, 1 + (T_(w, "lin")/2)s), $]
+#align(center)[$ G_(t)(s) = frac(Delta P_(m)(s), Delta Y(s)) = frac(1 - T_(w, "lin") s, 1 + (T_(w, "lin")/2)s), $]
 
 where $Delta P_m$ is the per-unit mechanical-power deviation and $T_(w, "lin")$ is the water starting-time constant linearized at the selected operating point. The numerator has a right-half-plane zero, so the simplified model is non-minimum-phase: immediately after a gate movement, the water-column response can initially oppose the eventual steady-state power change. This inverse response is a consequence of water inertia and is one reason hydro governors cannot be tuned as though the turbine were a static gain (Koritarov et al., 2013).
 
@@ -171,31 +171,31 @@ For the rotating unit, a per-unit swing equation is
 
 or, in the Laplace domain,
 
-#align(center)[$ G_g(s) = frac(Delta Omega(s), Delta P_m(s) - Delta P_e(s)) = frac(1, 2 H s + D), $]
+#align(center)[$ G_(g)(s) = frac(Delta Omega(s), Delta P_(m)(s) - Delta P_(e)(s)) = frac(1, 2 H s + D), $]
 
 where $H$ is the combined turbine-generator inertia constant in seconds on the selected machine base, $D$ is an equivalent damping/load-frequency coefficient, $Delta P_e$ is the electrical power delivered by the generator to the network or islanded load, and $Delta omega$ is per-unit rotor-speed deviation. A positive increase in electrical demand appears as an increase in the electrical-power term opposing mechanical input. The equation uses the common per-unit swing-equation convention; the precise damping representation depends on the generator and load model.
 
 A proportional-integral controller is used here as a teaching representation:
 
-#align(center)[$ G_c(s) = K_p + frac(K_i, s), $]
+#align(center)[$ G_(c)(s) = K_p + frac(K_i, s), $]
 
 where $K_p$ and $K_i$ are the proportional and integral gains. Hydro-governor implementations combine droop, lead-lag compensation, filtering, PID action, feedback, and nonlinear limits according to the plant design (Koritarov et al., 2013).
 
 For the islanded speed-control case, assume negative unity feedback and define the forward-path loop gain as
 
-#align(center)[$ L(s) = G_c(s) G_y(s) G_t(s) G_g(s). $]
+#align(center)[$ L(s) = G_(c)(s) G_(y)(s) G_(t)(s) G_(g)(s). $]
 
 The reference-to-speed closed-loop transfer function is
 
-#align(center)[$ T_(omega r)(s) = frac(Delta Omega(s), Delta Omega_r(s)) = frac(L(s), 1 + L(s)), $]
+#align(center)[$ T_(omega r)(s) = frac(Delta Omega(s), Delta Omega_(r)(s)) = frac(L(s), 1 + L(s)), $]
 
 while the transfer function from an electrical-power disturbance to speed is
 
-#align(center)[$ T_(omega P_e)(s) = frac(Delta Omega(s), Delta P_e(s)) = -frac(G_g(s), 1 + L(s)). $]
+#align(center)[$ T_(omega P_e)(s) = frac(Delta Omega(s), Delta P_(e)(s)) = -frac(G_(g)(s), 1 + L(s)). $]
 
 The characteristic equation is $1 + L(s) = 0$. The local linear model is asymptotically stable when every characteristic root (closed-loop pole) lies in the left half of the complex $s$-plane. Pole locations depend on controller gains and the actuator, water-column, turbine, and generator parameters; nonlinear disturbance analysis addresses large load rejection, gate saturation, and water-hammer events.
 
-The generator swing block $G_g(s)$ describes the islanded frequency-response model. For grid-connected primary control, the droop command is $Delta P_c(s) = Delta P_r(s) - Delta omega_g(s)/R$, where $R$ is permanent speed droop and $Delta omega_g$ is the measured per-unit grid-frequency deviation. The governor changes the unit's mechanical-power contribution, while the interconnected network determines system frequency. Grid-connected stability analysis therefore includes the network or an equivalent-system model.
+The generator swing block $G_(g)(s)$ describes the islanded frequency-response model. For grid-connected primary control, the droop command is $Delta P_(c)(s) = Delta P_(r)(s) - Delta omega_(g)(s)/R$, where $R$ is permanent speed droop and $Delta omega_g$ is the measured per-unit grid-frequency deviation. The governor changes the unit's mechanical-power contribution, while the interconnected network determines system frequency. Grid-connected stability analysis therefore includes the network or an equivalent-system model.
 
 A practical hydro governor combines droop compensation, derivative filtering, transient compensation, deadband, gate limits, anti-windup, and feedback paths as required by the plant. The PIDGOV family documented by Koritarov et al. (2013) represents electro-hydraulic controller terms, gate-servo dynamics, water time constant, turbine damping, and gate-position or electrical-power feedback. The PI controller above provides the basis for the simplified loop model.
 
@@ -208,17 +208,17 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Islanded operation — speed/frequency regulation*]
-    #node("Speed reference and summing junction", "Error: Δω_ref − measured Δω")
+    #node("Speed reference and summing junction", [Error: $e(s) = Delta omega_(r)(s) - Delta omega(s)$])
     #align(center)[↓]
-    #node("PI governor controller", "G_c(s); calculates the gate command")
+    #node("PI governor controller", [$G_(c)(s)$; calculates the gate command])
     #align(center)[↓]
-    #node("Hydraulic servo and wicket gates", "G_y(s); positions the guide vanes")
+    #node("Hydraulic servo and wicket gates", [$G_(y)(s)$; positions the guide vanes])
     #align(center)[↓]
-    #node("Penstock and Francis turbine", "G_t(s); water inertia and inverse response")
+    #node("Penstock and Francis turbine", [$G_(t)(s)$; water inertia and inverse response])
     #align(center)[↓]
-    #node("Synchronous generator", "G_g(s); ΔP_m − ΔP_e drives rotor acceleration")
+    #node("Synchronous generator", [$G_(g)(s)$; $Delta P_(m)(s) - Delta P_(e)(s)$ drives rotor acceleration])
     #align(center)[↓]
-    #node("Measured rotor speed / frequency", "↶ Negative speed feedback: measured Δω returns to the summing junction")
+    #node("Measured rotor speed / frequency", [Negative speed feedback: $Delta omega(s)$ returns to the summing junction])
     #align(center)[#text(style: "italic")[Electrical load changes affect the generator power balance.]]
   ],
   caption: [Simplified islanded speed-control loop. The generator swing dynamics are part of the controlled plant.]
@@ -227,16 +227,16 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Grid-connected operation — primary frequency response*]
-    #node("Power reference and droop summing junction", "Governor command includes −Δω_grid / R")
+    #node("Power reference and droop summing junction", [Governor command: $Delta P_(c)(s) = Delta P_(r)(s) - frac(Delta omega_(g)(s), R)$])
     #align(center)[↓]
-    #node("Governor controller and hydraulic servo", "Control compensation and gate actuation")
+    #node("Governor controller and hydraulic servo", [$G_(c)(s) G_(y)(s)$; control compensation and gate actuation])
     #align(center)[↓]
-    #node("Wicket gates and Francis turbine", "Water flow is adjusted to change turbine torque")
+    #node("Wicket gates and Francis turbine", [$G_(t)(s)$; water flow is adjusted to change turbine torque])
     #align(center)[↓]
-    #node("Mechanical-power response", "ΔP_m changes the unit's active-power contribution")
+    #node("Mechanical-power response", [$Delta P_(m)(s)$ changes the unit's active-power contribution])
     #align(center)[↓]
-    #node("Synchronous generator and interconnected grid", "Mechanical power supports the interconnected system")
-    #align(center)[↺ #text(style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
+    #node("Synchronous generator and interconnected grid", [Mechanical power supports the interconnected system])
+    #align(center)[#text(style: "italic")[Measured grid-frequency deviation $Delta omega_(g)(s)$ returns through the permanent-droop characteristic.]]
   ],
   caption: [Simplified grid-connected governor droop response. The network, not an individual unit, determines system frequency.]
 )
