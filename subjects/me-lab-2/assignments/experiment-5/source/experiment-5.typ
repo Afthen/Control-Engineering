@@ -23,8 +23,6 @@ Machine capacity is model-specific. The nameplate and manufacturer specification
 
 *III. DEVICES COVERED*
 
-The assignment lists the following devices for study. Their construction, operating principles, energy inputs, useful outputs, and applications are discussed in the sections that follow.
-
 1. Matches.
 2. Blowtorch.
 3. Oxy-acetylene equipment.
