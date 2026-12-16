@@ -43,7 +43,7 @@ $ "HS" = A_F + A_2 + A_3 + A_("cs") $
 
 All dimensions in a calculation must use the same unit. If diameters and lengths are measured in inches, the resulting area is in square inches. Convert to square feet by dividing by 144:
 
-$ "HS"_("ft^2") = "HS"_("in^2")/144 $
+
 
 *III. APPARATUS*
 
@@ -93,15 +93,15 @@ $ A_F = pi D_m L N_1 $
 
 *2. Second pass*
 
-$ A_2 = pi D_("i2") L N_2 $
+$ A_2 = pi D_(12) L n $
 
 *3. Third pass*
 
-$ A_3 = pi D_("i3") L N_3 $
+$ A_3 = pi D_(12) L N $
 
 *4. Crown sheet*
 
-$ A_("cs") = pi/4 (d_("Cn")^2 - D_m^2 - N_2 D_("i2")^2 - N_3 D_("i3")^2) $
+$ A_("cs") = pi (d_(cn)^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
 
 *5. Total heating surface*
 
@@ -142,18 +142,6 @@ e. *Equivalent evaporation.* The actual evaporation converted to the equivalent 
 *2. For a 100 HP fire-tube boiler, determine the steaming capacity and theoretical heating surface.*
 
 The equivalent steaming capacity is $3,450\ "lb/h"$. Using the assignment's $0.91\ "m"^2/"BHP"$ guideline, the theoretical heating surface is $91\ "m"^2$, or approximately $979.5\ "ft"^2$.
-
-*VIII. DISCUSSION*
-
-1. Heating surface is measured on the side receiving heat because that is the surface through which heat enters the boiler's working fluid from the hot gases. Consistent measurement on the heat-receiving side provides a common basis for comparing boiler designs and estimating heat-transfer capacity.
-
-2. For a cylindrical tube, the lateral surface area is $A=pi D L N$. Increasing the heat-side diameter, exposed length, or number of tubes increases the total heating surface in direct proportion, provided the other dimensions remain unchanged.
-
-3. An incorrect pass count omits or double-counts heating surfaces. Using the wrong diameter also changes the calculated circumference and therefore the area. The diameter must correspond to the surface on the side receiving heat, as required by the assignment's measurement convention.
-
-4. A comparison with a reference heating-surface value requires consistent measurement conventions. Important sources of uncertainty include inaccessible tube lengths, caliper alignment, the choice of diameter used in the calculation, tube-count errors, and assumptions about the exposed crown-sheet geometry.
-
-5. The theoretical heating-surface guideline is a general design comparison, not a certified rating. Actual boiler capacity also depends on heat-transfer conditions, combustion, circulation, fouling, materials, operating pressure, and the manufacturer's design. The manufacturer's rated data and applicable inspection documentation take precedence over a simplified area-per-horsepower estimate.
 
 *IX. CONCLUSION AND RECOMMENDATION*
 
