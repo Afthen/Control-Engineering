@@ -18,11 +18,11 @@ $ Q = C_d A_o sqrt(2 g h) $
 
 As the reservoir drains, its water level falls. If the reservoir has a constant effective cross-sectional area $A_R$, conservation of volume gives
 
-$ A_R (dh/dt) = -Q $
+$ A_R frac(d h, d t) = -Q $
 
 Substituting the orifice discharge equation:
 
-$ A_R (dh/dt) = -C_d A_o sqrt(2 g h) $
+$ A_R frac(d h, d t) = -C_d A_o sqrt(2 g h) $
 
 Separate variables and integrate from the initial head $h_1$ at $t=0$ to a later head $h$ at elapsed time $t$:
 
