@@ -49,7 +49,7 @@ All dimensions in a calculation must use the same unit. If diameters and lengths
 
 $ HS_(ft^2) = HS_(in^2)/144 $
 
-A conventional boiler horsepower represents the evaporation of 34.5 lb of water per hour from and at 212 °F. Its equivalent heat rate is approximately 33,475 Btu/h. The equivalent evaporation is
+A conventional boiler horsepower represents the evaporation of 34.5 lb of water per hour from and at 212 deg F. Its equivalent heat rate is approximately 33,475 Btu/h. The equivalent evaporation is
 
 $ E_(eq) = E_(actual) F_E $
 
@@ -92,7 +92,7 @@ For the heating-surface guideline stated in the assignment, a fire-tube boiler u
   [Furnace / first pass], [], [], [], [], [], [],
   [Second pass], [], [], [], [], [], [],
   [Third pass], [], [], [], [], [], [],
-  [Crown sheet], [—], [—], [—], [—], [], [],
+  [Crown sheet], [-], [-], [-], [-], [], [],
 )
 
 #table(
@@ -141,7 +141,7 @@ $ HS_(theoretical) = 100 times 0.91 = 91 " m"^2 $
 
 $ 91 " m"^2 times 10.7639 = 979.5 " ft"^2 $
 
-The steaming capacity above is equivalent evaporation from and at 212 °F. Actual steam production depends on feedwater temperature and steam pressure and must be calculated using the factor of evaporation.
+The steaming capacity above is equivalent evaporation from and at 212 deg F. Actual steam production depends on feedwater temperature and steam pressure and must be calculated using the factor of evaporation.
 
 *VII. QUESTIONS AND ANSWERS*
 
@@ -153,9 +153,9 @@ b. *Rated boiler horsepower.* The boiler output rating assigned by the manufactu
 
 c. *Steam generator.* A pressure-containing heat exchanger or boiler system that transfers heat to water to produce steam for an external process or prime mover.
 
-d. *Factor of evaporation.* The ratio of the heat required to produce one pound of steam at the actual operating condition from the actual feedwater condition to the heat required to evaporate one pound of water from and at 212 °F.
+d. *Factor of evaporation.* The ratio of the heat required to produce one pound of steam at the actual operating condition from the actual feedwater condition to the heat required to evaporate one pound of water from and at 212 deg F.
 
-e. *Equivalent evaporation.* The actual evaporation converted to the equivalent mass of water evaporated from and at 212 °F. It permits comparison of boilers operating at different feedwater and steam conditions.
+e. *Equivalent evaporation.* The actual evaporation converted to the equivalent mass of water evaporated from and at 212 deg F. It permits comparison of boilers operating at different feedwater and steam conditions.
 
 *2. For a 100 HP fire-tube boiler, determine the steaming capacity and theoretical heating surface.*
 
