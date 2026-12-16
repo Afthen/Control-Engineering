@@ -6,17 +6,17 @@
 
 *I. OBJECTIVES*
 
-1. Determine the coefficient of discharge, \(C_d\), from the falling-head test of a reservoir.
+1. Determine the coefficient of discharge, $C_d$, from the falling-head test of a reservoir.
 2. Examine the relationship between elapsed time and the square root of the instantaneous head.
 3. Compare the result with the constant-head method and discuss the limitations of the falling-head approximation.
 
 *II. THEORY*
 
-For a circular orifice of area \(A_o\), the discharge under an instantaneous head \(h\) is
+For a circular orifice of area $A_o$, the discharge under an instantaneous head $h$ is
 
 $ Q = C_d A_o sqrt(2 g h) $
 
-As the reservoir drains, its water level falls. If the reservoir has a constant effective cross-sectional area \(A_R\), conservation of volume gives
+As the reservoir drains, its water level falls. If the reservoir has a constant effective cross-sectional area $A_R$, conservation of volume gives
 
 $ A_R (dh/dt) = -Q $
 
@@ -24,7 +24,7 @@ Substituting the orifice discharge equation:
 
 $ A_R (dh/dt) = -C_d A_o sqrt(2 g h) $
 
-Separate variables and integrate from the initial head \(h_1\) at \(t=0\) to a later head \(h\) at elapsed time \(t\):
+Separate variables and integrate from the initial head $h_1$ at $t=0$ to a later head $h$ at elapsed time $t$:
 
 $ integral_0^t dt = - A_R/(C_d A_o sqrt(2g)) integral_(h_1)^h dh/sqrt(h) $
 
@@ -32,7 +32,7 @@ The integrated result is
 
 $ t = (A_R/(C_d A_o)) sqrt(2/g) (sqrt(h_1)-sqrt(h)) $
 
-For a plot of \(t\) against \(\sqrt h\), the gradient \(m\) is negative:
+For a plot of $t$ against $\sqrt h$, the gradient $m$ is negative:
 
 $ m = -(A_R/(C_d A_o)) sqrt(2/g) $
 
@@ -59,19 +59,19 @@ The derivation assumes a constant reservoir area, a constant discharge coefficie
 1. Level the apparatus and install the first orifice plate. Check the seal and ensure that the discharge path is clear.
 2. Raise the overflow tube to obtain the required initial head. Fill the reservoir to just below the top of the scale.
 3. Stop the pump and close the bench supply valve so that the reservoir drains through the selected orifice.
-4. Start the stopwatch when the water level reaches the selected initial scale mark. Record the initial head \(h_1\).
+4. Start the stopwatch when the water level reaches the selected initial scale mark. Record the initial head $h_1$.
 5. Record the falling head at regular 20-second intervals. Read the scale at eye level to reduce parallax error.
 6. Continue until the selected final head is reached. Record the elapsed time for every head reading.
 7. Repeat the test for the second orifice using the same measurement procedure.
-8. Calculate \(\sqrt h\), plot elapsed time \(t\) against \(\sqrt h\), and determine the best-fit gradient for each orifice.
+8. Calculate $\sqrt h$, plot elapsed time $t$ against $\sqrt h$, and determine the best-fit gradient for each orifice.
 
 *V. DATA SHEET*
 
-Record \(A_R\) and \(A_o\) for each test. Use metres for all lengths and square metres for areas.
+Record $A_R$ and $A_o$ for each test. Use metres for all lengths and square metres for areas.
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [\(d\) (m)], [\(A_R\) (\(\mathrm{m^2}\))], [\(h\) (m)], [\(t\) (s)], [\(\sqrt h\) (\(\mathrm{m^{0.5}}\))],
+  [Orifice], [Reading], [$d$ (m)], [$A_R$ ($\text{m}^2$)], [$h$ (m)], [$t$ (s)], [$\sqrt h$ ($\text{m}^{0.5}$)],
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -86,7 +86,7 @@ Record \(A_R\) and \(A_o\) for each test. Use metres for all lengths and square 
 
 #table(
   columns: 4,
-  [Orifice], [Gradient \(m\) (s/\(\mathrm{m^{0.5}}\))], [Area \(A_o\) (\(\mathrm{m^2}\))], [\(C_d\)],
+  [Orifice], [Gradient $m$ (s/$\text{m}^{0.5}$)], [Area $A_o$ ($\text{m}^2$)], [$C_d$],
   [1], [], [], [],
   [2], [], [], [],
 )
@@ -109,13 +109,13 @@ The slope should be negative because elapsed time increases as the head decrease
 
 $ C_d = (A_R/A_o) sqrt(2/g) / abs(m) $
 
-Use \(g=9.81\ \mathrm{m/s^2}\), unless otherwise specified. Show the regression equation, gradient, intercept, and coefficient of determination. Do not use a positive slope without explaining the axis order.
+Use $g=9.81\ \mathrm{m/s^2}$, unless otherwise specified. Show the regression equation, gradient, intercept, and coefficient of determination. Do not use a positive slope without explaining the axis order.
 
 *VII. DISCUSSION*
 
 1. Explain why the reservoir head decreases during the falling-head test.
-2. Why is the slope of \(t\) against \(\sqrt h\) negative?
-3. Discuss the assumption that \(C_d\) remains constant over the measured head range.
+2. Why is the slope of $t$ against $\sqrt h$ negative?
+3. Discuss the assumption that $C_d$ remains constant over the measured head range.
 4. Compare the falling-head coefficient with the constant-head coefficient from Experiment 2. Discuss repeatability, head measurement, reservoir-area measurement, and timing uncertainty.
 5. Explain why a constant-head timed-volume test may be easier to control, while a falling-head test measures a changing transient condition.
 
