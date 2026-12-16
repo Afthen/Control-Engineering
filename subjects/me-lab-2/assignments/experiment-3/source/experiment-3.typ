@@ -6,9 +6,7 @@
 
 *I. OBJECTIVES*
 
-1. Determine the coefficient of discharge, $C_d$, from the falling-head test of a reservoir.
-2. Examine the relationship between elapsed time and the square root of the instantaneous head.
-3. Compare the result with the constant-head method and discuss the limitations of the falling-head approximation.
+Determine the coefficient of discharge from the varying-head test.
 
 
 
@@ -18,35 +16,11 @@ For a circular orifice of area $A_o$, the discharge under an instantaneous head 
 
 $ Q = C_d A_o sqrt(2 g h) $
 
-As the reservoir drains, its water level falls. If the reservoir has a constant effective cross-sectional area $A_R$, conservation of volume gives
-
-$ A_R frac(d h, d t) = -Q $
-
-Substituting the orifice discharge equation:
-
-$ A_R frac(d h, d t) = -C_d A_o sqrt(2 g h) $
-
-Separate variables and integrate from the initial head $h_1$ at $t=0$ to a later head $h$ at elapsed time $t$:
-
-$ integral_0^t d t = - A_R/(C_d A_o sqrt(2g)) integral_(h_1)^h d h/sqrt(h) $
-
-The integrated result is
+As the reservoir drains, its water level falls. The time for the head to fall from the initial head $h_1$ to a later head $h$ is
 
 $ t = (A_R/(C_d A_o)) sqrt(2/g) (sqrt(h_1)-sqrt(h)) $
 
-For a plot of $t$ against $sqrt(h)$, the gradient $m$ is negative:
-
-$ m = -(A_R/(C_d A_o)) sqrt(2/g) $
-
-Thus,
-
-$ C_d = -(A_R/A_o) sqrt(2/g) / m $
-
-Equivalently, use the magnitude of the gradient:
-
-$ C_d = (A_R/A_o) sqrt(2/g) / abs(m) $
-
-The derivation assumes a constant reservoir area, a constant discharge coefficient over the tested head range, and quasi-steady orifice flow. If the apparatus has a secondary chamber or a nonuniform reservoir section, use the effective area specified for the actual water-level range.
+Plot time $t$ against $sqrt(h)$ and determine the slope. The coefficient of discharge is calculated using the expression in the assignment.
 
 *III. APPARATUS*
 
@@ -107,23 +81,7 @@ Record $A_R$ and $A_o$ for each test. Use metres for all lengths and square metr
 
 *VI. COMPUTATIONS*
 
-Calculate the orifice area:
-
-$ A_o = pi d^2/4 $
-
-For each head reading, calculate:
-
-$ u = sqrt(h) $
-
-Fit the linear relation:
-
-$ t = m u + b $
-
-The slope should be negative because elapsed time increases as the head decreases. Calculate:
-
-$ C_d = (A_R/A_o) sqrt(2/g) / abs(m) $
-
-Use $g=9.81 "m"/"s"^2$, unless otherwise specified. Show the regression equation, gradient, intercept, and coefficient of determination. Do not use a positive slope without explaining the axis order.
+Plot time $t$ against $sqrt(h)$ and determine the slope. Calculate $C_d$ using the equation provided in the assignment.
 
 #pagebreak()
 
