@@ -58,7 +58,57 @@ Start-up, firing, shutdown, blowdown, and isolation must follow the boiler manuf
 7. Shutdown is performed using the approved sequence. The steam, fuel, and feedwater systems are placed in the required condition without defeating protective controls.
 8. Before inspection or maintenance, the boiler is isolated from all energy and fluid sources, depressurized, cooled, drained where required, and verified safe under the site's isolation procedure.
 
-*VI. DO'S AND DON'TS IN BOILER OPERATION*
+*VI. SET-UP OF APPARATUS*
+
+*Front view*
+
+#box(width: 100%, stroke: 0.7pt, inset: 8pt)[
+  #align(center)[*EARIST FIRE-TUBE BOILER*]
+  #grid(columns: (1fr, 1fr, 1fr), gutter: 6pt,
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam pressure gauge]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam space / shell]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Safety valve]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Water-level gauge]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Furnace / firebox]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Main steam stop valve]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Burner assembly]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Feedwater connection]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Blowdown valve]],
+  )
+]
+
+*Rear view*
+
+#box(width: 100%, stroke: 0.7pt, inset: 8pt)[
+  #align(center)[*REAR OF BOILER*]
+  #grid(columns: (1fr, 1fr), gutter: 6pt,
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Rear tube sheet / tube ends]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Rear access cover]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Flue-gas passage]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Chimney / stack connection]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Inspection access]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Drain / blowdown connection]],
+  )
+]
+
+*Side view*
+
+#box(width: 100%, stroke: 0.7pt, inset: 8pt)[
+  #align(center)[*SIDE ELEVATION*]
+  #grid(columns: (1fr, 1fr, 1fr), gutter: 6pt,
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam space]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Boiler shell]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Safety valve]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Water space]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Fire tubes]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam outlet]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Furnace / firebox]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Burner]],
+    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Feedwater inlet]],
+  )
+]
+
+*VII. DO'S AND DON'TS IN BOILER OPERATION*
 
 *Do*
 
@@ -86,7 +136,7 @@ Start-up, firing, shutdown, blowdown, and isolation must follow the boiler manuf
 9. Do not perform internal work until positive isolation and a safe zero-energy condition have been verified.
 10. Do not allow untrained persons to enter restricted boiler areas or operate the equipment.
 
-*VII. CLASSIFICATION OF BOILERS*
+*VIII. CLASSIFICATION OF BOILERS*
 
 *1. According to the contents of the tubes*
 
@@ -133,7 +183,7 @@ Boilers may be fired by solid, liquid, or gaseous fuels, heated electrically, or
   [Heat-transfer arrangement], [Gas-to-water through tube walls], [Gas-to-water through tube walls],
 )
 
-*VIII. BOILER ROOM ENTRY AND LOCATION*
+*IX. BOILER ROOM ENTRY AND LOCATION*
 
 *1. What should an engineer do first when entering a boiler room? Why?*
 
@@ -154,7 +204,7 @@ A boiler should be installed in a purpose-designed boiler room or plant area tha
 
 The final location must be approved against the boiler manufacturer's installation requirements and the governing local regulations. There is no single separation distance that applies to every boiler installation.
 
-*IX. MAINTENANCE SCHEDULE AND CHECKLIST*
+*X. MAINTENANCE SCHEDULE AND CHECKLIST*
 
 The schedule below is a planning checklist. The manufacturer's manual, competent-person examination scheme, water-treatment program, local regulations, and site risk assessment determine the actual inspection and service intervals. Work on pressure parts, burners, safety valves, and electrical controls must be performed by qualified personnel.
 
@@ -177,11 +227,11 @@ The schedule below is a planning checklist. The manufacturer's manual, competent
   [Annually], [Review operating procedures, emergency plan, operator training, and maintenance history.], [Updated documents and training records.],
 )
 
-*X. CONCLUSION AND RECOMMENDATION*
+*XI. CONCLUSION AND RECOMMENDATION*
 
 Safe boiler operation depends on the coordinated function of the pressure vessel, furnace and heat-transfer surfaces, feedwater system, burner, controls, and independent protective devices. The operator must maintain water level and pressure within the manufacturer's limits, monitor combustion and feedwater conditions, and respond to abnormal indications before they develop into unsafe operation. Fire-tube and water-tube boilers differ in which fluid passes through the tubes, affecting their construction and typical pressure and capacity ranges. A maintenance schedule is effective only when inspections and functional tests are recorded, defects are assigned for correction, and pressure-part or safety-device work is handled by qualified personnel.
 
-*XI. REFERENCES*
+*XII. REFERENCES*
 
 Health and Safety Executive. (2011, updated 2021). *Safe management of industrial steam and hot water boilers* (INDG436). #link("https://www.hse.gov.uk/pubns/indg436.htm")[HSE].
 
