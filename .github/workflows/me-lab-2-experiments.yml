@@ -52,14 +52,37 @@ jobs:
       - name: Install PDF inspection tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes poppler-utils
+          sudo apt-get install --yes poppler-utils unzip
 
-      - name: Verify required font and build all reports
+      - name: Install Roboto Flex variable font
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive_url="https://github.com/googlefonts/roboto-flex/releases/download/3.200/roboto-flex-fonts.zip"
+          curl --fail --location --silent --show-error "$archive_url" --output /tmp/roboto-flex-fonts.zip
+          mkdir -p /tmp/roboto-flex /home/runner/.local/share/fonts
+          unzip -q /tmp/roboto-flex-fonts.zip -d /tmp/roboto-flex
+          font_file="$(find /tmp/roboto-flex -type f -name 'RobotoFlex[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,opsz,slnt,wdth,wght].ttf' -print -quit)"
+          test -n "$font_file"
+          install -m 644 "$font_file" /home/runner/.local/share/fonts/RobotoFlex-Variable.ttf
+          fc-cache --force /home/runner/.local/share/fonts
+
+      - name: Verify Roboto Flex width axis and build all reports
         shell: bash
         run: |
           set -euo pipefail
           typst --version
-          typst fonts | grep -Fx 'Libertinus Serif'
+          typst fonts | grep -Fx 'Roboto Flex'
+          python -m pip install --quiet fonttools
+          python - <<'PY'
+          from fontTools.ttLib import TTFont
+          path = "/home/runner/.local/share/fonts/RobotoFlex-Variable.ttf"
+          axes = {axis.axisTag: axis for axis in TTFont(path)["fvar"].axes}
+          assert "wdth" in axes, "Roboto Flex is missing its width axis"
+          assert axes["wdth"].minValue <= 50 <= axes["wdth"].maxValue, axes["wdth"]
+          assert "wght" in axes, "Roboto Flex is missing its weight axis"
+          print(f"Verified Roboto Flex wdth={axes['wdth'].minValue:g}..{axes['wdth'].maxValue:g}, wght={axes['wght'].minValue:g}..{axes['wght'].maxValue:g}")
+          PY
           bash -n subjects/me-lab-2/build-experiments.sh
           bash subjects/me-lab-2/build-experiments.sh
 
