@@ -29,7 +29,7 @@ For the third pass:
 
 $ A_3 = pi D_(12) L N $
 
-The third-pass diameter is written as $D_("i3")$ to distinguish it from the second-pass diameter. The actual tube count and diameter must be taken from the measured boiler arrangement.
+
 
 For a circular crown-sheet projection with tube and furnace openings, the net projected area may be expressed as
 
