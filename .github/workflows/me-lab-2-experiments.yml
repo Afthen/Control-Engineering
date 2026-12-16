@@ -73,8 +73,9 @@ jobs:
           set -euo pipefail
           typst --version
           typst fonts | grep -Fx 'Roboto Flex'
-          python -m pip install --quiet fonttools
-          python - <<'PY'
+          python -m venv /tmp/fonttools-env
+          /tmp/fonttools-env/bin/pip install --quiet fonttools
+          /tmp/fonttools-env/bin/python - <<'PY'
           from fontTools.ttLib import TTFont
           path = "/home/runner/.local/share/fonts/RobotoFlex-Variable.ttf"
           axes = {axis.axisTag: axis for axis in TTFont(path)["fvar"].axes}
