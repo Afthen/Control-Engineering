@@ -141,7 +141,7 @@ The discussion above is theoretical. It does not represent observations from a c
 
 *VIII. CONCLUSION*
 
-State whether the objectives were achieved. Report the measured coefficient of velocity for each orifice and the corresponding head condition. Base the conclusion on the calculated results rather than on expected or assumed values.
+The theoretical relationship between jet trajectory and coefficient of velocity has been established. Under the stated assumptions, the coefficient can be obtained from the gradient of a plot of $x$ against $sqrt(yh)$ using $C_v=m/2$. Because the experiment was not conducted, no measured coefficient, comparison between orifices, or experimental validation can be reported. The objective of explaining the method is addressed, while the objective of determining an experimental value remains unfulfilled.
 
 *IX. REFERENCES*
 
