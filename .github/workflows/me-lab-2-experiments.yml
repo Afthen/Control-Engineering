@@ -1,0 +1,75 @@
+name: Build ME Lab 2 - Experiments 1-7
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'subjects/me-lab-2/assignments/experiment-1/**'
+      - 'subjects/me-lab-2/assignments/experiment-2/**'
+      - 'subjects/me-lab-2/assignments/experiment-3/**'
+      - 'subjects/me-lab-2/assignments/experiment-4/**'
+      - 'subjects/me-lab-2/assignments/experiment-5/**'
+      - 'subjects/me-lab-2/assignments/experiment-6/**'
+      - 'subjects/me-lab-2/assignments/experiment-7/**'
+      - 'subjects/me-lab-2/templates/**'
+      - 'subjects/me-lab-2/build-experiments.sh'
+      - '.github/workflows/me-lab-2-experiments.yml'
+      - 'subjects/me-lab-2/README.md'
+  push:
+    branches: [main]
+    paths:
+      - 'subjects/me-lab-2/assignments/experiment-1/**'
+      - 'subjects/me-lab-2/assignments/experiment-2/**'
+      - 'subjects/me-lab-2/assignments/experiment-3/**'
+      - 'subjects/me-lab-2/assignments/experiment-4/**'
+      - 'subjects/me-lab-2/assignments/experiment-5/**'
+      - 'subjects/me-lab-2/assignments/experiment-6/**'
+      - 'subjects/me-lab-2/assignments/experiment-7/**'
+      - 'subjects/me-lab-2/templates/**'
+      - 'subjects/me-lab-2/build-experiments.sh'
+      - '.github/workflows/me-lab-2-experiments.yml'
+      - 'subjects/me-lab-2/README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: me-lab-2-experiments-1-7-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-experiments-1-7:
+    name: Compile, render, and QA Experiments 1-7
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Typst
+        uses: typst-community/setup-typst@v4
+
+      - name: Install PDF inspection tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes poppler-utils
+
+      - name: Verify required font and build all reports
+        shell: bash
+        run: |
+          set -euo pipefail
+          typst --version
+          typst fonts | grep -Fx 'Libertinus Serif'
+          bash -n subjects/me-lab-2/build-experiments.sh
+          bash subjects/me-lab-2/build-experiments.sh
+
+      - name: Upload PDFs, page previews, and QA reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: me-lab-2-experiments-1-7
+          path: |
+            build/me-lab-2/assignments/experiment-*/pdf/*.pdf
+            build/me-lab-2/assignments/experiment-*/previews/page-*.png
+            build/me-lab-2/assignments/experiment-*/text/*.txt
+          if-no-files-found: error
+          retention-days: 30
