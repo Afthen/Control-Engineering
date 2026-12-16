@@ -17,7 +17,7 @@
 
 Energy is the capacity of a system to produce a change or perform work. In engineering equipment, energy is transferred or converted between chemical, thermal, mechanical, electrical, pressure, and radiant forms. Energy is conserved: a machine does not create energy, but converts energy supplied to it into a useful output and other forms such as heat, sound, and vibration.
 
-In thermodynamics, *internal energy* is a property of a system associated with its microscopic molecular and atomic states. It is not interchangeable with power or machine output. For this experiment, the phrase energy developed by a machine is interpreted as the principal energy form produced or transferred by the device.
+In thermodynamics, *internal energy* is a property of a system associated with its microscopic molecular and atomic states. It is not interchangeable with power or machine output. Here, energy developed refers to the principal energy form produced or transferred by the device.
 
 Machine capacity is model-specific. The nameplate and manufacturer specifications give the rated input or output; measured performance may differ with the operating load and condition.
 
