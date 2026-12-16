@@ -119,18 +119,6 @@ Report the gradient, intercept, coefficient of determination if available, and c
   [2], [], [],
 )
 
-*VII. DISCUSSION*
-
-1. The actual jet velocity is lower than the ideal velocity because the ideal Bernoulli model neglects viscosity, turbulence, and other energy losses. Flow contraction at the orifice and nonuniform velocity distribution also affect the jet. The coefficient of velocity accounts for the difference between the actual jet speed and the ideal speed.
-
-2. The coefficient is calculated from $C_v=x/(2 sqrt(y h))$. For fixed measured coordinates, an overestimated head makes the calculated coefficient smaller, while an underestimated head makes it larger. For small measurement errors, the relative sensitivity to head is approximately one-half: a 2 percent head error produces about a 1 percent coefficient error in the opposite direction.
-
-3. The jet trajectory is approximately parabolic because the horizontal velocity is treated as constant while the vertical motion is uniformly accelerated by gravity. The derivation assumes a horizontal jet at the orifice, negligible air resistance, constant gravitational acceleration, and sufficiently steady flow. The jet's initial vertical velocity is taken as zero.
-
-4. Orifice geometry influences the jet trajectory through the contraction and flow pattern at the opening. Edge sharpness, surface condition, and diameter affect the issuing jet, while head stability and measurement resolution influence the accuracy of the calculated coefficient.
-
-5. Important uncertainty sources include fluctuating reservoir head, uncertainty in locating the orifice centreline, needle placement relative to the jet, parallax when reading the scale, inconsistent coordinate origins, and limited scale resolution. These affect $x$, $y$, and $h$, and therefore affect the calculated coefficient and regression slope.
-
 *VIII. CONCLUSION*
 
 The jet leaves the orifice with an approximately horizontal velocity and follows a parabolic path under gravity. Combining the horizontal and vertical motion gives $x=2C_v sqrt(y h)$, so the graph of horizontal distance against $sqrt(y h)$ is a straight line with gradient $2C_v$. The coefficient therefore describes how closely the actual jet speed approaches the ideal value predicted by Bernoulli's equation. A value below unity is expected because viscosity, turbulence, and contraction at the orifice reduce the velocity. Comparing the gradients for the two openings shows how their geometry affects the issuing jet. The calculation is especially sensitive to the chosen head and to the location of the jet centreline, so consistent reference points are essential when comparing the orifices.
