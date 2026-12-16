@@ -10,8 +10,8 @@ command -v pdftotext >/dev/null || { echo "pdftotext (Poppler) is required but w
 command -v pdffonts >/dev/null || { echo "pdffonts (Poppler) is required but was not found on PATH." >&2; exit 1; }
 command -v pdftoppm >/dev/null || { echo "pdftoppm (Poppler) is required but was not found on PATH." >&2; exit 1; }
 
-typst fonts | grep -Fx 'Libertinus Serif' >/dev/null || {
-  echo "Required font family Libertinus Serif is unavailable to Typst." >&2
+typst fonts | grep -Fx 'Roboto Flex' >/dev/null || {
+  echo "Required font family Roboto Flex is unavailable to Typst." >&2
   exit 1
 }
 
@@ -41,8 +41,8 @@ for n in 1 2 3 4 5 6 7; do
   pdffonts "$pdf" > "$fonts"
   pdftoppm -png -r 120 "$pdf" "$previews/page"
 
-  grep -qi 'LibertinusSerif' "$fonts" || {
-    echo "$id does not embed the expected Libertinus Serif family." >&2
+  grep -qi 'RobotoFlex' "$fonts" || {
+    echo "$id does not embed the expected Roboto Flex family." >&2
     exit 1
   }
 
