@@ -70,7 +70,7 @@ For an idealized steady cycle, the energy balance is
 
 $ dot(Q)_H = dot(Q)_L + dot(W)_C $
 
-where $\dot Q_H$ is heat rejected at the condenser, $\dot Q_L$ is heat absorbed at the evaporator, and $\dot W_C$ is compressor input. The refrigeration coefficient of performance is
+where $dot(Q)_H$ is heat rejected at the condenser, $dot(Q)_L$ is heat absorbed at the evaporator, and $dot(W)_C$ is compressor input. The refrigeration coefficient of performance is
 
 $ COP_R = dot(Q)_L / dot(W)_C $
 
