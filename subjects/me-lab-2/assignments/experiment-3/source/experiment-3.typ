@@ -14,13 +14,15 @@ Determine the coefficient of discharge from the varying-head test.
 
 For a circular orifice of area $A_o$, the discharge under an instantaneous head $h$ is
 
-$ Q = C_d A_o sqrt(2 g h) $
-
 As the reservoir drains, its water level falls. The time for the head to fall from the initial head $h_1$ to a later head $h$ is
 
 $ t = (A_R/(C_d A_o)) sqrt(2/g) (sqrt(h_1)-sqrt(h)) $
 
-Plot time $t$ against $sqrt(h)$ and determine the slope. The coefficient of discharge is calculated using the expression in the assignment.
+Plot time $t$ against $sqrt(h)$ and determine the slope. The coefficient of discharge is
+
+$ C_d = -(A_R/A_o) sqrt(2/g) / m $
+
+where $m$ is the negative slope of the graph of $t$ against $sqrt(h)$.
 
 *III. APPARATUS*
 
@@ -84,18 +86,6 @@ Record the initial head $h_1$, reservoir area $A_R$, and orifice diameter for ea
 Plot time $t$ against $sqrt(h)$ and determine the slope. Calculate $C_d$ using the equation provided in the assignment.
 
 #pagebreak()
-
-*VII. DISCUSSION*
-
-1. The reservoir head decreases because water leaves through the orifice while the supply is isolated. The water level therefore falls, reducing the hydrostatic pressure difference that drives the discharge.
-
-2. The slope of elapsed time $t$ plotted against $sqrt(h)$ is negative because elapsed time increases as the head decreases. As the test proceeds, $sqrt(h)$ becomes smaller while $t$ becomes larger.
-
-3. Treating $C_d$ as constant simplifies integration of the falling-head equation. In practice, the coefficient may vary with Reynolds number, head, orifice geometry, and flow regime. The assumption is most reasonable over a range in which the flow remains similar and the coefficient changes only slightly.
-
-4. The constant-head method determines discharge from collected volume and time while maintaining a controlled head. The falling-head method infers discharge from the rate of reservoir-level change and depends strongly on the effective reservoir area, head readings, timing, and the assumed constancy of $C_d$. The two methods therefore differ in how discharge is determined and in their sensitivity to measurement conditions.
-
-5. The constant-head method is easier to control because the overflow maintains an approximately fixed driving head during collection. The falling-head method is more transient because the head and discharge change continuously as the reservoir drains. The falling-head method can be useful when timed-volume collection is inconvenient, but it requires accurate measurement of reservoir geometry and water-level change.
 
 *VIII. CONCLUSION*
 
