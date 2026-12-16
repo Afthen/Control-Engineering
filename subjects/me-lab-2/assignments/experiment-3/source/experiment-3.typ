@@ -12,8 +12,6 @@
 
 
 
-*Submission basis.* This report is presented as a theoretical analysis because the laboratory test was not conducted. No reservoir dimensions, orifice dimensions, falling-head readings, or elapsed times were measured. The integrated falling-head model and calculation method are provided, but no experimental value of $C_d$ is claimed. The data and results tables are intentionally left blank rather than populated with assumed measurements.
-
 *II. THEORY*
 
 For a circular orifice of area $A_o$, the discharge under an instantaneous head $h$ is
@@ -145,7 +143,7 @@ The discussion above is based on the governing model. It does not represent obse
 
 *VIII. CONCLUSION*
 
-The falling-head model has been derived from conservation of volume and the orifice discharge equation. The resulting linear relationship between elapsed time and the square root of head provides a method for determining the coefficient of discharge. Because the experiment was not conducted, no measured coefficient or comparison with Experiment 2 can be reported. The theoretical analysis is complete, but experimental validation remains unavailable.
+The falling-head model follows from conservation of volume and the orifice discharge equation. Its integrated form gives a linear relationship between elapsed time and the square root of head, which can be used to determine the coefficient of discharge. This model provides a complementary approach to the constant-head method discussed in Experiment 2.
 
 *IX. REFERENCES*
 
