@@ -6,14 +6,11 @@
 
 *I. OBJECTIVES*
 
-1. Identify the physical construction and principal operating principle of common energy sources and machines.
-2. Describe the energy form supplied to and produced by each device.
-3. Relate the output of each device to its practical application and rated capacity.
-4. Distinguish stored internal energy from energy transfer and conversion in an operating machine.
+Draw and describe the physical construction, internal energy developed, application, and capacity of each listed device.
 
 
 
-*II. INTRODUCTION AND ENERGY CONCEPTS*
+*II. ENERGY CONCEPTS*
 
 Energy is the capacity of a system to produce a change or perform work. In engineering equipment, energy is transferred or converted between chemical, thermal, mechanical, electrical, pressure, and radiant forms. Energy is conserved: a machine does not create energy, but converts energy supplied to it into a useful output and other forms such as heat, sound, and vibration.
 
@@ -39,7 +36,46 @@ Machine capacity is model-specific. The nameplate and manufacturer specification
 14. Steam pump.
 15. AC and DC generators.
 
-*IV. PHYSICAL CONSTRUCTION, ENERGY CONVERSION, AND APPLICATION*
+*IV. INSTALLATION DIAGRAMS*
+
+The diagrams show the principal energy or working-fluid path for each device.
+
+#grid(
+  columns: 3,
+  gutter: 8pt,
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*1. Matches* \
+  Friction → Match head → Flame]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*2. Blowtorch* \
+  Fuel supply → Valve → Burner nozzle → Flame]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*3. Oxy-acetylene* \
+  Oxygen cylinder + Acetylene cylinder → Regulators → Torch → Flame]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*4. Bunsen burner* \
+  Gas supply → Valve + Air inlet → Mixing tube → Burner flame]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*5. Steam boiler* \
+  Fuel + Air → Furnace → Heat-transfer surface → Steam outlet]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*6. AC/DC motor* \
+  Electrical supply → Motor → Shaft → Driven machine]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*7. Electric bulb* \
+  Electrical supply → Lamp contacts → Light source → Light]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*8. Steam turbine* \
+  Boiler steam → Nozzles + Blades → Shaft → Generator/load]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*9. Air compressor* \
+  Motor → Compressor → Receiver → Compressed-air line]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*10. Diesel engine* \
+  Fuel + Air → Cylinder combustion → Piston → Crankshaft]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*11. Steam engine* \
+  Boiler steam → Steam chest → Piston → Connecting rod → Shaft]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*12. Gasoline engine* \
+  Fuel-air mixture → Spark ignition → Piston → Crankshaft]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*13. Blower* \
+  Motor → Impeller → Air outlet / duct]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*14. Steam pump* \
+  Boiler steam → Steam drive → Pump element → Liquid discharge]],
+  [#box(width: 100%, stroke: 0.7pt, inset: 6pt)[*15. AC/DC generator* \
+  Prime mover → Generator shaft → Electrical output]],
+)
+
+*V. PHYSICAL CONSTRUCTION, ENERGY CONVERSION, AND APPLICATION*
 
 *1. Matches*
 
@@ -101,7 +137,7 @@ A steam pump may be a direct-acting reciprocating pump or a steam-driven pump as
 
 A generator consists of a prime mover, magnetic field system, armature or stator windings, rotor where applicable, bearings, frame, and electrical terminals. Mechanical shaft power is converted into electrical power by electromagnetic induction. An AC generator produces alternating voltage; a DC generator uses commutation or an electronic conversion arrangement to provide direct-current output. Applications include power stations, standby supplies, and battery-charging systems. Capacity is stated in kW or kVA, voltage, current, frequency where applicable, and power factor.
 
-*V. ENERGY CONVERSION SUMMARY*
+*VI. ENERGY CONVERSION SUMMARY*
 
 #table(
   columns: 3,
@@ -120,7 +156,7 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 #pagebreak()
 
-*VI. DISCUSSION*
+*VII. DISCUSSION*
 
 1. A motor converts electrical energy into mechanical shaft work, while a generator converts mechanical shaft work into electrical energy. Their energy-conversion directions are opposite. Both operate through electromagnetic interaction, and a reversible electrical machine can often operate as either a motor or a generator when its operating conditions are changed.
 
@@ -132,11 +168,11 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 5. The energy input to a real machine exceeds its useful output because some energy is dissipated through friction, electrical resistance, fluid turbulence, leakage, vibration, sound, and heat transfer to the surroundings. The first law of thermodynamics requires the energy balance to account for these losses and other energy transfers.
 
-*VII. CONCLUSION*
+*VIII. CONCLUSION*
 
 The devices studied illustrate the main energy-conversion paths used in mechanical engineering. Combustion devices convert fuel energy into heat; motors convert electrical energy into shaft work; generators convert shaft work into electricity; turbines and engines convert steam or fuel energy into mechanical power; and pumps, compressors, and blowers transfer mechanical work to fluids. Their capacities must be expressed in terms of the useful output, such as shaft power, electrical output, steam production, or fluid flow and pressure. Friction, electrical resistance, turbulence, leakage, and heat transfer reduce the useful output in every real machine.
 
-*VIII. REFERENCES*
+*IX. REFERENCES*
 
 Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.
 
