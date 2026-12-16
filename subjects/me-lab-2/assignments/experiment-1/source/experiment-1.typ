@@ -102,17 +102,9 @@ Record the head and diameter for each orifice separately. The horizontal positio
 
 *VI. COMPUTATIONS AND RESULTS*
 
-For each measurement:
+For each measurement, calculate $z=sqrt(y h)$ and $C_v=x/(2z)$.
 
-$ z = sqrt(y h) $
-
-$ C_v = x / (2 z) $
-
-For the graphical method, fit a straight line to $x$ versus $z=sqrt(y * h)$:
-
-$ x = m z $
-
-$ C_v = m/2 $
+For the graphical method, fit a straight line to $x$ versus $z=sqrt(y * h)$. The fitted relation is $x=m z$, so $C_v=m/2$.
 
 Report the best-fit gradient and the corresponding coefficient of velocity for each orifice.
 
