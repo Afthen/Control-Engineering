@@ -26,7 +26,9 @@ $ v = C_v sqrt(2 g h) $
 
 After leaving the orifice, the jet is treated as a projectile. Let $x$ be the horizontal distance travelled and $y$ the vertical drop from the jet's initial horizontal centreline. Neglecting air resistance, the horizontal velocity is constant and the vertical motion starts with zero vertical velocity:
 
-$ x = v t \qquad y = 1/2 g t^2 $
+$ x = v t $
+
+$ y = 1/2 g t^2 $
 
 Rearranging the vertical equation gives
 
@@ -108,7 +110,9 @@ $ C_v = x / (2 z) $
 
 For the graphical method, fit a straight line to $x$ versus $z=sqrt(y * h)$:
 
-$ x = m z \qquad C_v = m/2 $
+$ x = m z $
+
+$ C_v = m/2 $
 
 Report the best-fit gradient and the corresponding coefficient of velocity for each orifice.
 
@@ -121,7 +125,7 @@ Report the best-fit gradient and the corresponding coefficient of velocity for e
 
 *VII. CONCLUSION*
 
-The jet leaves the orifice with an approximately horizontal velocity and follows a parabolic path under gravity. Combining the horizontal and vertical motion gives $x=2C_v sqrt(y h)$, so the graph of horizontal distance against $sqrt(y h)$ is a straight line with gradient $2C_v$. The coefficient therefore describes how closely the actual jet speed approaches the ideal value predicted by Bernoulli's equation. A value below unity is expected because viscosity, turbulence, and contraction at the orifice reduce the velocity. Comparing the gradients for the two openings shows how their geometry affects the issuing jet. The calculation is especially sensitive to the chosen head and to the location of the jet centreline, so consistent reference points are essential when comparing the orifices.
+The jet follows a parabolic path after leaving the orifice. Combining horizontal and vertical motion gives $x=2C_v sqrt(y h)$, so the graph of $x$ against $sqrt(y h)$ has gradient $2C_v$. The coefficient compares actual jet speed with the ideal Bernoulli velocity and is expected to be below unity because of viscous losses and jet contraction. Consistent head and coordinate measurements are essential when comparing the two orifices.
 
 *VIII. REFERENCES*
 
