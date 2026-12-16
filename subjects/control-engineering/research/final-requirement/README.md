@@ -19,15 +19,15 @@ The mathematical model is a simplified local linearization, not a plant-specific
 
 ## Formatting and build
 
-The document uses A4 paper, 2 cm page margins, a 1 cm inset page border, Roboto at 12 pt with 50% stretch, and a filled six-cell identity/course/date table. Ordinary text uses one size; emphasis and structural hierarchy use bold and paragraph organization.
+The document uses A4 paper, 2 cm page margins, a 1 cm inset page border, Typst's default font at 12 pt with 50% stretch, and a filled six-cell identity/course/date table. Ordinary text uses one size; emphasis and structural hierarchy use bold and paragraph organization.
 
-The build requires Typst, Poppler utilities, and the Roboto font. From the repository root:
+The build requires Typst and Poppler utilities. From the repository root:
 
 \`\`\`bash
 bash subjects/control-engineering/research/final-requirement/build.sh
 \`\`\`
 
-The build compiles the source, verifies the embedded font, checks required assignment sections and citation identifiers, renders every page, and verifies that the preview count matches the PDF page count.
+The build compiles the source, verifies Typst's default font in the PDF, checks required assignment sections and citation identifiers, renders every page, and verifies that the preview count matches the PDF page count.
 
 ## Technical model boundaries
 
@@ -39,4 +39,4 @@ The build compiles the source, verifies the embedded font, checks required assig
 
 ## GitHub Actions
 
-The dedicated workflow \`.github/workflows/build-francis-turbine-paper.yml\` builds the paper on pushes to its candidate branches, on pull requests targeting \`main\`, and by manual dispatch. It installs Roboto and Poppler, runs \`build.sh\`, and uploads the PDF, previews, extracted text, and font report. Generated outputs are published to the candidate branch after a successful push build. The Experiment 10 workflow remains separate.
+The dedicated workflow \`.github/workflows/build-francis-turbine-paper.yml\` builds the paper on pushes to its candidate branches, on pull requests targeting \`main\`, and by manual dispatch. It installs Poppler, runs \`build.sh\`, and uploads the PDF, previews, extracted text, and font report. Generated outputs are published to the candidate branch after a successful push build. The Experiment 10 workflow remains separate.
