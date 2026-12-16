@@ -6,9 +6,7 @@
 
 *I. OBJECTIVES*
 
-1. Determine the coefficient of velocity, $C_v$, for two small orifices.
-2. Relate the measured jet trajectory to the theoretical velocity predicted by Bernoulli's equation.
-3. Compare the results obtained from the two orifices and identify likely sources of experimental uncertainty.
+Determine the coefficient of velocity of two small orifices.
 
 
 
@@ -71,7 +69,7 @@ Use SI units throughout the calculation. The horizontal and vertical coordinates
 
 *V. DATA SHEET*
 
-Record the head and diameter for each orifice separately. The horizontal positions from 0.05 m to 0.40 m are the nominal measurement stations specified in the assignment. Do not combine readings taken at different heads in one regression unless the head value is included in the calculation for every point.
+Record the head and diameter for each orifice separately. The horizontal positions from 0.05 m to 0.40 m are the nominal measurement stations specified in the assignment. 
 
 #table(
   columns: 7,
@@ -115,12 +113,10 @@ $ x = m z + b \qquad C_v = m/2 $
 Report the gradient, intercept, coefficient of determination if available, and calculated $C_v$. A physically consistent result should have a positive gradient and a coefficient below unity for this idealized comparison. Do not force the regression through the origin unless the measurement method and plotted data justify that constraint.
 
 #table(
-  columns: 5,
-  table.header([Orifice], [Head (m)], [Gradient $m$], [$C_v=m/2$], [$R^2$]),
-  [1], [], [], [], [],
-  [1], [], [], [], [],
-  [2], [], [], [], [],
-  [2], [], [], [], [],
+  columns: 3,
+  table.header([Orifice], [Average gradient], [$C_v$]),
+  [1], [], [],
+  [2], [], [],
 )
 
 *VII. DISCUSSION*
