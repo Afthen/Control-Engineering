@@ -208,17 +208,17 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Islanded operation — speed/frequency regulation*]
-    #node("Speed reference and summing junction", "Error: Δω_ref − measured Δω")
+    #node("Speed reference and summing junction", [Error: $e(s) = Delta omega_ref(s) - Delta omega(s)$])
     #align(center)[↓]
-    #node("PI governor controller", "G_c(s); calculates the gate command")
+    #node("PI governor controller", [$G_c(s)$; calculates the gate command])
     #align(center)[↓]
-    #node("Hydraulic servo and wicket gates", "G_y(s); positions the guide vanes")
+    #node("Hydraulic servo and wicket gates", [$G_y(s)$; positions the guide vanes])
     #align(center)[↓]
-    #node("Penstock and Francis turbine", "G_t(s); water inertia and inverse response")
+    #node("Penstock and Francis turbine", [$G_t(s)$; water inertia and inverse response])
     #align(center)[↓]
-    #node("Synchronous generator", "G_g(s); ΔP_m − ΔP_e drives rotor acceleration")
+    #node("Synchronous generator", [$G_g(s)$; $Delta P_m(s) - Delta P_e(s)$ drives rotor acceleration])
     #align(center)[↓]
-    #node("Measured rotor speed / frequency", "↶ Negative speed feedback: measured Δω returns to the summing junction")
+    #node("Measured rotor speed / frequency", [Negative speed feedback: $Delta omega(s)$ returns to the summing junction])
     #align(center)[#text(style: "italic")[Electrical load changes affect the generator power balance.]]
   ],
   caption: [Simplified islanded speed-control loop. The generator swing dynamics are part of the controlled plant.]
@@ -227,16 +227,16 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
     #align(center)[*Grid-connected operation — primary frequency response*]
-    #node("Power reference and droop summing junction", "Governor command includes −Δω_grid / R")
+    #node("Power reference and droop summing junction", [Governor command: $Delta P_c(s) = Delta P_r(s) - frac(Delta omega_g(s), R)$])
     #align(center)[↓]
-    #node("Governor controller and hydraulic servo", "Control compensation and gate actuation")
+    #node("Governor controller and hydraulic servo", [$G_c(s) G_y(s)$; control compensation and gate actuation])
     #align(center)[↓]
-    #node("Wicket gates and Francis turbine", "Water flow is adjusted to change turbine torque")
+    #node("Wicket gates and Francis turbine", [$G_t(s)$; water flow is adjusted to change turbine torque])
     #align(center)[↓]
-    #node("Mechanical-power response", "ΔP_m changes the unit's active-power contribution")
+    #node("Mechanical-power response", [$Delta P_m(s)$ changes the unit\'s active-power contribution])
     #align(center)[↓]
-    #node("Synchronous generator and interconnected grid", "Mechanical power supports the interconnected system")
-    #align(center)[↺ #text(style: "italic")[Measured grid-frequency deviation returns through the permanent-droop characteristic.]]
+    #node("Synchronous generator and interconnected grid", [Mechanical power supports the interconnected system])
+    #align(center)[#text(style: "italic")[Measured grid-frequency deviation $Delta omega_g(s)$ returns through the permanent-droop characteristic.]]
   ],
   caption: [Simplified grid-connected governor droop response. The network, not an individual unit, determines system frequency.]
 )
