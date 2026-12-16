@@ -76,7 +76,7 @@ $ "COP"_R = dot(Q)_L / dot(W)_C $
 
 The air-side temperature drop across the evaporator is
 
-$ Delta T_(evap) = T_(air,in) - T_(air,out) $
+$ Delta T_("evap") = T_("air,in") - T_("air,out") $
 
 A larger temperature drop alone does not establish a higher refrigeration capacity. Airflow rate and the air-side heat capacity rate must also be known.
 
