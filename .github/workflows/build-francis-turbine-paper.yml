@@ -35,14 +35,10 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Install fonts and PDF tools
+      - name: Install PDF tools
         run: |
           sudo apt-get update
-          sudo apt-get install --yes poppler-utils fonts-roboto-unhinted
-          sudo find /usr/share/fonts -type f -iname '*RobotoCondensed*' -delete
-          sudo fc-cache -f
-          test "$(fc-match -f '%{family}' 'Roboto:style=Regular')" = "Roboto"
-          test "$(fc-match -f '%{family}' 'Roboto:style=Bold')" = "Roboto"
+          sudo apt-get install --yes poppler-utils
 
       - name: Set up Typst
         uses: typst-community/setup-typst@v4

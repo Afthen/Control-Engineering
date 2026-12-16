@@ -34,12 +34,12 @@ pdfinfo "$PDF"
 pdftotext -layout "$PDF" "$TEXT"
 pdffonts "$PDF" > "$FONTS"
 
-grep -qi 'Roboto' "$FONTS" || {
-  echo "The rendered PDF does not embed Roboto." >&2
+grep -qi 'LibertinusSerif' "$FONTS" || {
+  echo "The rendered PDF does not use Typst's default Libertinus Serif family." >&2
   exit 1
 }
-if grep -Eqi 'RobotoCondensed' "$FONTS"; then
-  echo "The rendered PDF unexpectedly uses a condensed or default substitute font." >&2
+if grep -Eqi 'Roboto' "$FONTS"; then
+  echo "The rendered PDF unexpectedly uses Roboto instead of Typst's default font." >&2
   exit 1
 fi
 

@@ -30,7 +30,6 @@
 )
 
 #set text(
-  font: "Roboto",
   stretch: 50%,
   size: 12pt,
 )

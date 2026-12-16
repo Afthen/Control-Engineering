@@ -18,7 +18,7 @@
     )
   )
 )
-#set text(font: "Roboto", stretch: 50%, size: 12pt, lang: "en")
+#set text(stretch: 50%, size: 12pt, lang: "en")
 #set par(justify: true)
 #set heading(numbering: none, outlined: true)
 #show heading: set text(size: 12pt, weight: "bold")
