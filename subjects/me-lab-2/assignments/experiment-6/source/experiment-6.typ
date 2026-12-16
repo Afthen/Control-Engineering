@@ -27,39 +27,39 @@ $ A_F = pi D_m L N_1 $
 
 For the second pass:
 
-$ A_2 = pi D_(i2) L N_2 $
+$ A_2 = pi D_("i2") L N_2 $
 
 For the third pass:
 
-$ A_3 = pi D_(i3) L N_3 $
+$ A_3 = pi D_("i3") L N_3 $
 
-The third-pass diameter is written as $D_{i3}$ to distinguish it from the second-pass diameter. The actual tube count and diameter must be taken from the measured boiler arrangement.
+The third-pass diameter is written as $D_("i3")$ to distinguish it from the second-pass diameter. The actual tube count and diameter must be taken from the measured boiler arrangement.
 
 For a circular crown-sheet projection with tube and furnace openings, the net projected area may be expressed as
 
-$ A_(cs) = pi/4 (d_(Cn)^2 - D_m^2 - N_2 D_(i2)^2 - N_3 D_(i3)^2) $
+$ A_("cs") = pi/4 (d_("Cn")^2 - D_m^2 - N_2 D_("i2")^2 - N_3 D_("i3")^2) $
 
 Use this expression only when the measured crown sheet is circular and the listed openings are the complete set of areas to be excluded. If the actual crown-sheet shape or opening arrangement differs, calculate the exposed area from the actual geometry instead.
 
 The total heating surface is
 
-$ HS = A_F + A_2 + A_3 + A_(cs) $
+$ HS = A_F + A_2 + A_3 + A_("cs") $
 
 All dimensions in a calculation must use the same unit. If diameters and lengths are measured in inches, the resulting area is in square inches. Convert to square feet by dividing by 144:
 
-$ HS_(ft^2) = HS_(in^2)/144 $
+$ HS_("ft^2") = HS_("in^2")/144 $
 
 A conventional boiler horsepower represents the evaporation of 34.5 lb of water per hour from and at 212 deg F. Its equivalent heat rate is approximately 33,475 Btu/h. The equivalent evaporation is
 
-$ E_(eq) = E_(actual) F_E $
+$ E_("eq") = E_("actual") F_E $
 
 where $F_E$ is the factor of evaporation. On a heat-content basis,
 
-$ F_E = (h_s - h_fw)/970.3 $
+$ F_E = (h_s - h_("fw"))/970.3 $
 
-where $h_s$ is the specific enthalpy of steam at the stated condition and $h_fw$ is the feedwater enthalpy, both in Btu/lb. The developed boiler horsepower is
+where $h_s$ is the specific enthalpy of steam at the stated condition and $h_("fw")$ is the feedwater enthalpy, both in Btu/lb. The developed boiler horsepower is
 
-$ BHP_(developed) = E_(eq)/34.5 $
+$ BHP_("developed") = E_("eq")/34.5 $
 
 For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately $0.91\ "m"^2$ per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
 
@@ -98,10 +98,10 @@ For the heating-surface guideline stated in the assignment, a fire-tube boiler u
 #table(
   columns: 2,
   [Reference heating surface], [Experimental heating surface],
-  [__________ ft²], [__________ ft²],
+  [], [],
 )
 
-Percent difference: __________________
+Percent difference: calculate from the measured and reference values.
 
 *VI. COMPUTATIONS*
 
@@ -111,33 +111,33 @@ $ A_F = pi D_m L N_1 $
 
 *2. Second pass*
 
-$ A_2 = pi D_(i2) L N_2 $
+$ A_2 = pi D_("i2") L N_2 $
 
 *3. Third pass*
 
-$ A_3 = pi D_(i3) L N_3 $
+$ A_3 = pi D_("i3") L N_3 $
 
 *4. Crown sheet*
 
-$ A_(cs) = pi/4 (d_(Cn)^2 - D_m^2 - N_2 D_(i2)^2 - N_3 D_(i3)^2) $
+$ A_("cs") = pi/4 (d_("Cn")^2 - D_m^2 - N_2 D_("i2")^2 - N_3 D_("i3")^2) $
 
 *5. Total heating surface*
 
-$ HS = A_F + A_2 + A_3 + A_(cs) $
+$ HS = A_F + A_2 + A_3 + A_("cs") $
 
 *6. Percent difference*
 
-$ percent " difference" = abs(HS_(exp)-HS_(ref))/HS_(ref) times 100percent $
+$ percent " difference" = abs(HS_("exp")-HS_("ref"))/HS_("ref") times 100percent $
 
 *7. 100 boiler-horsepower fire-tube boiler*
 
 Steaming capacity at the conventional equivalent-evaporation basis:
 
-$ E_(eq) = 100 times 34.5 = 3450 " lb/h" $
+$ E_("eq") = 100 times 34.5 = 3450 " lb/h" $
 
 Theoretical heating surface using the assignment's fire-tube guideline:
 
-$ HS_(theoretical) = 100 times 0.91 = 91 " m"^2 $
+$ HS_("theoretical") = 100 times 0.91 = 91 " m"^2 $
 
 $ 91 " m"^2 times 10.7639 = 979.5 " ft"^2 $
 
