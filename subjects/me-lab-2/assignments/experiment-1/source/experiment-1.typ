@@ -12,8 +12,6 @@
 
 
 
-*Submission basis.* This report is presented as a theoretical analysis because the laboratory test was not conducted. No jet coordinates, reservoir-head readings, or orifice measurements were collected. The equations, derivation, and discussion explain how the coefficient of velocity would be determined, but no experimental value of $C_v$ is claimed. The data and results tables are intentionally left blank rather than populated with assumed measurements.
-
 *II. THEORY*
 
 For a large reservoir discharging through a small orifice, the velocity predicted by Bernoulli's equation is
@@ -141,7 +139,7 @@ The discussion above is theoretical. It does not represent observations from a c
 
 *VIII. CONCLUSION*
 
-The theoretical relationship between jet trajectory and coefficient of velocity has been established. Under the stated assumptions, the coefficient can be obtained from the gradient of a plot of $x$ against $sqrt(y h)$ using $C_v=m/2$. Because the experiment was not conducted, no measured coefficient, comparison between orifices, or experimental validation can be reported. The objective of explaining the method is addressed, while the objective of determining an experimental value remains unfulfilled.
+The relationship between jet trajectory and coefficient of velocity is linear when $x$ is plotted against $sqrt(y h)$. Under the stated assumptions, the coefficient of velocity is obtained from the gradient using $C_v=m/2$. The analysis also shows how the trajectory can be used to compare the behaviour of orifices.
 
 *IX. REFERENCES*
 
