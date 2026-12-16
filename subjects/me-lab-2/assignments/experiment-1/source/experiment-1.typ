@@ -77,7 +77,7 @@ Record the head and diameter for each orifice separately. The horizontal positio
 
 #table(
   columns: 7,
-  [Orifice], [Head $h$ (m)], [Diameter $d$ (m)], [Point], [$x$ (m)], [$y$ (m)], [$sqrt(y * h)$ (m)],
+  table.header([Orifice], [Head $h$ (m)], [Diameter $d$ (m)], [Point], [$x$ (m)], [$y$ (m)], [$sqrt(y * h)$ (m)]),
   [1], [], [], [1], [0.05], [], [],
   [1], [], [], [2], [0.10], [], [],
   [1], [], [], [3], [0.15], [], [],
@@ -118,7 +118,7 @@ Report the gradient, intercept, coefficient of determination if available, and c
 
 #table(
   columns: 5,
-  [Orifice], [Head (m)], [Gradient $m$], [$C_v=m/2$], [$R^2$],
+  table.header([Orifice], [Head (m)], [Gradient $m$], [$C_v=m/2$], [$R^2$]),
   [1], [], [], [], [],
   [1], [], [], [], [],
   [2], [], [], [], [],
