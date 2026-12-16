@@ -181,7 +181,7 @@ The actual boiler heating surface and percent difference remain undetermined. No
 
 *IX. CONCLUSION AND RECOMMENDATION*
 
-Report the measured heating surface, reference value, and percent difference. Identify any dimensions or geometric assumptions that materially affect the result. Recommend repeat measurements where the access or measurement reference was uncertain.
+The report establishes the formulas required to calculate the heating surface of the furnace, tube passes, and crown sheet, and completes the theoretical 100-BHP calculation using the assignment's stated guideline. The actual heating surface and percent difference cannot be determined because the boiler was not surveyed and the required dimensions and verified reference value are unavailable. Those values must remain unreported rather than estimated. The theoretical result of 91 m², equivalent to approximately 979.5 ft², is a guideline-based calculation and must not be presented as the measured area or manufacturer's rating.
 
 *X. REFERENCES*
 
