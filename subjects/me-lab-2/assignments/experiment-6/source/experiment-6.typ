@@ -159,7 +159,7 @@ e. *Equivalent evaporation.* The actual evaporation converted to the equivalent 
 
 *2. For a 100 HP fire-tube boiler, determine the steaming capacity and theoretical heating surface.*
 
-The equivalent steaming capacity is $3,450\ \mathrm{lb/h}$. Using the assignment's $0.91\ \mathrm{m^2/BHP}$ guideline, the theoretical heating surface is $91\ \text{m}^2$, or approximately $979.5\ \mathrm{ft^2}$.
+The equivalent steaming capacity is $3,450\ \text{lb/h}$. Using the assignment's $0.91\ \text{m}^2/\text{BHP}$ guideline, the theoretical heating surface is $91\ \text{m}^2$, or approximately $979.5\ \text{ft}^2$.
 
 *VIII. DISCUSSION*
 
