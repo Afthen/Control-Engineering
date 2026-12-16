@@ -110,7 +110,7 @@ For the graphical method, fit a straight line to $x$ versus $z=sqrt(y * h)$:
 
 $ x = m z + b \qquad C_v = m/2 $
 
-Report the gradient, intercept, coefficient of determination if available, and calculated $C_v$. A physically consistent result should have a positive gradient and a coefficient below unity for this idealized comparison. Do not force the regression through the origin unless the measurement method and plotted data justify that constraint.
+Report the best-fit gradient and the corresponding coefficient of velocity for each orifice.
 
 #table(
   columns: 3,
@@ -119,11 +119,11 @@ Report the gradient, intercept, coefficient of determination if available, and c
   [2], [], [],
 )
 
-*VIII. CONCLUSION*
+*VII. CONCLUSION*
 
 The jet leaves the orifice with an approximately horizontal velocity and follows a parabolic path under gravity. Combining the horizontal and vertical motion gives $x=2C_v sqrt(y h)$, so the graph of horizontal distance against $sqrt(y h)$ is a straight line with gradient $2C_v$. The coefficient therefore describes how closely the actual jet speed approaches the ideal value predicted by Bernoulli's equation. A value below unity is expected because viscosity, turbulence, and contraction at the orifice reduce the velocity. Comparing the gradients for the two openings shows how their geometry affects the issuing jet. The calculation is especially sensitive to the chosen head and to the location of the jet centreline, so consistent reference points are essential when comparing the orifices.
 
-*IX. REFERENCES*
+*VIII. REFERENCES*
 
 Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
 
