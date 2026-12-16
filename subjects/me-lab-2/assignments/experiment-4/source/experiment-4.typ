@@ -13,7 +13,7 @@
 
 *II. EQUIPMENT AND TECHNICAL OVERVIEW*
 
-The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, February 2021. It is a bench-mounted vapour-compression refrigeration system using R134a refrigerant. The unit has a nominal overall size of 940 mm × 530 mm × 365 mm. The electrical supply and protection arrangement must be checked against the nameplate and the trainer manual before use.
+The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, February 2021. It is a bench-mounted vapour-compression refrigeration system using R134a refrigerant. The unit has a nominal overall size of 940 mm x 530 mm x 365 mm. The electrical supply and protection arrangement must be checked against the nameplate and the trainer manual before use.
 
 *Major components and their functions*
 
@@ -48,13 +48,13 @@ The trainer demonstrates the four principal processes of a vapour-compression re
       columns: (1fr, 0.22fr, 1fr),
       row-gutter: 6pt,
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*1. COMPRESSOR* \ Low-pressure vapor enters; high-pressure, high-temperature vapor leaves.]],
-      [#align(center)[→]],
+      [#align(center)[->]],
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*2. CONDENSER* \ Heat is rejected to ambient air; vapor condenses to liquid.]],
-      [#align(center)[↑]],
+      [#align(center)[^]],
       [],
-      [#align(center)[↓]],
+      [#align(center)[v]],
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*4. EVAPORATOR* \ Refrigerant absorbs heat from the air and evaporates.]],
-      [#align(center)[←]],
+      [#align(center)[<-]],
       [#box(width: 100%, stroke: 0.7pt, radius: 3pt, inset: 7pt)[*3. EXPANSION VALVE* \ Pressure and temperature decrease as refrigerant is metered.]],
     )
   ],
@@ -105,7 +105,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 #table(
   columns: 9,
-  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (°C)], [Air in (°C)], [Air out (°C)], [$\Delta T_{evap}$ (°C)], [Switch status L/M/H],
+  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [$\Delta T_{evap}$ (deg C)], [Switch status L/M/H],
   [], [0], [], [], [], [], [], [], [],
   [], [5], [], [], [], [], [], [], [],
 )
@@ -114,7 +114,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 #table(
   columns: 9,
-  [Fault], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (°C)], [Air in (°C)], [Air out (°C)], [Switch status L/M/H], [Observed symptom / diagnosis],
+  [Fault], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [Switch status L/M/H], [Observed symptom / diagnosis],
   [1], [1], [], [], [], [], [], [], [],
   [1], [3], [], [], [], [], [], [], [],
   [1], [5], [], [], [], [], [], [], [],
@@ -139,8 +139,8 @@ The assignment's fault labels are functional descriptions. Confirm the actual tr
 *VII. SAFETY AND MAINTENANCE*
 
 1. Operate the trainer only under instructor supervision and within its manual's electrical and thermal limits.
-2. Do not expose R134a to temperatures above the manual's stated limit of 50 °C. Do not open, pierce, vent, or modify the sealed refrigerant circuit.
-3. Treat hot surfaces as a burn hazard. The trainer brief gives an approximate maximum component surface temperature of 60 °C.
+2. Do not expose R134a to temperatures above the manual's stated limit of 50 deg C. Do not open, pierce, vent, or modify the sealed refrigerant circuit.
+3. Treat hot surfaces as a burn hazard. The trainer brief gives an approximate maximum component surface temperature of 60 deg C.
 4. Disconnect the electrical supply before inspection or maintenance. Electrical and refrigeration repairs must be performed by qualified personnel using proper refrigerant recovery equipment.
 5. Test the RCD using the manufacturer's specified procedure and interval. The trainer brief specifies a monthly test using the TEST button.
 6. If the unit has been transported on its side or tilted, allow the manual's specified one-hour settling period before starting it.
