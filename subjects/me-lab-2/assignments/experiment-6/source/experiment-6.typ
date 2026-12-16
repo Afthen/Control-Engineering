@@ -19,7 +19,7 @@ For a cylindrical furnace or tube, the lateral heating surface is
 
 $ A = pi D L N $
 
-where \(D\) is the diameter measured on the heat-receiving side, \(L\) is the exposed length, and \(N\) is the number of similar tubes or surfaces.
+where $D$ is the diameter measured on the heat-receiving side, $L$ is the exposed length, and $N$ is the number of similar tubes or surfaces.
 
 For the furnace pass:
 
@@ -33,7 +33,7 @@ For the third pass:
 
 $ A_3 = pi D_(i3) L N_3 $
 
-The third-pass diameter is written as \(D_{i3}\) to distinguish it from the second-pass diameter. The actual tube count and diameter must be taken from the measured boiler arrangement.
+The third-pass diameter is written as $D_{i3}$ to distinguish it from the second-pass diameter. The actual tube count and diameter must be taken from the measured boiler arrangement.
 
 For a circular crown-sheet projection with tube and furnace openings, the net projected area may be expressed as
 
@@ -53,15 +53,15 @@ A conventional boiler horsepower represents the evaporation of 34.5 lb of water 
 
 $ E_(eq) = E_(actual) F_E $
 
-where \(F_E\) is the factor of evaporation. On a heat-content basis,
+where $F_E$ is the factor of evaporation. On a heat-content basis,
 
 $ F_E = (h_s - h_fw)/970.3 $
 
-where \(h_s\) is the specific enthalpy of steam at the stated condition and \(h_fw\) is the feedwater enthalpy, both in Btu/lb. The developed boiler horsepower is
+where $h_s$ is the specific enthalpy of steam at the stated condition and $h_fw$ is the feedwater enthalpy, both in Btu/lb. The developed boiler horsepower is
 
 $ BHP_(developed) = E_(eq)/34.5 $
 
-For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately \(0.91\ \mathrm{m^2}\) per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
+For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately $0.91\ \text{m}^2$ per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
 
 *III. APPARATUS*
 
@@ -88,7 +88,7 @@ For the heating-surface guideline stated in the assignment, a fire-tube boiler u
 
 #table(
   columns: 7,
-  [Pass / surface], [Tube count \(N\)], [Inside diameter (in)], [Outside diameter (in)], [Exposed length (in)], [Area (in²)], [Area (ft²)],
+  [Pass / surface], [Tube count $N$], [Inside diameter (in)], [Outside diameter (in)], [Exposed length (in)], [Area (in²)], [Area (ft²)],
   [Furnace / first pass], [], [], [], [], [], [],
   [Second pass], [], [], [], [], [], [],
   [Third pass], [], [], [], [], [], [],
@@ -159,7 +159,7 @@ e. *Equivalent evaporation.* The actual evaporation converted to the equivalent 
 
 *2. For a 100 HP fire-tube boiler, determine the steaming capacity and theoretical heating surface.*
 
-The equivalent steaming capacity is \(3,450\ \mathrm{lb/h}\). Using the assignment's \(0.91\ \mathrm{m^2/BHP}\) guideline, the theoretical heating surface is \(91\ \mathrm{m^2}\), or approximately \(979.5\ \mathrm{ft^2}\).
+The equivalent steaming capacity is $3,450\ \mathrm{lb/h}$. Using the assignment's $0.91\ \mathrm{m^2/BHP}$ guideline, the theoretical heating surface is $91\ \text{m}^2$, or approximately $979.5\ \mathrm{ft^2}$.
 
 *VIII. DISCUSSION*
 
