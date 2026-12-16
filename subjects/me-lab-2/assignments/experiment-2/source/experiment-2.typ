@@ -6,13 +6,13 @@
 
 *I. OBJECTIVES*
 
-1. Determine the coefficient of discharge, \(C_d\), for two small orifices under steady constant-head conditions.
+1. Determine the coefficient of discharge, $C_d$, for two small orifices under steady constant-head conditions.
 2. Determine the actual discharge by timed-volume collection.
 3. Compare the measured discharge with the ideal theoretical discharge.
 
 *II. THEORY*
 
-For a reservoir with a steady head \(h\) above an orifice, the ideal velocity is
+For a reservoir with a steady head $h$ above an orifice, the ideal velocity is
 
 $ v_i = sqrt(2 g h) $
 
@@ -20,11 +20,11 @@ The actual discharge is lower than the ideal value because of contraction and en
 
 $ Q = C_d A_o sqrt(2 g h) $
 
-where \(A_o\) is the geometric area of the orifice. For a circular orifice of measured diameter \(d\),
+where $A_o$ is the geometric area of the orifice. For a circular orifice of measured diameter $d$,
 
 $ A_o = pi d^2 / 4 $
 
-The measured discharge is obtained from the collected volume \(V\) and collection time \(t\):
+The measured discharge is obtained from the collected volume $V$ and collection time $t$:
 
 $ Q = V/t $
 
@@ -32,7 +32,7 @@ Combining the equations gives
 
 $ Q = C_d A_o sqrt(2g) sqrt(h) $
 
-For a plot of \(Q\) against \(\sqrt{h}\), the theoretical straight-line gradient is
+For a plot of $Q$ against $\sqrt{h}$, the theoretical straight-line gradient is
 
 $ S = C_d A_o sqrt(2g) $
 
@@ -40,7 +40,7 @@ Therefore,
 
 $ C_d = S / (A_o sqrt(2g)) $
 
-Use consistent SI units: \(V\) in \(\mathrm{m^3}\), \(t\) in seconds, \(d\) in metres, and \(h\) in metres. The resulting discharge is in \(\mathrm{m^3/s}\).
+Use consistent SI units: $V$ in $\text{m}^3$, $t$ in seconds, $d$ in metres, and $h$ in metres. The resulting discharge is in $\mathrm{m^3/s}$.
 
 *III. APPARATUS*
 
@@ -57,16 +57,16 @@ Use consistent SI units: \(V\) in \(\mathrm{m^3}\), \(t\) in seconds, \(d\) in m
 3. Start the bench and adjust the flow until the reservoir maintains a constant level just above the overflow level.
 4. Measure the orifice diameter and the vertical head from the reservoir free surface to the orifice centre.
 5. Collect a known volume of water in the measuring tank. Measure the collection time with a stopwatch.
-6. Calculate the measured discharge \(Q=V/t\). Repeat the measurement at the same head to assess repeatability.
+6. Calculate the measured discharge $Q=V/t$. Repeat the measurement at the same head to assess repeatability.
 7. Adjust the overflow level to obtain a different steady head. Repeat the timed-volume measurement for each selected head.
 8. Repeat the measurements for the second orifice.
-9. Calculate \(A_o\) and \(\sqrt h\), plot \(Q\) against \(\sqrt h\), and determine the gradient for each orifice.
+9. Calculate $A_o$ and $\sqrt h$, plot $Q$ against $\sqrt h$, and determine the gradient for each orifice.
 
 *V. DATA SHEET*
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [\(d\) (m)], [\(h\) (m)], [\(V\) (\(\mathrm{m^3}\))], [\(t\) (s)], [\(Q=V/t\) (\(\mathrm{m^3/s}\))],
+  [Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($\text{m}^3$)], [$t$ (s)], [$Q=V/t$ ($\mathrm{m^3/s}$)],
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -81,7 +81,7 @@ Use consistent SI units: \(V\) in \(\mathrm{m^3}\), \(t\) in seconds, \(d\) in m
 
 #table(
   columns: 4,
-  [Orifice], [Area \(A_o\) (\(\mathrm{m^2}\))], [Gradient \(S\)], [Coefficient \(C_d\)],
+  [Orifice], [Area $A_o$ ($\text{m}^2$)], [Gradient $S$], [Coefficient $C_d$],
   [1], [], [], [],
   [2], [], [], [],
 )
@@ -96,11 +96,11 @@ $ Q = V/t $
 
 $ u = sqrt(h) $
 
-Plot \(Q\) on the vertical axis against \(u=\sqrt h\) on the horizontal axis. Determine the best-fit gradient \(S\). Then calculate
+Plot $Q$ on the vertical axis against $u=\sqrt h$ on the horizontal axis. Determine the best-fit gradient $S$. Then calculate
 
 $ C_d = S/(A_o sqrt(2g)) $
 
-Use \(g=9.81\ \mathrm{m/s^2}\), unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
+Use $g=9.81\ \mathrm{m/s^2}$, unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
 
 *VII. DISCUSSION*
 
@@ -108,7 +108,7 @@ Use \(g=9.81\ \mathrm{m/s^2}\), unless the laboratory specifies a locally measur
 2. Why is the measured discharge lower than the ideal discharge?
 3. Explain why a constant head is required for each timed-volume reading.
 4. Compare the coefficients for the two orifices and discuss whether the results are consistent within experimental uncertainty.
-5. Explain how uncertainty in diameter affects the calculated orifice area and coefficient of discharge. Since area depends on \(d^2\), diameter error has a squared influence on the area calculation.
+5. Explain how uncertainty in diameter affects the calculated orifice area and coefficient of discharge. Since area depends on $d^2$, diameter error has a squared influence on the area calculation.
 
 *VIII. CONCLUSION*
 
