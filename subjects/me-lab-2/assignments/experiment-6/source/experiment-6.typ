@@ -171,11 +171,9 @@ The equivalent steaming capacity is $3,450\ "lb/h"$. Using the assignment's $0.9
 
 3. An incorrect pass count omits or double-counts heating surfaces. Using the wrong diameter also changes the calculated circumference and therefore the area. The diameter must correspond to the surface on the side receiving heat, as required by the assignment's measurement convention.
 
-4. The measured area cannot be compared with a reference value because no dimensional survey was conducted and no verified reference heating-surface value is available in the report. Likely sources of uncertainty in a future survey include inaccessible tube lengths, caliper alignment, uncertainty over which diameter is required, incorrect tube counts, and assumptions about the exposed crown-sheet geometry.
+4. A comparison with a reference heating-surface value requires consistent measurement conventions. Important sources of uncertainty include inaccessible tube lengths, caliper alignment, the choice of diameter used in the calculation, tube-count errors, and assumptions about the exposed crown-sheet geometry.
 
 5. The theoretical heating-surface guideline is a general design comparison, not a certified rating. Actual boiler capacity also depends on heat-transfer conditions, combustion, circulation, fouling, materials, operating pressure, and the manufacturer's design. The manufacturer's rated data and applicable inspection documentation take precedence over a simplified area-per-horsepower estimate.
-
-The actual boiler heating surface and percent difference remain undetermined. No measured dimensions or inspection findings are implied by this discussion.
 
 *IX. CONCLUSION AND RECOMMENDATION*
 
