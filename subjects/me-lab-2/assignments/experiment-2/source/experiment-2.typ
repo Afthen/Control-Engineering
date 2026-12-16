@@ -45,7 +45,7 @@ Use consistent SI units: $V$ in $"m"^3$, $t$ in seconds, $d$ in metres, and $h$ 
 3. Start the bench and adjust the flow until the reservoir maintains a constant level just above the overflow level.
 4. Measure the orifice diameter and the vertical head from the reservoir free surface to the orifice centre.
 5. Collect a known volume of water in the measuring tank. Measure the collection time with a stopwatch.
-6. Calculate the measured discharge Flow rate is obtained from the collected volume and collection time.. Repeat the measurement at the same head to assess repeatability.
+6. Calculate the measured discharge from the collected volume and collection time. Repeat the measurement at the same head to assess repeatability.
 7. Adjust the overflow level to obtain a different steady head. Repeat the timed-volume measurement for each selected head.
 8. Repeat the measurements for the second orifice.
 9. Calculate the plotted values, plot $Q_t$ against $sqrt(h)$, and determine the gradient for each orifice.
@@ -94,11 +94,11 @@ $ C_d = S/(A_o sqrt(2g)) $
 
 Include the plotted data or graph with the report.
 
-*VIII. CONCLUSION*
+*VII. CONCLUSION*
 
 For a fixed orifice, the discharge varies directly with the square root of the head. Doubling the head therefore increases the ideal discharge by a factor of $sqrt(2)$, while doubling the orifice area doubles the discharge at the same head. The gradient of a graph of $Q$ against $sqrt(h)$ combines the orifice area, gravitational acceleration, and coefficient of discharge, allowing $C_d$ to be isolated once the diameter is known. The coefficient accounts for the reduction from ideal flow caused by contraction and energy losses. Comparing the two orifices is meaningful only when their measured areas and heads are included in the calculation; a larger collected volume by itself does not indicate a larger discharge coefficient.
 
-*IX. REFERENCES*
+*VIII. REFERENCES*
 
 Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
 
