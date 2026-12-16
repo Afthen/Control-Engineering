@@ -26,7 +26,7 @@ $ A_R frac(d h, d t) = -C_d A_o sqrt(2 g h) $
 
 Separate variables and integrate from the initial head $h_1$ at $t=0$ to a later head $h$ at elapsed time $t$:
 
-$ integral_0^t dt = - A_R/(C_d A_o sqrt(2g)) integral_(h_1)^h dh/sqrt(h) $
+$ integral_0^t d t = - A_R/(C_d A_o sqrt(2g)) integral_(h_1)^h d h/sqrt(h) $
 
 The integrated result is
 
