@@ -16,14 +16,14 @@ typst fonts | grep -Fx 'Libertinus Serif' >/dev/null || {
 }
 
 for n in 1 2 3 4 5 6 7; do
-  id="experiment-\${n}"
-  source="subjects/me-lab-2/assignments/\${id}/source/\${id}.typ"
-  output="build/me-lab-2/assignments/\${id}"
-  pdf="\${output}/pdf/\${id}.pdf"
-  previews="\${output}/previews"
-  text="\${output}/text/\${id}.txt"
-  fonts="\${output}/text/\${id}-fonts.txt"
-  metadata="\${output}/text/\${id}-pdfinfo.txt"
+  id="experiment-${n}"
+  source="subjects/me-lab-2/assignments/${id}/source/${id}.typ"
+  output="build/me-lab-2/assignments/${id}"
+  pdf="${output}/pdf/${id}.pdf"
+  previews="${output}/previews"
+  text="${output}/text/${id}.txt"
+  fonts="${output}/text/${id}-fonts.txt"
+  metadata="${output}/text/${id}-pdfinfo.txt"
 
   test -s "$source" || { echo "Missing source: $source" >&2; exit 1; }
   mkdir -p "$(dirname "$pdf")" "$previews" "$(dirname "$text")"
@@ -49,7 +49,7 @@ for n in 1 2 3 4 5 6 7; do
     exit 1
   }
 
-  grep -Fqi "Experiment \${n}" "$text" || {
+  grep -Fqi "Experiment ${n}" "$text" || {
     echo "Experiment number missing from rendered PDF text: $id" >&2
     exit 1
   }
