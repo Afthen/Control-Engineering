@@ -10,6 +10,10 @@
 2. Determine the actual discharge by timed-volume collection.
 3. Compare the measured discharge with the ideal theoretical discharge.
 
+
+
+*Submission basis.* This report is presented as a theoretical analysis because the laboratory test was not conducted. No orifice dimensions, reservoir-head readings, collected volumes, or collection times were measured. The equations and regression method show how the coefficient of discharge would be determined, but no experimental value of $C_d$ is claimed. The data and results tables are intentionally left blank rather than populated with assumed measurements.
+
 *II. THEORY*
 
 For a reservoir with a steady head $h$ above an orifice, the ideal velocity is
