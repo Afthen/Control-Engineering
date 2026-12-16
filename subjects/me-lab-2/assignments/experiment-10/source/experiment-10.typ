@@ -36,7 +36,7 @@
 
 #set align(center)
 
-*Activity 15*
+*Experiment 10*
 
 *M.E. Laboratory 2*
 
@@ -49,7 +49,7 @@
   inset: inset-standard,
   [Malgapo, Mark Justin],
   [Eulogio "Amang" Rodriguez Institute of Science and Technology],
-  [Activity 15],
+  [Experiment 10],
   [BSME 4A],
   [Control Engineering],
   [December 11, 2026],
