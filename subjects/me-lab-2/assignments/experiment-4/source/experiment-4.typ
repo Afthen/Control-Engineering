@@ -132,7 +132,7 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 *VI. FAULT REFERENCE AND DIAGNOSTIC DISCUSSION*
 
-The fault-injection reference supplied with the assignment identifies the following intended fault categories:
+The trainer's three simulated faults are:
 
 1. *Blocked condenser outlet / high-pressure line restriction.* A restriction in the compressor discharge path impedes refrigerant flow and changes the high-side and low-side operating pressures. Compare gauge response and protection-switch indications with the baseline.
 2. *TXV restriction.* Reduced refrigerant metering can starve the evaporator. Examine the low-side pressure, temperature response, and evaporator air-temperature difference. Do not diagnose the fault from one reading alone.
