@@ -33,7 +33,7 @@ The third-pass diameter is written as $D_("i3")$ to distinguish it from the seco
 
 For a circular crown-sheet projection with tube and furnace openings, the net projected area may be expressed as
 
-$ A_("cs") = pi (d_(cn)^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
+$ A_("cs") = pi (d_("cn")^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
 
 Use this expression only when the measured crown sheet is circular and the listed openings are the complete set of areas to be excluded. If the actual crown-sheet shape or opening arrangement differs, calculate the exposed area from the actual geometry instead.
 
@@ -101,7 +101,7 @@ $ A_3 = pi D_(12) L N $
 
 *4. Crown sheet*
 
-$ A_("cs") = pi (d_(cn)^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
+$ A_("cs") = pi (d_("cn")^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
 
 *5. Total heating surface*
 
