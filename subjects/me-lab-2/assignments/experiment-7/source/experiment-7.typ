@@ -62,7 +62,7 @@ EARIST fire-tube boiler and its associated feedwater, fuel, combustion, steam, c
   #align(center)[*FRONT ELEVATION*]
   #grid(columns: (1fr, 1fr), gutter: 6pt,
     [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Pressure gauge]]],
-    [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Safety valve]],
+    [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Safety valve]]],
     [#box(width: 100%, height: 44pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Water-level gauge]]],
     [#box(width: 100%, height: 44pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Boiler shell\Water and steam space]]],
     [#box(width: 100%, height: 30pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Burner / furnace]]],
