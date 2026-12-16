@@ -23,9 +23,9 @@ In thermodynamics, *internal energy* is a property of a system associated with i
 
 Machine capacity depends on the model, design, and operating conditions. It must be obtained from the nameplate, manufacturer data, or measured output. No single capacity value applies to every example listed below.
 
-*III. APPARATUS AND EQUIPMENT OBSERVED*
+*III. DEVICES COVERED*
 
-The laboratory equipment consists of the available examples from the following list. Record the actual model, manufacturer, nameplate rating, and operating condition for each item observed.
+The assignment lists the following devices for study. Because the equipment was not physically inspected for this submission, no specific model, manufacturer, nameplate rating, or operating condition is assigned to any item.
 
 1. Matches.
 2. Blowtorch.
