@@ -35,13 +35,13 @@ For a circular crown-sheet projection with tube and furnace openings, the net pr
 
 $ A_("cs") = pi (d_("cn")^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
 
-Use this expression only when the measured crown sheet is circular and the listed openings are the complete set of areas to be excluded. If the actual crown-sheet shape or opening arrangement differs, calculate the exposed area from the actual geometry instead.
+
 
 The total heating surface is
 
 $ "HS" = A_F + A_2 + A_3 + A_("cs") $
 
-All dimensions in a calculation must use the same unit. If diameters and lengths are measured in inches, the resulting area is in square inches. Convert to square feet by dividing by 144:
+All dimensions must use consistent units. Report the heating surface in square feet as required by the data sheet.
 
 
 
