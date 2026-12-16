@@ -58,49 +58,52 @@ EARIST fire-tube boiler and its associated feedwater, fuel, combustion, steam, c
 
 *Front view*
 
-#box(width: 100%, stroke: 0.7pt, inset: 8pt)[
-  #align(center)[*EARIST FIRE-TUBE BOILER*]
-  #grid(columns: (1fr, 1fr, 1fr), gutter: 6pt,
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam pressure gauge]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam space / shell]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Safety valve]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Water-level gauge]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Furnace / firebox]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Main steam stop valve]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Burner assembly]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Feedwater connection]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Blowdown valve]],
+#box(width: 100%, stroke: 0.8pt, inset: 8pt)[
+  #align(center)[*FRONT ELEVATION*]
+  #grid(columns: (1fr, 2fr, 1fr), gutter: 6pt,
+    [#align(center)[Pressure gauge]],
+    [#box(width: 100%, height: 24pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Safety valve]]],
+    [#align(center)[Steam outlet]],
+    [#box(width: 100%, height: 48pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Water-level gauge]]],
+    [#box(width: 100%, height: 48pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Boiler shell\Water space / steam space]]],
+    [#align(center)[Feedwater inlet]],
+    [#align(center)[Burner]],
+    [#box(width: 100%, height: 28pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Furnace / firebox]]],
+    [#align(center)[Blowdown valve]],
   )
 ]
 
 *Rear view*
 
-#box(width: 100%, stroke: 0.7pt, inset: 8pt)[
-  #align(center)[*REAR OF BOILER*]
-  #grid(columns: (1fr, 1fr), gutter: 6pt,
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Rear tube sheet / tube ends]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Rear access cover]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Flue-gas passage]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Chimney / stack connection]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Inspection access]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Drain / blowdown connection]],
+#box(width: 100%, stroke: 0.8pt, inset: 8pt)[
+  #align(center)[*REAR ELEVATION*]
+  #grid(columns: (1fr, 2fr, 1fr), gutter: 6pt,
+    [#align(center)[Flue-gas outlet]],
+    [#box(width: 100%, height: 24pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Stack connection]]],
+    [#align(center)[Rear access cover]],
+    [],
+    [#box(width: 100%, height: 70pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Rear tube sheet\○  ○  ○\○  ○  ○\○  ○  ○\Fire-tube ends]]],
+    [],
+    [#align(center)[Inspection access]],
+    [#box(width: 100%, height: 24pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Rear smoke box]]],
+    [#align(center)[Drain connection]],
   )
 ]
 
 *Side view*
 
-#box(width: 100%, stroke: 0.7pt, inset: 8pt)[
+#box(width: 100%, stroke: 0.8pt, inset: 8pt)[
   #align(center)[*SIDE ELEVATION*]
-  #grid(columns: (1fr, 1fr, 1fr), gutter: 6pt,
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam space]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Boiler shell]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Safety valve]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Water space]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Fire tubes]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Steam outlet]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Furnace / firebox]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Burner]],
-    [#box(width: 100%, stroke: 0.6pt, inset: 5pt)[Feedwater inlet]],
+  #grid(columns: (1fr, 3fr, 1fr), gutter: 6pt,
+    [#align(center)[Burner]],
+    [#box(width: 100%, height: 24pt, stroke: 0.7pt, inset: 4pt)[#align(center)[Safety valve / pressure gauge]]],
+    [#align(center)[Steam outlet]],
+    [#box(width: 100%, height: 54pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Furnace / firebox\Boiler shell\Water space and fire tubes]]],
+    [#box(width: 100%, height: 54pt, stroke: 0.7pt, inset: 5pt)[#align(center)[Rear tube sheet\Smoke box]]],
+    [#align(center)[Stack]],
+    [#align(center)[Feedwater inlet]],
+    [#align(center)[Blowdown valve]],
+    [#align(center)[Flue-gas outlet]],
   )
 ]
 
