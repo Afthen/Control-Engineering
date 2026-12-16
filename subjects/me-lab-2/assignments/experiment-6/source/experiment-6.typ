@@ -113,17 +113,13 @@ $ percent " difference" = abs("HS"_("exp")-"HS"_("ref"))/"HS"_("ref") times 100p
 
 *7. 100 boiler-horsepower fire-tube boiler*
 
-Steaming capacity at the conventional equivalent-evaporation basis:
-
 The conventional equivalent steaming capacity for a 100-BHP boiler is 3,450 lb/h.
 
 Theoretical heating surface using the assignment's fire-tube guideline:
 
 $ "HS"_("theoretical") = 100 times 0.91 = 91 " m"^2 $
 
-The theoretical heating surface is 91 m².
 
-The steaming capacity above is equivalent evaporation from and at 212 deg F. Actual steam production depends on feedwater temperature and steam pressure and must be calculated using the factor of evaporation.
 
 *VII. QUESTIONS AND ANSWERS*
 
