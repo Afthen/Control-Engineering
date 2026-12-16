@@ -30,23 +30,14 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Install Typst, PDF tools, and Roboto
+      - name: Install Typst and PDF tools
         uses: typst-community/setup-typst@v4
 
       - name: Install rendering dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y poppler-utils fonts-roboto-unhinted
-          # Prevent Typst from satisfying 50% stretch with the separate Roboto Condensed family.
-          sudo find /usr/share/fonts -type f -iname '*RobotoCondensed*' -delete
-          sudo fc-cache -f
-          if typst fonts | grep -qi 'Roboto Condensed'; then
-            echo 'Roboto Condensed is still available to Typst.' >&2
-            exit 1
-          fi
-          test "$(fc-match -f '%{family}' 'Roboto:style=Regular')" = "Roboto"
-          test "$(fc-match -f '%{family}' 'Roboto:style=Bold')" = "Roboto"
-          typst fonts | grep -Fx 'Roboto'
+          sudo apt-get install -y poppler-utils
+          typst fonts | grep -Fx 'Libertinus Serif'
 
       - name: Compile Experiment 10 and render page previews
         shell: bash
@@ -67,9 +58,9 @@ jobs:
           pdftoppm -png -r 120 "$PDF" "$PREVIEWS/page"
 
           test -s "$PDF"
-          grep -qi 'Roboto' "$FONTS"
-          if grep -Eqi 'RobotoCondensed' "$FONTS"; then
-            echo 'PDF unexpectedly embeds a substitute font.' >&2
+          grep -qi 'LibertinusSerif' "$FONTS"
+          if grep -Eqi 'Roboto' "$FONTS"; then
+            echo 'PDF unexpectedly embeds Roboto instead of Typst default.' >&2
             exit 1
           fi
           for required in 'Activity 15' 'EXPERIMENT NO. 10' 'Definition of Terms' 'Flash Point and Fire Point' 'Apparatus and Testing Methods' 'Acidity of Lubricants' 'Engineering Applications and Analysis' 'Standards and Technical References' 'Conclusion' 'References' 'ASTM D92-24' 'ASTM D664-24' '10.1016/j.snb.2014.03.076'; do
@@ -82,10 +73,6 @@ jobs:
           PAGE_COUNT="$(pdfinfo "$PDF" | awk '/^Pages:/ {print $2}')"
           PREVIEW_COUNT="$(find "$PREVIEWS" -maxdepth 1 -type f -name 'page-*.png' | wc -l)"
           test "$PAGE_COUNT" -eq "$PREVIEW_COUNT"
-          if pdffonts "$PDF" | grep -q 'RobotoCondensed'; then
-            echo 'PDF unexpectedly embeds Roboto Condensed.' >&2
-            exit 1
-          fi
           echo "Built Experiment 10: $PAGE_COUNT PDF pages and $PREVIEW_COUNT page previews."
 
       - name: Upload PDF and page previews
