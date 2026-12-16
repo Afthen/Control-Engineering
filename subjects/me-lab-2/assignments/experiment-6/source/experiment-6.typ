@@ -43,11 +43,11 @@ Use this expression only when the measured crown sheet is circular and the liste
 
 The total heating surface is
 
-$ HS = A_F + A_2 + A_3 + A_("cs") $
+$ "HS" = A_F + A_2 + A_3 + A_("cs") $
 
 All dimensions in a calculation must use the same unit. If diameters and lengths are measured in inches, the resulting area is in square inches. Convert to square feet by dividing by 144:
 
-$ HS_("ft^2") = HS_("in^2")/144 $
+$ "HS"_("ft^2") = "HS"_("in^2")/144 $
 
 A conventional boiler horsepower represents the evaporation of 34.5 lb of water per hour from and at 212 deg F. Its equivalent heat rate is approximately 33,475 Btu/h. The equivalent evaporation is
 
@@ -59,7 +59,7 @@ $ F_E = (h_s - h_("fw"))/970.3 $
 
 where $h_s$ is the specific enthalpy of steam at the stated condition and $h_("fw")$ is the feedwater enthalpy, both in Btu/lb. The developed boiler horsepower is
 
-$ BHP_("developed") = E_("eq")/34.5 $
+$ "BHP"_("developed") = E_("eq")/34.5 $
 
 For the heating-surface guideline stated in the assignment, a fire-tube boiler uses approximately $0.91\ "m"^2$ per boiler horsepower. This is a theoretical comparison basis, not a substitute for the manufacturer's rated heating surface.
 
@@ -123,11 +123,11 @@ $ A_("cs") = pi/4 (d_("Cn")^2 - D_m^2 - N_2 D_("i2")^2 - N_3 D_("i3")^2) $
 
 *5. Total heating surface*
 
-$ HS = A_F + A_2 + A_3 + A_("cs") $
+$ "HS" = A_F + A_2 + A_3 + A_("cs") $
 
 *6. Percent difference*
 
-$ percent " difference" = abs(HS_("exp")-HS_("ref"))/HS_("ref") times 100percent $
+$ percent " difference" = abs("HS"_("exp")-"HS"_("ref"))/"HS"_("ref") times 100percent $
 
 *7. 100 boiler-horsepower fire-tube boiler*
 
@@ -137,7 +137,7 @@ $ E_("eq") = 100 times 34.5 = 3450 " lb/h" $
 
 Theoretical heating surface using the assignment's fire-tube guideline:
 
-$ HS_("theoretical") = 100 times 0.91 = 91 " m"^2 $
+$ "HS"_("theoretical") = 100 times 0.91 = 91 " m"^2 $
 
 $ 91 " m"^2 times 10.7639 = 979.5 " ft"^2 $
 
