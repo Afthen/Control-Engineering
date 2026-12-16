@@ -6,9 +6,7 @@
 
 *I. OBJECTIVES*
 
-1. Determine the coefficient of discharge, $C_d$, for two small orifices under steady constant-head conditions.
-2. Determine the actual discharge by timed-volume collection.
-3. Compare the measured discharge with the ideal theoretical discharge.
+Determine the coefficient of discharge of two small orifices under constant-head conditions.
 
 
 
@@ -22,19 +20,7 @@ The actual discharge is lower than the ideal value because of contraction and en
 
 $ Q = C_d A_o sqrt(2 g h) $
 
-where $A_o$ is the geometric area of the orifice. For a circular orifice of measured diameter $d$,
-
-$ A_o = pi d^2 / 4 $
-
-The measured discharge is obtained from the collected volume $V$ and collection time $t$:
-
-$ Q = V/t $
-
-Combining the equations gives
-
-$ Q = C_d A_o sqrt(2g) sqrt(h) $
-
-For a plot of $Q$ against $sqrt(h)$, the theoretical straight-line gradient is
+where $A_o$ is the geometric area of the orifice. For a plot of $Q_t$ against $sqrt(h)$, the gradient is
 
 $ S = C_d A_o sqrt(2g) $
 
@@ -102,19 +88,11 @@ Use consistent SI units: $V$ in $"m"^3$, $t$ in seconds, $d$ in metres, and $h$ 
 
 *VI. COMPUTATIONS*
 
-For every reading:
-
-$ A_o = pi d^2/4 $
-
-$ Q = V/t $
-
-$ u = sqrt(h) $
-
-Plot $Q$ on the vertical axis against $u=sqrt(h)$ on the horizontal axis. Determine the best-fit gradient $S$. Then calculate
+Plot flow rate $Q_t$ on the vertical axis against $sqrt(h)$ on the horizontal axis. Determine the slope $S$. Then calculate
 
 $ C_d = S/(A_o sqrt(2g)) $
 
-Use $g=9.81 "m"/"s"^2$, unless the laboratory specifies a locally measured value. State the regression method and include the plotted data or graph with the report.
+Include the plotted data or graph with the report.
 
 *VII. DISCUSSION*
 
