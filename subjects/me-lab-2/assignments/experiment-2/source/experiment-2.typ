@@ -32,7 +32,7 @@ Combining the equations gives
 
 $ Q = C_d A_o sqrt(2g) sqrt(h) $
 
-For a plot of $Q$ against $\sqrt{h}$, the theoretical straight-line gradient is
+For a plot of $Q$ against $sqrt(h)$, the theoretical straight-line gradient is
 
 $ S = C_d A_o sqrt(2g) $
 
