@@ -156,18 +156,6 @@ A generator consists of a prime mover, magnetic field system, armature or stator
 
 #pagebreak()
 
-*VII. DISCUSSION*
-
-1. A motor converts electrical energy into mechanical shaft work, while a generator converts mechanical shaft work into electrical energy. Their energy-conversion directions are opposite. Both operate through electromagnetic interaction, and a reversible electrical machine can often operate as either a motor or a generator when its operating conditions are changed.
-
-2. A steam turbine transfers energy continuously as steam expands through stationary nozzles and moving blade rows. The change in steam momentum and enthalpy produces torque on the rotor. A reciprocating steam engine uses steam pressure to move a piston back and forth, then uses a connecting rod and crankshaft to produce rotary motion. The turbine is a rotary-flow machine, while the steam engine is a reciprocating machine.
-
-3. A boiler is an energy converter because it does not create energy. It receives energy from fuel combustion, electricity, or another heat source and transfers that energy to water to produce steam. The energy originates from the supplied fuel or electricity.
-
-4. Capacity ratings depend on the useful output of each machine. Motors are commonly rated in kW or horsepower of shaft output; generators in kW or kVA; boilers by steam production rate, heat output, or boiler horsepower; compressors by delivered flow rate, discharge pressure, and motor power; and blowers by airflow, pressure rise, and power. The actual rating and units must be taken from the equipment nameplate or manufacturer data.
-
-5. The energy input to a real machine exceeds its useful output because some energy is dissipated through friction, electrical resistance, fluid turbulence, leakage, vibration, sound, and heat transfer to the surroundings. The first law of thermodynamics requires the energy balance to account for these losses and other energy transfers.
-
 *VIII. CONCLUSION*
 
 The devices studied illustrate the main energy-conversion paths used in mechanical engineering. Combustion devices convert fuel energy into heat; motors convert electrical energy into shaft work; generators convert shaft work into electricity; turbines and engines convert steam or fuel energy into mechanical power; and pumps, compressors, and blowers transfer mechanical work to fluids. Their capacities must be expressed in terms of the useful output, such as shaft power, electrical output, steam production, or fluid flow and pressure. Friction, electrical resistance, turbulence, leakage, and heat transfer reduce the useful output in every real machine.
