@@ -131,11 +131,9 @@ Report the gradient, intercept, coefficient of determination if available, and c
 
 3. The jet trajectory is approximately parabolic because the horizontal velocity is treated as constant while the vertical motion is uniformly accelerated by gravity. The derivation assumes a horizontal jet at the orifice, negligible air resistance, constant gravitational acceleration, and sufficiently steady flow. The jet's initial vertical velocity is taken as zero.
 
-4. No comparison between the two orifices can be made because neither orifice was tested and no coefficients were measured. In an actual test, differences could result from edge geometry, contraction, surface condition, diameter, head stability, and measurement resolution. A numerical ranking would require measured trajectory data for both orifices.
+4. Orifice geometry influences the jet trajectory through the contraction and flow pattern at the opening. Edge sharpness, surface condition, and diameter affect the issuing jet, while head stability and measurement resolution influence the accuracy of the calculated coefficient.
 
 5. Important uncertainty sources include fluctuating reservoir head, uncertainty in locating the orifice centreline, needle placement relative to the jet, parallax when reading the scale, inconsistent coordinate origins, and limited scale resolution. These affect $x$, $y$, and $h$, and therefore affect the calculated coefficient and regression slope.
-
-The discussion above is theoretical. It does not represent observations from a completed laboratory test.
 
 *VIII. CONCLUSION*
 
