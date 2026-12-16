@@ -138,6 +138,6 @@ The constant-head discharge model and the method for determining the coefficient
 
 *IX. REFERENCES*
 
-Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). [Armfield Fluid Mechanics Series](https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf).
+Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
 
 White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
