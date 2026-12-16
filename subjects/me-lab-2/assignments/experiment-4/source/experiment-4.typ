@@ -138,7 +138,7 @@ The fault-injection reference supplied with the assignment identifies the follow
 2. *TXV restriction.* Reduced refrigerant metering can starve the evaporator. Examine the low-side pressure, temperature response, and evaporator air-temperature difference. Do not diagnose the fault from one reading alone.
 3. *Condenser-fan isolation.* Reduced condenser airflow weakens heat rejection and can cause the high-side pressure and condenser temperature to rise. Observe the high-pressure protection response.
 
-The assignment's fault labels are functional descriptions. Confirm the actual trainer switch-to-fault mapping from the unit's manual before interpreting the results.
+Use the RA4 manual to identify which fault each switch introduces before interpreting the pressure, temperature, and indicator changes.
 
 *VII. SAFETY AND MAINTENANCE*
 
@@ -153,7 +153,7 @@ The assignment's fault labels are functional descriptions. Confirm the actual tr
 
 *VIII. CONCLUSION*
 
-The RA4 trainer demonstrates the relationship between the principal components of a vapour-compression refrigeration system and the system's operating pressures and temperatures. The fault analysis shows how changes in these variables and in protection-switch indications can be used to identify abnormal operating conditions. Comparing each condition with a normal operating baseline provides a systematic approach to refrigeration-system diagnosis.
+The RA4 trainer demonstrates the relationship between the principal components of a vapour-compression refrigeration system and the system's operating pressures and temperatures. Pressure, temperature, and protection-switch indications provide the basis for locating faults in the refrigeration cycle. A baseline makes it possible to distinguish a change caused by the fault from the trainer's normal operating behaviour.
 
 *IX. REFERENCES*
 
