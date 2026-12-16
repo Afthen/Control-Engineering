@@ -92,7 +92,7 @@ For the heating-surface guideline stated in the assignment, a fire-tube boiler u
 
 #table(
   columns: 7,
-  [Pass / surface], [Tube count $N$], [Inside diameter (in)], [Outside diameter (in)], [Exposed length (in)], [Area (in²)], [Area (ft²)],
+  table.header([Pass / surface], [Tube count $N$], [Inside diameter (in)], [Outside diameter (in)], [Exposed length (in)], [Area (in²)], [Area (ft²)]),
   [Furnace / first pass], [], [], [], [], [], [],
   [Second pass], [], [], [], [], [], [],
   [Third pass], [], [], [], [], [], [],
@@ -101,7 +101,7 @@ For the heating-surface guideline stated in the assignment, a fire-tube boiler u
 
 #table(
   columns: 2,
-  [Reference heating surface], [Experimental heating surface],
+  table.header([Reference heating surface], [Experimental heating surface]),
   [], [],
 )
 
