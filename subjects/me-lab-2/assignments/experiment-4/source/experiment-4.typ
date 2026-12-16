@@ -34,7 +34,7 @@ The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, Febru
 
 #table(
   columns: 3,
-  [Device], [Specified action], [Function],
+  table.header([Device], [Specified action], [Function]),
   [Low-pressure switch], [Opens at $5 plus.minus 4$ psi; closes at $20 plus.minus 7$ psi], [Low-pressure protection and fault indication],
   [Medium-pressure switch], [Operates at $190 plus.minus 15$ psi; closes at $250 plus.minus 15$ psi], [Condenser-fan control],
   [High-pressure switch], [Opens at 335 psi; closes at 230 psi], [Compressor protection against excessive pressure],
@@ -109,16 +109,18 @@ A larger temperature drop alone does not establish a higher refrigeration capaci
 
 #table(
   columns: 9,
-  [Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [$Delta T_("evap")$ (deg C)], [Switch status L/M/H],
+  table.header([Fan speed], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [$Delta T_("evap")$ (deg C)], [Switch status L/M/H]),
   [], [0], [], [], [], [], [], [], [],
   [], [5], [], [], [], [], [], [], [],
 )
+
+#pagebreak()
 
 *2. Simulated fault conditions*
 
 #table(
   columns: 9,
-  [Fault], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [Switch status L/M/H], [Observed symptom / diagnosis],
+  table.header([Fault], [Time (min)], [LP (psi)], [HP (psi)], [Condenser coil (deg C)], [Air in (deg C)], [Air out (deg C)], [Switch status L/M/H], [Observed symptom / diagnosis]),
   [1], [1], [], [], [], [], [], [], [],
   [1], [3], [], [], [], [], [], [], [],
   [1], [5], [], [], [], [], [], [], [],
