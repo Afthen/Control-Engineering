@@ -21,7 +21,7 @@
     size: 12pt,
   )
   set par(
-    justify: true,
+    justify: false,
     leading: 0.65em,
   )
   set table(
