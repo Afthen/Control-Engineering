@@ -32,7 +32,7 @@ The integrated result is
 
 $ t = (A_R/(C_d A_o)) sqrt(2/g) (sqrt(h_1)-sqrt(h)) $
 
-For a plot of $t$ against $\sqrt h$, the gradient $m$ is negative:
+For a plot of $t$ against $sqrt(h)$, the gradient $m$ is negative:
 
 $ m = -(A_R/(C_d A_o)) sqrt(2/g) $
 
@@ -63,7 +63,7 @@ The derivation assumes a constant reservoir area, a constant discharge coefficie
 5. Record the falling head at regular 20-second intervals. Read the scale at eye level to reduce parallax error.
 6. Continue until the selected final head is reached. Record the elapsed time for every head reading.
 7. Repeat the test for the second orifice using the same measurement procedure.
-8. Calculate $\sqrt h$, plot elapsed time $t$ against $\sqrt h$, and determine the best-fit gradient for each orifice.
+8. Calculate $sqrt(h)$, plot elapsed time $t$ against $sqrt(h)$, and determine the best-fit gradient for each orifice.
 
 *V. DATA SHEET*
 
@@ -71,7 +71,7 @@ Record $A_R$ and $A_o$ for each test. Use metres for all lengths and square metr
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [\(d\) (m)], [\(A_R\) (\(\mathrm{m^2}\))], [\(h\) (m)], [\(t\) (s)], [\(\sqrt h\) (\(\mathrm{m^{0.5}}\))],
+  [Orifice], [Reading], [$d$ (m)], [$A_R$ ($\text{m}^2$)], [$h$ (m)], [$t$ (s)], [$sqrt(h)$ ($\text{m}^{0.5}$)],
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -126,7 +126,7 @@ Use $g=9.81\ \text{m}/\text{s}^2$, unless otherwise specified. Show the regressi
 *VII. DISCUSSION*
 
 1. Explain why the reservoir head decreases during the falling-head test.
-2. Why is the slope of $t$ against $\sqrt h$ negative?
+2. Why is the slope of $t$ against $sqrt(h)$ negative?
 3. Discuss the assumption that $C_d$ remains constant over the measured head range.
 4. Compare the falling-head coefficient with the constant-head coefficient from Experiment 2. Discuss repeatability, head measurement, reservoir-area measurement, and timing uncertainty.
 5. Explain why a constant-head timed-volume test may be easier to control, while a falling-head test measures a changing transient condition.
