@@ -43,9 +43,9 @@
 #align(center)[
   *Application of Control Engineering Principles in Mechanical Engineering Systems*
   
-  *Case Study: Electro-Hydraulic Governing of a Francis Turbine–Generator Unit*
+  *Case Study: Electro-Hydraulic Governing of a Francis Turbine-Generator Unit*
   
-  MEENG415/MEENG416 — Control Engineering
+  MEENG415/MEENG416 - Control Engineering
   
   Final Research Paper
 ]
@@ -67,11 +67,11 @@
 
 = 1. Introduction
 
-Hydroelectric generation converts the gravitational potential energy of stored or flowing water into mechanical shaft power and then electrical power. In a conventional reservoir plant, water is retained at an elevated level and released through an intake and water-conveyance system when generation is required. The reservoir provides an energy buffer: operators can schedule releases and adjust unit output within the limits imposed by available storage, inflow, downstream obligations, hydraulic conditions, and equipment capability. This makes reservoir hydropower dispatchable relative to weather-dependent wind and solar generation, but it does not make it unlimited or continuously available. Drought, seasonal inflow, competing water uses, environmental-flow requirements, maintenance, and reservoir operating rules constrain generation (Koritarov et al., 2013; United Nations Industrial Development Organization [UNIDO] & International Network on Small Hydro Power [INSHP], 2019).
+Hydroelectric generation converts the gravitational potential energy of stored or flowing water into mechanical shaft power and then electrical power. In a conventional reservoir plant, water is retained at an elevated level and released through an intake and water-conveyance system when generation is required. The reservoir provides an energy buffer: operators can schedule releases and adjust unit output within the limits imposed by available storage, inflow, downstream obligations, hydraulic conditions, and equipment capability. This makes reservoir hydropower dispatchable relative to weather-dependent wind and solar generation, but it does not make it unlimited or continuously available. Drought, seasonal inflow, competing water uses, environmental-flow requirements, maintenance, and reservoir operating rules constrain generation (Koritarov et al., 2013. United Nations Industrial Development Organization [UNIDO] & International Network on Small Hydro Power [INSHP], 2019).
 
 This paper examines the turbine-governing system of a conventional reservoir-based hydroelectric unit equipped with a Francis reaction turbine and a synchronous generator. The focus is the electro-hydraulic feedback system that adjusts the turbine guide-vane opening to regulate the unit's mechanical input. This is a mechanical-engineering application because the control action operates on a coupled hydraulic and rotating mechanical plant: water-column inertia, pressure transients, turbine torque, shaft inertia, and hydraulic actuator dynamics all affect the response. The same physical system also provides a clear application of feedback control, transfer functions, block diagrams, and stability analysis.
 
-The control objective depends on the electrical operating regime. When a unit operates as an isolated generator, its governor regulates rotational speed and therefore electrical frequency. When synchronized to a strong interconnected grid, the grid largely constrains synchronous speed; the governor instead changes mechanical power in response to frequency deviation and power reference commands. The two operating modes are related, but they must not be described as identical control problems (Koritarov et al., 2013).
+The control objective depends on the electrical operating regime. When a unit operates as an isolated generator, its governor regulates rotational speed and therefore electrical frequency. When synchronized to a strong interconnected grid, the grid largely constrains synchronous speed. the governor instead changes mechanical power in response to frequency deviation and power reference commands. The two operating modes are related, but they must not be described as identical control problems (Koritarov et al., 2013).
 
 #pagebreak()
 
@@ -79,11 +79,11 @@ The control objective depends on the electrical operating regime. When a unit op
 
 The objectives of this research are to:
 
-- describe the energy-conversion path and principal mechanical components of a reservoir-based Francis hydroelectric unit;
-- explain the function of the turbine governor, sensors, controller, hydraulic servomotor, and wicket gates;
-- distinguish open-loop operation from closed-loop governing and distinguish islanded speed regulation from grid-connected power/frequency response;
-- develop a simplified small-signal model using representative transfer functions for the governor actuator, hydraulic turbine, and generator-load dynamics;
-- identify the main factors affecting stability, transient response, efficiency, and operational reliability; and
+- describe the energy-conversion path and principal mechanical components of a reservoir-based Francis hydroelectric unit.
+- explain the function of the turbine governor, sensors, controller, hydraulic servomotor, and wicket gates.
+- distinguish open-loop operation from closed-loop governing and distinguish islanded speed regulation from grid-connected power/frequency response.
+- develop a simplified small-signal model using representative transfer functions for the governor actuator, hydraulic turbine, and generator-load dynamics.
+- identify the main factors affecting stability, transient response, efficiency, and operational reliability. and
 - recommend control and maintenance practices that respect hydraulic and mechanical operating limits.
 
 = 3. System Description
@@ -92,7 +92,7 @@ The objectives of this research are to:
 
 The reservoir establishes an upstream water level. Water passes through an intake structure, trash rack, and usually a main inlet valve before entering the penstock. The penstock conveys pressurized water to the turbine spiral casing. In a Francis turbine, the stay vanes and adjustable wicket gates distribute and regulate the flow entering the runner. The runner extracts energy from the water through a combination of pressure and velocity changes. The rotating runner drives a shaft connected to a synchronous generator. Water leaves the runner through the draft tube and returns to the tailrace. The generator converts shaft power into electrical power for the plant bus and, when synchronized, the grid.
 
-A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives an indicative applicable head range of 20–500 m for Francis turbines in its small-hydropower design context; actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
+A Francis turbine is a reaction turbine and is commonly selected for medium-head applications. The UNIDO/INSHP guideline gives an indicative applicable head range of 20-500 m for Francis turbines in its small-hydropower design context. actual selection must be based on the project's head range, discharge, speed, efficiency, cavitation performance, and operating requirements rather than this range alone (UNIDO & INSHP, 2019). The guide vanes are especially important to governing because changing their opening changes the flow admitted to the runner and therefore the turbine torque and mechanical power.
 
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
@@ -101,11 +101,11 @@ A Francis turbine is a reaction turbine and is commonly selected for medium-head
     #align(center)[↓]
     #node("Intake and penstock", "Water conveyed under pressure")
     #align(center)[↓]
-    #node("Francis turbine", "Wicket gates regulate flow; runner develops shaft torque")
+    #node("Francis turbine", "Wicket gates regulate flow. runner develops shaft torque")
     #align(center)[↓]
     #node("Shaft and synchronous generator", "Mechanical power converted to electrical power")
     #align(center)[↓]
-    #node("Switchyard and grid / local load", "Electrical power delivered to the grid or local load")
+    #node("Switchyard and grid or local load", "Electrical power delivered to the grid or local load")
     #align(center)[#text(style: "italic")[Water exits through the draft tube to the tailrace.]]
   ],
   caption: [Functional path of a conventional reservoir-based Francis hydroelectric unit.]
@@ -161,9 +161,9 @@ For the rigid-water-column approximation, the operating-point water starting tim
 
 #align(center)[$ T_(w, "lin") approx frac(L Q_0, g_v A H_0), $]
 
-where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll casing, and draft tube; $Q_0$ is the initial turbine flow rate; $A$ is the penstock cross-sectional area; $H_0$ is the initial net hydraulic head; and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w, "lin")$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w, "lin") = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
+where $L$ is the centreline length of the waterway from the forebay (or surge tank, if present) through the penstock, scroll casing, and draft tube. $Q_0$ is the initial turbine flow rate. $A$ is the penstock cross-sectional area. $H_0$ is the initial net hydraulic head. and $g_v$ is gravitational acceleration. With SI units, this expression gives the operating-point value $T_(w, "lin")$ in seconds. In the Argonne report's per-unit convention, the base water time constant $T_w$ is calculated using base flow and base net head, then adjusted for the operating point using $T_(w, "lin") = T_w Q_0/H_0$, where the latter $Q_0$ and $H_0$ are per-unit flow and head. The value therefore changes with loading and should be recalculated when the operating point changes (Koritarov et al., 2013).
 
-The pressure-wave travel time is approximately $T_e = L/a$, where $a$ is the pressure-wave velocity. When this travel time approaches one-quarter of the water starting time, reflected pressure waves become significant. The model then includes penstock elasticity, water compressibility, and surge-tank dynamics (Koritarov et al., 2013; IEEE, 2011).
+The pressure-wave travel time is approximately $T_e = L/a$, where $a$ is the pressure-wave velocity. When this travel time approaches one-quarter of the water starting time, reflected pressure waves become significant. The model then includes penstock elasticity, water compressibility, and surge-tank dynamics (Koritarov et al., 2013. IEEE, 2011).
 
 For the rotating unit, a per-unit swing equation is
 
@@ -173,7 +173,7 @@ or, in the Laplace domain,
 
 #align(center)[$ G_(g)(s) = frac(Delta Omega(s), Delta P_(m)(s) - Delta P_(e)(s)) = frac(1, 2 H s + D), $]
 
-where $H$ is the combined turbine-generator inertia constant in seconds on the selected machine base, $D$ is an equivalent damping/load-frequency coefficient, $Delta P_e$ is the electrical power delivered by the generator to the network or islanded load, and $Delta omega$ is per-unit rotor-speed deviation. A positive increase in electrical demand appears as an increase in the electrical-power term opposing mechanical input. The equation uses the common per-unit swing-equation convention; the precise damping representation depends on the generator and load model.
+where $H$ is the combined turbine-generator inertia constant in seconds on the selected machine base, $D$ is an equivalent damping/load-frequency coefficient, $Delta P_e$ is the electrical power delivered by the generator to the network or islanded load, and $Delta omega$ is per-unit rotor-speed deviation. A positive increase in electrical demand appears as an increase in the electrical-power term opposing mechanical input. The equation uses the common per-unit swing-equation convention. the precise damping representation depends on the generator and load model.
 
 A proportional-integral controller is used here as a teaching representation:
 
@@ -193,7 +193,7 @@ while the transfer function from an electrical-power disturbance to speed is
 
 #align(center)[$ T_(omega P_e)(s) = frac(Delta Omega(s), Delta P_(e)(s)) = -frac(G_(g)(s), 1 + L(s)). $]
 
-The characteristic equation is $1 + L(s) = 0$. The local linear model is asymptotically stable when every characteristic root (closed-loop pole) lies in the left half of the complex $s$-plane. Pole locations depend on controller gains and the actuator, water-column, turbine, and generator parameters; nonlinear disturbance analysis addresses large load rejection, gate saturation, and water-hammer events.
+The characteristic equation is $1 + L(s) = 0$. The local linear model is asymptotically stable when every characteristic root (closed-loop pole) lies in the left half of the complex $s$-plane. Pole locations depend on controller gains and the actuator, water-column, turbine, and generator parameters. nonlinear disturbance analysis addresses large load rejection, gate saturation, and water-hammer events.
 
 The generator swing block $G_(g)(s)$ describes the islanded frequency-response model. For grid-connected primary control, the droop command is $Delta P_(c)(s) = Delta P_(r)(s) - Delta omega_(g)(s)/R$, where $R$ is permanent speed droop and $Delta omega_g$ is the measured per-unit grid-frequency deviation. The governor changes the unit's mechanical-power contribution, while the interconnected network determines system frequency. Grid-connected stability analysis therefore includes the network or an equivalent-system model.
 
@@ -207,16 +207,16 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
-    #align(center)[*Islanded operation — speed/frequency regulation*]
+    #align(center)[*Islanded operation: speed/frequency regulation*]
     #node("Speed reference and summing junction", [Error: $e(s) = Delta omega_(r)(s) - Delta omega(s)$])
     #align(center)[↓]
-    #node("PI governor controller", [$G_(c)(s)$; calculates the gate command])
+    #node("PI governor controller", [$G_(c)(s)$. calculates the gate command])
     #align(center)[↓]
-    #node("Hydraulic servo and wicket gates", [$G_(y)(s)$; positions the guide vanes])
+    #node("Hydraulic servo and wicket gates", [$G_(y)(s)$. positions the guide vanes])
     #align(center)[↓]
-    #node("Penstock and Francis turbine", [$G_(t)(s)$; water inertia and inverse response])
+    #node("Penstock and Francis turbine", [$G_(t)(s)$. water inertia and inverse response])
     #align(center)[↓]
-    #node("Synchronous generator", [$G_(g)(s)$; $Delta P_(m)(s) - Delta P_(e)(s)$ drives rotor acceleration])
+    #node("Synchronous generator", [$G_(g)(s)$. $Delta P_(m)(s) - Delta P_(e)(s)$ drives rotor acceleration])
     #align(center)[↓]
     #node("Measured rotor speed / frequency", [Negative speed feedback: $Delta omega(s)$ returns to the summing junction])
     #align(center)[#text(style: "italic")[Electrical load changes affect the generator power balance.]]
@@ -226,12 +226,12 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
 
 #figure(
   block(width: 100%, inset: inset-standard, stroke: stroke-standard, radius: radius-standard)[
-    #align(center)[*Grid-connected operation — primary frequency response*]
+    #align(center)[*Grid-connected operation: primary frequency response*]
     #node("Power reference and droop summing junction", [Governor command: $Delta P_(c)(s) = Delta P_(r)(s) - frac(Delta omega_(g)(s), R)$])
     #align(center)[↓]
-    #node("Governor controller and hydraulic servo", [$G_(c)(s) G_(y)(s)$; control compensation and gate actuation])
+    #node("Governor controller and hydraulic servo", [$G_(c)(s) G_(y)(s)$. control compensation and gate actuation])
     #align(center)[↓]
-    #node("Wicket gates and Francis turbine", [$G_(t)(s)$; water flow is adjusted to change turbine torque])
+    #node("Wicket gates and Francis turbine", [$G_(t)(s)$. water flow is adjusted to change turbine torque])
     #align(center)[↓]
     #node("Mechanical-power response", [$Delta P_(m)(s)$ changes the unit's active-power contribution])
     #align(center)[↓]
@@ -247,7 +247,7 @@ A stable governing system produces bounded responses that settle after a bounded
 
 Stability depends on the combined dynamics of the controller, actuator, water column, turbine, generator inertia, and electrical network. Increasing controller gain may reduce the initial error but can also increase overshoot and oscillation. Integral action can eliminate steady-state error in an islanded speed-control loop, but excessive integral gain may cause slow oscillations or windup when the gate reaches a limit. Derivative action can add damping but amplifies measurement noise unless filtered. Droop provides a proportional relationship between frequency deviation and power response and supports stable sharing among multiple grid-connected generating units.
 
-The water-column transfer function contains a non-minimum-phase zero, while the actuator and generator add lag. For long waterways, reflected pressure waves are evaluated by comparing wave travel time with water starting time. These dynamics shape governor tuning. Detailed Francis-turbine studies include penstock elasticity, water compressibility, surge tanks, and servo-actuator loops; Pennacchi et al. (2012) validated such a model against measurements from a 75 MW Francis unit. Plant-specific stability assessment uses identified operating-point data, time-domain disturbance tests, and small-signal or nonlinear analysis.
+The water-column transfer function contains a non-minimum-phase zero, while the actuator and generator add lag. For long waterways, reflected pressure waves are evaluated by comparing wave travel time with water starting time. These dynamics shape governor tuning. Detailed Francis-turbine studies include penstock elasticity, water compressibility, surge tanks, and servo-actuator loops. Pennacchi et al. (2012) validated such a model against measurements from a 75 MW Francis unit. Plant-specific stability assessment uses identified operating-point data, time-domain disturbance tests, and small-signal or nonlinear analysis.
 
 = 5. Practical Application
 
@@ -263,11 +263,11 @@ Gate movement must be coordinated with waterway pressure constraints. Rapid clos
 
 == 5.3 Operational constraints of reservoir hydropower
 
-Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope; it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
+Reservoir storage makes generation dispatchable, but water remains a limited resource. Long-term output is constrained by inflow, reservoir elevation, evaporation, sedimentation, downstream environmental flows, irrigation and municipal demand, flood-control rules, and drought risk. A governor can regulate the turbine within the available hydraulic envelope. it cannot create additional stored energy. Reservoir scheduling and unit governing therefore operate at different timescales: reservoir management allocates water over hours to seasons, while the governor responds to disturbances over seconds to minutes.
 
 = 6. Conclusion and Recommendations
 
-The Francis turbine-governor system is a clear mechanical-engineering application of feedback control. The reservoir and waterway supply hydraulic energy; the wicket gates regulate flow to the runner; the runner and shaft transmit torque to the synchronous generator; and the electro-hydraulic governor adjusts gate position using measured speed, frequency, or power-related feedback. The plant's response is shaped by fluid inertia, turbine characteristics, actuator lag, generator inertia, and electrical loading.
+The Francis turbine-governor system is a clear mechanical-engineering application of feedback control. The reservoir and waterway supply hydraulic energy. the wicket gates regulate flow to the runner. the runner and shaft transmit torque to the synchronous generator. and the electro-hydraulic governor adjusts gate position using measured speed, frequency, or power-related feedback. The plant's response is shaped by fluid inertia, turbine characteristics, actuator lag, generator inertia, and electrical loading.
 
 Closed-loop governing is essential for automatic disturbance rejection. In islanded operation, the governor regulates unit speed and frequency. In grid-connected operation, the grid constrains synchronous speed, while droop control changes mechanical power in response to frequency deviations and plant-level controls adjust the power reference. These operating modes must be distinguished when describing the control objective.
 
@@ -275,10 +275,10 @@ The transfer functions explain the principal dynamics through local linear appro
 
 The following recommendations are made:
 
-- use a validated turbine-governor model and update its parameters for materially different operating points;
-- tune governor gains with explicit attention to water starting time, actuator lag, droop, gate-rate limits, and pressure-transient constraints;
-- maintain independent protection for overspeed, abnormal pressure, vibration, and loss of control signals;
-- trend gate position, hydraulic pressure, speed/frequency, power, vibration, and actuator condition to identify degradation; and
+- use a validated turbine-governor model and update its parameters for materially different operating points.
+- tune governor gains with explicit attention to water starting time, actuator lag, droop, gate-rate limits, and pressure-transient constraints.
+- maintain independent protection for overspeed, abnormal pressure, vibration, and loss of control signals.
+- trend gate position, hydraulic pressure, speed/frequency, power, vibration, and actuator condition to identify degradation. and
 - coordinate short-term governor response with longer-term reservoir scheduling and environmental/downstream water requirements.
 
 Reservoir-based hydroelectric generation is therefore a controllable renewable resource, but its sustainable and reliable operation depends on both sound control engineering and responsible water-resource management.
@@ -293,11 +293,11 @@ Koritarov, V., Guzowski, L., Feltes, J., Kazachkov, Y., Lam, B., Grande-Moran, C
 ]
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
-Pennacchi, P., Chatterton, S., & Vania, A. (2012). Modeling of the dynamic response of a Francis turbine. *Mechanical Systems and Signal Processing, 29*, 107–119. #link("https://doi.org/10.1016/j.ymssp.2011.05.012")[https://doi.org/10.1016/j.ymssp.2011.05.012]
+Pennacchi, P., Chatterton, S., & Vania, A. (2012). Modeling of the dynamic response of a Francis turbine. *Mechanical Systems and Signal Processing, 29*, 107-119. #link("https://doi.org/10.1016/j.ymssp.2011.05.012")[https://doi.org/10.1016/j.ymssp.2011.05.012]
 ]
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
-United Nations Industrial Development Organization, & International Network on Small Hydro Power. (2019). *Technical guidelines for the development of small hydropower plants: Design, Part 6-1—Hydraulic machinery and turbine generator* (SHP/TG 002-6-1: 2019). UNIDO. #link("https://www.unido.org/sites/default/files/files/2019-12/P6-1_DES_002-6-1.pdf")[https://www.unido.org/sites/default/files/files/2019-12/P6-1_DES_002-6-1.pdf]
+United Nations Industrial Development Organization, & International Network on Small Hydro Power. (2019). *Technical guidelines for the development of small hydropower plants: Design, Part 6-1: Hydraulic machinery and turbine generator* (SHP/TG 002-6-1: 2019). UNIDO. #link("https://www.unido.org/sites/default/files/files/2019-12/P6-1_DES_002-6-1.pdf")[https://www.unido.org/sites/default/files/files/2019-12/P6-1_DES_002-6-1.pdf]
 ]
 
 #par(first-line-indent: 0pt, hanging-indent: 1em)[
