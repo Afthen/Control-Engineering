@@ -129,7 +129,7 @@ Report the gradient, intercept, coefficient of determination if available, and c
 
 1. The actual jet velocity is lower than the ideal velocity because the ideal Bernoulli model neglects viscosity, turbulence, and other energy losses. Flow contraction at the orifice and nonuniform velocity distribution also affect the jet. The coefficient of velocity accounts for the difference between the actual jet speed and the ideal speed.
 
-2. The coefficient is calculated from $C_v=x/(2 sqrt(yh))$. For fixed measured coordinates, an overestimated head makes the calculated coefficient smaller, while an underestimated head makes it larger. For small measurement errors, the relative sensitivity to head is approximately one-half: a 2 percent head error produces about a 1 percent coefficient error in the opposite direction.
+2. The coefficient is calculated from $C_v=x/(2 sqrt(y h))$. For fixed measured coordinates, an overestimated head makes the calculated coefficient smaller, while an underestimated head makes it larger. For small measurement errors, the relative sensitivity to head is approximately one-half: a 2 percent head error produces about a 1 percent coefficient error in the opposite direction.
 
 3. The jet trajectory is approximately parabolic because the horizontal velocity is treated as constant while the vertical motion is uniformly accelerated by gravity. The derivation assumes a horizontal jet at the orifice, negligible air resistance, constant gravitational acceleration, and sufficiently steady flow. The jet's initial vertical velocity is taken as zero.
 
@@ -141,7 +141,7 @@ The discussion above is theoretical. It does not represent observations from a c
 
 *VIII. CONCLUSION*
 
-The theoretical relationship between jet trajectory and coefficient of velocity has been established. Under the stated assumptions, the coefficient can be obtained from the gradient of a plot of $x$ against $sqrt(yh)$ using $C_v=m/2$. Because the experiment was not conducted, no measured coefficient, comparison between orifices, or experimental validation can be reported. The objective of explaining the method is addressed, while the objective of determining an experimental value remains unfulfilled.
+The theoretical relationship between jet trajectory and coefficient of velocity has been established. Under the stated assumptions, the coefficient can be obtained from the gradient of a plot of $x$ against $sqrt(y h)$ using $C_v=m/2$. Because the experiment was not conducted, no measured coefficient, comparison between orifices, or experimental validation can be reported. The objective of explaining the method is addressed, while the objective of determining an experimental value remains unfulfilled.
 
 *IX. REFERENCES*
 
