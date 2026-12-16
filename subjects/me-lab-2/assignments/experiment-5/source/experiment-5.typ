@@ -140,7 +140,7 @@ This discussion is a reference-based explanation of the equipment. It does not c
 
 *VII. CONCLUSION*
 
-Summarize the energy-conversion principles observed. Identify the machines that convert chemical, thermal, mechanical, and electrical energy, and explain how their construction supports their intended function. State the equipment ratings only when they were read from the actual nameplate or verified manufacturer data.
+The report describes the construction, operating principles, energy inputs, useful outputs, and applications of the fifteen listed devices. It distinguishes the major energy-conversion paths and explains why real machines have losses between input and useful output. Since the equipment was not inspected or operated for this submission, no physical observations or nameplate readings are claimed. Specific equipment ratings should be included only when supported by a verified nameplate or manufacturer source.
 
 *VIII. REFERENCES*
 
