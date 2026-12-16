@@ -79,10 +79,10 @@ The control objective depends on the electrical operating regime. When a unit op
 
 The objectives of this research are to:
 
-- describe the energy-conversion path and principal mechanical components of a reservoir-based Francis hydroelectric unit;
-- explain the function of the turbine governor, sensors, controller, hydraulic servomotor, and wicket gates;
-- distinguish open-loop operation from closed-loop governing and distinguish islanded speed regulation from grid-connected power/frequency response;
-- develop a simplified small-signal model using representative transfer functions for the governor actuator, hydraulic turbine, and generator-load dynamics;
+- describe the energy-conversion path and principal mechanical components of a reservoir-based Francis hydroelectric unit.
+- explain the function of the turbine governor, sensors, controller, hydraulic servomotor, and wicket gates.
+- distinguish open-loop operation from closed-loop governing and distinguish islanded speed regulation from grid-connected power/frequency response.
+- develop a simplified small-signal model using representative transfer functions for the governor actuator, hydraulic turbine, and generator-load dynamics.
 - identify the main factors affecting stability, transient response, efficiency, and operational reliability. and
 - recommend control and maintenance practices that respect hydraulic and mechanical operating limits.
 
@@ -275,9 +275,9 @@ The transfer functions explain the principal dynamics through local linear appro
 
 The following recommendations are made:
 
-- use a validated turbine-governor model and update its parameters for materially different operating points;
-- tune governor gains with explicit attention to water starting time, actuator lag, droop, gate-rate limits, and pressure-transient constraints;
-- maintain independent protection for overspeed, abnormal pressure, vibration, and loss of control signals;
+- use a validated turbine-governor model and update its parameters for materially different operating points.
+- tune governor gains with explicit attention to water starting time, actuator lag, droop, gate-rate limits, and pressure-transient constraints.
+- maintain independent protection for overspeed, abnormal pressure, vibration, and loss of control signals.
 - trend gate position, hydraulic pressure, speed/frequency, power, vibration, and actuator condition to identify degradation. and
 - coordinate short-term governor response with longer-term reservoir scheduling and environmental/downstream water requirements.
 
