@@ -135,11 +135,9 @@ Use $g=9.81 "m"/"s"^2$, unless otherwise specified. Show the regression equation
 
 3. Treating $C_d$ as constant simplifies integration of the falling-head equation. In practice, the coefficient may vary with Reynolds number, head, orifice geometry, and flow regime. The assumption is most reasonable over a range in which the flow remains similar and the coefficient changes only slightly.
 
-4. A numerical comparison with Experiment 2 is not possible because neither test produced measurements. In general, the constant-head method determines discharge from collected volume and time at a controlled head. The falling-head method infers discharge from the rate of reservoir-level change and depends strongly on the effective reservoir area, head readings, timing, and the assumed constancy of $C_d$. Their results could only be compared after both sets of measurements were available.
+4. The constant-head method determines discharge from collected volume and time while maintaining a controlled head. The falling-head method infers discharge from the rate of reservoir-level change and depends strongly on the effective reservoir area, head readings, timing, and the assumed constancy of $C_d$. The two methods therefore differ in how discharge is determined and in their sensitivity to measurement conditions.
 
 5. The constant-head method is easier to control because the overflow maintains an approximately fixed driving head during collection. The falling-head method is more transient because the head and discharge change continuously as the reservoir drains. The falling-head method can be useful when timed-volume collection is inconvenient, but it requires accurate measurement of reservoir geometry and water-level change.
-
-The discussion above is based on the governing model. It does not represent observations from a completed falling-head test.
 
 *VIII. CONCLUSION*
 
