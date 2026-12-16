@@ -60,13 +60,13 @@ Use consistent SI units: $V$ in $\text{m}^3$, $t$ in seconds, $d$ in metres, and
 6. Calculate the measured discharge $Q=V/t$. Repeat the measurement at the same head to assess repeatability.
 7. Adjust the overflow level to obtain a different steady head. Repeat the timed-volume measurement for each selected head.
 8. Repeat the measurements for the second orifice.
-9. Calculate $A_o$ and $\sqrt h$, plot $Q$ against $\sqrt h$, and determine the gradient for each orifice.
+9. Calculate $A_o$ and $sqrt(h)$, plot $Q$ against $sqrt(h)$, and determine the gradient for each orifice.
 
 *V. DATA SHEET*
 
 #table(
   columns: 7,
-  [Orifice], [Reading], [\(d\) (m)], [\(h\) (m)], [\(V\) (\(\mathrm{m^3}\))], [\(t\) (s)], [\(Q=V/t\) (\(\mathrm{m^3/s}\))],
+  [Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($\text{m}^3$)], [$t$ (s)], [$Q=V/t$ ($\text{m}^3/\text{s}$)],
   [1], [1], [], [], [], [], [],
   [1], [2], [], [], [], [], [],
   [1], [3], [], [], [], [], [],
@@ -108,7 +108,7 @@ $ Q = V/t $
 
 $ u = sqrt(h) $
 
-Plot $Q$ on the vertical axis against $u=\sqrt h$ on the horizontal axis. Determine the best-fit gradient $S$. Then calculate
+Plot $Q$ on the vertical axis against $u=sqrt(h)$ on the horizontal axis. Determine the best-fit gradient $S$. Then calculate
 
 $ C_d = S/(A_o sqrt(2g)) $
 
