@@ -233,7 +233,7 @@ The diagrams show the islanded generator-speed loop and the grid-connected droop
     #align(center)[↓]
     #node("Wicket gates and Francis turbine", [$G_t(s)$; water flow is adjusted to change turbine torque])
     #align(center)[↓]
-    #node("Mechanical-power response", [$Delta P_m(s)$ changes the unit\'s active-power contribution])
+    #node("Mechanical-power response", [$Delta P_m(s)$ changes the unit's active-power contribution])
     #align(center)[↓]
     #node("Synchronous generator and interconnected grid", [Mechanical power supports the interconnected system])
     #align(center)[#text(style: "italic")[Measured grid-frequency deviation $Delta omega_g(s)$ returns through the permanent-droop characteristic.]]
