@@ -183,8 +183,8 @@ The principal boiler components work together to contain water and steam, transf
 
 *XI. REFERENCES*
 
-Health and Safety Executive. (2011, updated 2021). *Safe management of industrial steam and hot water boilers* (INDG436). [HSE](https://www.hse.gov.uk/pubns/indg436.htm).
+Health and Safety Executive. (2011, updated 2021). *Safe management of industrial steam and hot water boilers* (INDG436). #link("https://www.hse.gov.uk/pubns/indg436.htm")[HSE].
 
-Combustion Engineering Association. (2024). *Guidance on safe operation of steam boilers* (BG01, Edition 2.5). [CEA](https://cea.org.uk/wp-content/uploads/2024/09/BG01-Edition-2.5-Apr-2024.pdf).
+Combustion Engineering Association. (2024). *Guidance on safe operation of steam boilers* (BG01, Edition 2.5). #link("https://cea.org.uk/wp-content/uploads/2024/09/BG01-Edition-2.5-Apr-2024.pdf")[CEA].
 
-Occupational Safety and Health Administration. (n.d.). *Boiler safety*. [OSHA training material](https://www.osha.gov/sites/default/files/2018-12/mod_7_boiler_safety2.pptx).
+Occupational Safety and Health Administration. (n.d.). *Boiler safety*. #link("https://www.osha.gov/sites/default/files/2018-12/mod_7_boiler_safety2.pptx")[OSHA training material].
