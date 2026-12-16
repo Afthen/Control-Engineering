@@ -32,7 +32,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: me-lab-2-experiments-1-7-${{ github.ref }}
@@ -91,3 +91,37 @@ jobs:
             build/me-lab-2/assignments/experiment-7/text/*.txt
           if-no-files-found: error
           retention-days: 30
+
+      - name: Publish individual PDF builds to the pull request branch
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/me-lab-2-pdfs
+          for n in 1 2 3 4 5 6 7; do
+            cp "build/me-lab-2/assignments/experiment-${n}/pdf/experiment-${n}.pdf" "/tmp/me-lab-2-pdfs/experiment-${n}.pdf"
+          done
+
+          git fetch origin "${HEAD_REF}"
+          git checkout -B "${HEAD_REF}" "origin/${HEAD_REF}"
+          mkdir -p build/me-lab-2/published
+          cp /tmp/me-lab-2-pdfs/*.pdf build/me-lab-2/published/
+          git add -f build/me-lab-2/published/experiment-*.pdf
+
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Build ME Lab 2 Experiments 1-7 PDFs [skip ci]"
+            git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/${HEAD_REF}"
+          fi
+
+          {
+            echo "## Built PDF previews"
+            echo
+            for n in 1 2 3 4 5 6 7; do
+              echo "- [Experiment ${n} PDF]("${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/blob/${HEAD_REF}/build/me-lab-2/published/experiment-${n}.pdf)"
+            done
+          } >> "${GITHUB_STEP_SUMMARY}"
