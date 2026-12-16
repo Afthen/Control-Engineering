@@ -177,7 +177,7 @@ The equivalent steaming capacity is $3,450\ "lb/h"$. Using the assignment's $0.9
 
 *IX. CONCLUSION AND RECOMMENDATION*
 
-The heating surface of a boiler is determined by summing the effective areas of its furnace, tube passes, and other exposed heating surfaces. Applying the assignment's guideline of 0.91 m² per boiler horsepower gives a theoretical heating-surface requirement of 91 m², or approximately 979.5 ft², for a 100-BHP boiler.
+The total heating surface is obtained by adding the effective heat-receiving areas of the furnace, each tube pass, and the exposed crown sheet. The calculation depends on the correct tube count, exposed length, and diameter on the hot-gas side; using the wrong surface or counting a pass incorrectly changes the total directly. On the assignment's reference basis, a 100-BHP fire-tube boiler corresponds to an equivalent evaporation of 3,450 lb/h and a theoretical heating surface of 91 m², or about 979.5 ft². The guideline is useful for a preliminary comparison, while the boiler's verified dimensions and manufacturer rating remain the proper basis for an actual assessment.
 
 *X. REFERENCES*
 
