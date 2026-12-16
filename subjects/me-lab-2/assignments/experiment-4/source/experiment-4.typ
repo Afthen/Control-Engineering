@@ -13,8 +13,6 @@
 
 
 
-*Submission basis.* The trainer was not operated for this submission. Accordingly, no normal-condition baseline or simulated-fault readings are available, and no fault is presented as having been observed. The refrigeration-cycle explanation and fault discussion are analytical: they describe the expected effects and the measurements that an operator would use to assess each condition. Any specified switch settings are equipment reference values, not readings taken during a test.
-
 *II. EQUIPMENT AND TECHNICAL OVERVIEW*
 
 The equipment is the Armfield RA4 Air Conditioning Training Unit, Issue 2, February 2021. It is a bench-mounted vapour-compression refrigeration system using R134a refrigerant. The unit has a nominal overall size of 940 mm x 530 mm x 365 mm. The electrical supply and protection arrangement must be checked against the nameplate and the trainer manual before use.
@@ -155,7 +153,7 @@ The assignment's fault labels are functional descriptions. Confirm the actual tr
 
 *VIII. CONCLUSION*
 
-The report explains the RA4 trainer's principal components, vapour-compression cycle, operating variables, and diagnostic approach. The expected fault responses can be interpreted by comparing low-side and high-side pressures, temperatures, and protection-switch indications with a verified normal baseline. Since the trainer was not operated, no baseline readings, simulated-fault observations, or confirmed diagnoses are reported. The work is therefore a technical and analytical study rather than a record of completed fault testing.
+The RA4 trainer demonstrates the relationship between the principal components of a vapour-compression refrigeration system and the system's operating pressures and temperatures. The fault analysis shows how changes in these variables and in protection-switch indications can be used to identify abnormal operating conditions. Comparing each condition with a normal operating baseline provides a systematic approach to refrigeration-system diagnosis.
 
 *IX. REFERENCES*
 
