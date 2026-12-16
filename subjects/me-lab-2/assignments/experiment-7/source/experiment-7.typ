@@ -179,7 +179,7 @@ The schedule below is a planning checklist. The manufacturer's manual, competent
 
 *X. CONCLUSION AND RECOMMENDATION*
 
-Summarize the function of the principal boiler components, the importance of pressure and water-level control, and the need for independent safety devices. Recommend a documented maintenance program based on the manufacturer's instructions, competent-person examination requirements, and local regulations. State that boiler operation and maintenance must remain under trained and authorized personnel.
+The principal boiler components work together to contain water and steam, transfer heat, regulate combustion, and deliver steam safely. Reliable operation depends on maintaining the prescribed water level and pressure, monitoring combustion and feedwater conditions, and keeping independent protective devices functional. Fire-tube and water-tube boilers differ mainly in whether hot gases or water flow inside the tubes, which influences their construction and typical service. Boiler-room entry, start-up, operation, shutdown, and maintenance must be controlled by trained and authorized personnel using the manufacturer's instructions and applicable regulations. A documented daily, weekly, monthly, and annual maintenance schedule supports early detection of deterioration and helps maintain safe, reliable operation.
 
 *XI. REFERENCES*
 
