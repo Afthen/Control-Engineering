@@ -125,7 +125,7 @@ Boilers may be fired by solid, liquid, or gaseous fuels, heated electrically, or
 
 #table(
   columns: 3,
-  [Characteristic], [Fire-tube boiler], [Water-tube boiler],
+  table.header([Characteristic], [Fire-tube boiler], [Water-tube boiler]),
   [Fluid inside tubes], [Hot combustion gas], [Water and steam],
   [Water location], [Around the tubes], [Inside the tubes],
   [Typical application], [Moderate capacity and pressure duties], [Higher pressure and larger capacity duties],
@@ -160,7 +160,7 @@ The schedule below is a planning checklist. The manufacturer's manual, competent
 
 #table(
   columns: 3,
-  [Frequency], [Inspection / maintenance item], [Record / acceptance evidence],
+  table.header([Frequency], [Inspection / maintenance item], [Record / acceptance evidence]),
   [Daily], [Check water level, pressure, temperature, feedwater supply, fuel condition, flame appearance, and operating indicators.], [Readings within approved limits; no unresolved alarm or abnormal condition.],
   [Daily], [Inspect accessible areas for water, steam, fuel, and flue-gas leaks; check unusual sound, vibration, odor, or overheating.], [No visible leak or abnormal operating condition; defects reported.],
   [Daily], [Check boiler-room ventilation, housekeeping, access, and emergency routes.], [Room clean, ventilated, and access unobstructed.],
