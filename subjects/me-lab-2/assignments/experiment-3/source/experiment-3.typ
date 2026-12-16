@@ -12,8 +12,6 @@ Determine the coefficient of discharge from the varying-head test.
 
 *II. THEORY*
 
-For a circular orifice of area $A_o$, the discharge under an instantaneous head $h$ is
-
 As the reservoir drains, its water level falls. The time for the head to fall from the initial head $h_1$ to a later head $h$ is
 
 $ t = (A_R/(C_d A_o)) sqrt(2/g) (sqrt(h_1)-sqrt(h)) $
