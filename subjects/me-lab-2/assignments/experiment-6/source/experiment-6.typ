@@ -1,0 +1,152 @@
+#import "../../../templates/lab-report.typ": report
+#show: report.with(
+  experiment: "Experiment 6",
+  title: "Measurement of the Heating Surface of a Fire-Tube Boiler",
+)
+
+*I. OBJECTIVES*
+
+1. Determine the heating surface area of the EARIST fire-tube boiler from its measured dimensions.
+2. Explain the relationship between boiler heating surface and heat-transfer capacity.
+3. Compare the experimental heating surface with the reference or rated value.
+4. Calculate the equivalent evaporation and theoretical heating surface associated with a 100 boiler-horsepower fire-tube boiler.
+
+
+
+*II. THEORY*
+
+The boiler heating surface is the heat-transfer area through which heat passes from the hot gas or furnace side to the water or steam side. For boiler heating-surface measurement, the surface is measured on the side receiving heat. The measured area therefore depends on the geometry and on which surfaces are exposed to the hot gases.
+
+For the furnace pass:
+
+$ A_F = pi D_m L N_1 $
+
+For the second pass:
+
+$ A_2 = pi D_(12) L n $
+
+For the third pass:
+
+$ A_3 = pi D_(12) L N $
+
+
+
+For a circular crown-sheet projection with tube and furnace openings, the net projected area may be expressed as
+
+$ A_("cs") = pi (d_("cn")^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
+
+
+
+The total heating surface is
+
+$ "HS" = A_F + A_2 + A_3 + A_("cs") $
+
+All dimensions must use consistent units. Report the heating surface in square feet as required by the data sheet.
+
+
+
+*III. APPARATUS*
+
+1. Inside caliper.
+2. Outside caliper.
+3. Steel tape.
+4. Long wooden measuring rod.
+5. Chalk or marker.
+6. EARIST fire-tube boiler / steam generator.
+
+*IV. PROCEDURE*
+
+1. Confirm that the boiler is shut down, isolated, depressurized, cooled, and released for inspection by the responsible instructor or competent person.
+2. Open the designated rear access cover only after authorization and after confirming that the boiler is in a safe condition.
+3. Identify the furnace and each tube pass. Count the tubes in every pass and record the count.
+4. Use the wooden rod to transfer the accessible tube length. Mark the measured position and measure the length with the steel tape.
+5. Measure the appropriate inside or outside tube diameter with the caliper. Record which diameter was measured and which side is exposed to the hot gas.
+6. Measure the crown-sheet dimensions and identify the openings that must be excluded from the projected area.
+7. Record all dimensions and units before calculating the individual areas.
+8. Calculate each heating-surface contribution, sum the areas, and convert the final value to square feet.
+9. Compare the experimental result with the verified reference value and calculate the percent difference.
+
+*V. DATA SHEET*
+
+#table(
+  columns: 7,
+  table.header([Pass / surface], [Tube count $N$], [Inside diameter (in)], [Outside diameter (in)], [Exposed length (in)], [Area (in²)], [Area (ft²)]),
+  [Furnace / first pass], [], [], [], [], [], [],
+  [Second pass], [], [], [], [], [], [],
+  [Third pass], [], [], [], [], [], [],
+  [Crown sheet], [-], [-], [-], [-], [], [],
+)
+
+#table(
+  columns: 2,
+  table.header([Reference heating surface], [Experimental heating surface]),
+  [], [],
+)
+
+Percent difference: calculate from the measured and reference values.
+
+*VI. COMPUTATIONS*
+
+*1. Furnace / first pass*
+
+$ A_F = pi D_m L N_1 $
+
+*2. Second pass*
+
+$ A_2 = pi D_(12) L n $
+
+*3. Third pass*
+
+$ A_3 = pi D_(12) L N $
+
+*4. Crown sheet*
+
+$ A_("cs") = pi (d_("cn")^2 - D_m^2 - D_(12)^2 N - D_(13)^2 N)/4 $
+
+*5. Total heating surface*
+
+$ "HS" = A_F + A_2 + A_3 + A_("cs") $
+
+*6. Percent difference*
+
+$ percent " difference" = abs("HS"_("exp")-"HS"_("ref"))/"HS"_("ref") times 100percent $
+
+*7. 100 boiler-horsepower fire-tube boiler*
+
+The conventional equivalent steaming capacity for a 100-BHP boiler is 3,450 lb/h.
+
+Theoretical heating surface using the assignment's fire-tube guideline:
+
+$ "HS"_("theoretical") = 100 times 0.91 = 91 " m"^2 $
+
+
+
+*VII. QUESTIONS AND ANSWERS*
+
+*1. Define the following terms.*
+
+a. *Developed boiler horsepower.* The boiler output expressed as equivalent evaporation divided by 34.5 lb/h per boiler horsepower. It is based on the actual operating evaporation rate converted to the conventional reference condition.
+
+b. *Rated boiler horsepower.* The boiler output rating assigned by the manufacturer or established by the applicable rating basis. It must be distinguished from the boiler horsepower calculated from a particular operating test.
+
+c. *Steam generator.* A pressure-containing heat exchanger or boiler system that transfers heat to water to produce steam for an external process or prime mover.
+
+d. *Factor of evaporation.* The ratio of the heat required to produce one pound of steam at the actual operating condition from the actual feedwater condition to the heat required to evaporate one pound of water from and at 212 deg F.
+
+e. *Equivalent evaporation.* The actual evaporation converted to the equivalent mass of water evaporated from and at 212 deg F. It permits comparison of boilers operating at different feedwater and steam conditions.
+
+*2. For a 100 HP fire-tube boiler, determine the steaming capacity and theoretical heating surface.*
+
+The equivalent steaming capacity is $3,450\ "lb/h"$. Using the assignment's $0.91\ "m"^2/"BHP"$ guideline, the theoretical heating surface is $91\ "m"^2$, or approximately $979.5\ "ft"^2$.
+
+*VIII. CONCLUSION AND RECOMMENDATION*
+
+The total heating surface is obtained by adding the effective heat-receiving areas of the furnace, each tube pass, and the exposed crown sheet. The calculation depends on the correct tube count, exposed length, and diameter on the hot-gas side; using the wrong surface or counting a pass incorrectly changes the total directly. On the assignment's reference basis, a 100-BHP fire-tube boiler corresponds to an equivalent evaporation of 3,450 lb/h and a theoretical heating surface of 91 m², or about 979.5 ft². The guideline is useful for a preliminary comparison, while the boiler's verified dimensions and manufacturer rating remain the proper basis for an actual assessment.
+
+*IX. REFERENCES*
+
+National Board of Boiler and Pressure Vessel Inspectors. (n.d.). *Boiler basics and boiler horsepower*. #link("https://www.nationalboard.org/")[National Board].
+
+American Society of Mechanical Engineers. (2023). *ASME Boiler and Pressure Vessel Code, Section I: Rules for construction of power boilers*. ASME.
+
+Çengel, Y. A., Boles, M. A., & Kanoğlu, M. (2019). *Thermodynamics: An engineering approach* (9th ed.). McGraw-Hill Education.

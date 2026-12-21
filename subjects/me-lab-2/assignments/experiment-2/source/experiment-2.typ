@@ -1,0 +1,105 @@
+#import "../../../templates/lab-report.typ": report
+#show: report.with(
+  experiment: "Experiment 2",
+  title: "Determination of the Coefficient of Discharge under Constant Head",
+)
+
+*I. OBJECTIVES*
+
+Determine the coefficient of discharge of two small orifices under constant-head conditions.
+
+
+
+*II. THEORY*
+
+For a reservoir with a steady head $h$ above an orifice, the ideal velocity is
+
+$ v_i = sqrt(2 g h) $
+
+The actual discharge is lower than the ideal value because of contraction and energy losses. The discharge coefficient accounts for these effects:
+
+$ Q = C_d A_o sqrt(2 g h) $
+
+where $A_o$ is the geometric area of the orifice. For a plot of $Q_t$ against $sqrt(h)$, the gradient is
+
+$ S = C_d A_o sqrt(2g) $
+
+Therefore,
+
+$ C_d = S / (A_o sqrt(2g)) $
+
+Use consistent SI units: $V$ in $"m"^3$, $t$ in seconds, $d$ in metres, and $h$ in metres. The resulting discharge is in $"m"^3/"s"$.
+
+*III. APPARATUS*
+
+1. Armfield F1-10 hydraulics bench with volumetric measuring tank.
+2. Armfield F1-17 orifice and free-jet apparatus.
+3. Two interchangeable orifice plates.
+4. Stopwatch.
+5. Measuring scale and suitable measuring instrument for the orifice diameter.
+
+*IV. PROCEDURE*
+
+1. Level the reservoir and install the first orifice plate. Check that the plate is seated correctly and that its seal is in place.
+2. Connect the reservoir inlet to the hydraulics bench. Position the overflow tube so that it discharges into the volumetric tank without disturbing the jet.
+3. Start the bench and adjust the flow until the reservoir maintains a constant level just above the overflow level.
+4. Measure the orifice diameter and the vertical head from the reservoir free surface to the orifice centre.
+5. Collect a known volume of water in the measuring tank. Measure the collection time with a stopwatch.
+6. Calculate the measured discharge from the collected volume and collection time. Repeat the measurement at the same head to assess repeatability.
+7. Adjust the overflow level to obtain a different steady head. Repeat the timed-volume measurement for each selected head.
+8. Repeat the measurements for the second orifice.
+9. Calculate the plotted values, plot $Q_t$ against $sqrt(h)$, and determine the gradient for each orifice.
+
+*V. DATA SHEET*
+
+#table(
+  columns: 7,
+  table.header([Orifice], [Reading], [$d$ (m)], [$h$ (m)], [$V$ ($"m"^3$)], [$t$ (s)], [$Q_t$ ($"m"^3/"s"$)]),
+  [1], [1], [], [], [], [], [],
+  [1], [2], [], [], [], [], [],
+  [1], [3], [], [], [], [], [],
+  [1], [4], [], [], [], [], [],
+  [1], [5], [], [], [], [], [],
+  [1], [6], [], [], [], [], [],
+  [1], [7], [], [], [], [], [],
+  [1], [8], [], [], [], [], [],
+  [1], [9], [], [], [], [], [],
+  [1], [10], [], [], [], [], [],
+  [1], [11], [], [], [], [], [],
+  [2], [1], [], [], [], [], [],
+  [2], [2], [], [], [], [], [],
+  [2], [3], [], [], [], [], [],
+  [2], [4], [], [], [], [], [],
+  [2], [5], [], [], [], [], [],
+  [2], [6], [], [], [], [], [],
+  [2], [7], [], [], [], [], [],
+  [2], [8], [], [], [], [], [],
+  [2], [9], [], [], [], [], [],
+  [2], [10], [], [], [], [], [],
+  [2], [11], [], [], [], [], [],
+)
+
+#table(
+  columns: 4,
+  table.header([Orifice], [Area $A_o$ ($"m"^2$)], [Gradient $S$], [Coefficient $C_d$]),
+  [1], [], [], [],
+  [2], [], [], [],
+)
+
+*VI. COMPUTATIONS*
+
+Plot flow rate $Q_t$ on the vertical axis against $sqrt(h)$ on the horizontal axis. Determine the slope $S$. Then calculate
+
+$ C_d = S/(A_o sqrt(2g)) $
+
+Include the plotted data or graph with the report.
+
+*VII. CONCLUSION*
+
+For a fixed orifice, the discharge varies directly with the square root of the head. Doubling the head therefore increases the ideal discharge by a factor of $sqrt(2)$, while doubling the orifice area doubles the discharge at the same head. The gradient of a graph of $Q$ against $sqrt(h)$ combines the orifice area, gravitational acceleration, and coefficient of discharge, allowing $C_d$ to be isolated once the diameter is known. The coefficient accounts for the reduction from ideal flow caused by contraction and energy losses. Comparing the two orifices is meaningful only when their measured areas and heads are included in the calculation; a larger collected volume by itself does not indicate a larger discharge coefficient.
+
+*VIII. REFERENCES*
+
+Armfield. (2019). *Fluid mechanics series: F1-17 orifice and free jet flow; F1-10 hydraulics bench* (technical datasheet). #link("https://armfield.com/wp-content/uploads/2019/11/F1-Series-Fluid-Mechanics-Datasheets-Compiled-V6-Web.pdf")[Armfield Fluid Mechanics Series].
+
+White, F. M. (2016). *Fluid mechanics* (8th ed.). McGraw-Hill Education.
